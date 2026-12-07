@@ -1,6 +1,6 @@
 # Indice do Manual de Reciclagem LBCGAS 2017
 
-Fonte: `~/workspace/user/files/MANUAL_RECICLAGEM_LBCGAS_2017_0_b94h.pdf`, 110 paginas, LBC Gas Station versao 10.55s.
+Fonte: `~/workspace/user/files/MANUAL_RECICLAGEM_LBCGAS_2017_0_b94h.pdf`, 110 paginas, LBC Gas Station versao 10.55s. Texto completo extraido do PDF em `references/manual-lbcgas-2017.txt`.
 
 ## 1. Cadastros (p. 9 a 50)
 

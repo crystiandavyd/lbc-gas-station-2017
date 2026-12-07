@@ -2,7 +2,7 @@
 
 ## Consultar o manual antes de responder
 
-- Abra o manual original em `~/workspace/user/files/MANUAL_RECICLAGEM_LBCGAS_2017_0_b94h.pdf` com `muse.read` quando a pergunta pedir um procedimento exato, um atalho de teclado ou o nome de um campo na tela.
+- Abra o texto completo do manual em `references/manual-lbcgas-2017.txt` quando a pergunta pedir um procedimento exato, um atalho de teclado ou o nome de um campo na tela. O PDF original fica em `~/workspace/user/files/MANUAL_RECICLAGEM_LBCGAS_2017_0_b94h.pdf` na maquina do usuario.
 
 - Use o indice em `references/manual-index.md` para achar a secao e a pagina antes de ler o trecho no PDF.
 
