@@ -1,0 +1,239 @@
+MANUAL EXTERNO
+ LBC POS STONE
+
+
+
+
+     VERSÃO 1.0.0
+    Dezembro de 2024
+SUMÁRIO
+ 1. Introdução
+
+ 2. Objetivo
+
+ 3. Pré-requisito
+
+ 4. Configuração
+
+ 5. Utilização
+Controle de versão
+Versão          Responsável   Data atualização   Alterações
+1.0.0           Yam           27/12/2023         Criação do documento
+1. Introdução
+Esse documento descreve como configurar e utilizar a aplicação LBC POS
+integrada ao terminal STONE.
+
+
+
+2. Objtievo
+Possibilitar a configuração e utilização do LBC POS STONE.
+
+
+3. Pré-requisito
+     •   Firebird 2.5;
+
+     •   Versão do LBCGAS superior a v.10.01f, LBCPDV superior a v.45.82;;
+
+     •   WI-FI;
+
+     •   Licença de uso 5911 – POS LBC WIFI;
+
+     •   Firewall configurado com liberação das portas 3050 (Firebird), 7077
+         (SqlServer) e 8088 (Xampp);
+
+     •   Xampp.
+
+     •   Terminal Smart POS P2 da Sunmi.
+
+4. Configuração
+O funcionamento da aplicação requer instalação e configuração padrão do
+módulo LBC POS e configuração do app no terminal.
+
+      A. Configuração do Servidor
+         A configuração do servidor será realizada exclusivamente por um
+         técnico da LBC.
+
+      B. Download do aplicativo LBC POS no Terminal
+
+      C. Após download da aplicação a configuração dos terminais será
+         realizada pelo usuário, mas com orientação do técnico da LBC.
+
+         Para a configuração do terminal, deverão ser seguidos os seguintes
+         passos:
+         Após o download e instalação do aplicativo, toque para executá-lo. Na
+         primeira execução será apresentada a tela com os menus das
+         configurações.
+
+         1. Ao iniciar o aplicativo será exibida na tela o ícone de uma chave de
+         fenda, vamos clicar nele e configurar o caminho do servidor xampp,
+         esse caminho sempre será o IP da máquina servidora seguido da porta
+         de comunicação do xamp.
+
+
+
+
+         Feitas as configurações basta clicar em conectar e será realizada a
+         comunicação com o servidor para realizar as transações.
+
+5. Utilização
+Na tela de login, além de ser solicitada a identificação do usuário, serão
+apresentados os dados da empresa, as versões do módulo LBCPDV e do app e
+a identificação do IP e número lógico do terminal.
+No campo IDENTIFIQUE-SE informe o código do usuário (com três números) e
+a senha juntos. Ex: código do usuário “10” e senha “123”, usar para identificação
+“010123”.
+
+Após o login será exibido o menu principal do LBC POS.
+
+
+
+
+   1. As opções de PAGAMENTO DE ABASTECIMENTO (1) e PAGAMENTO
+      DO BICO (2) são semelhantes, a única diferença está no modo como é
+      feita a seleção do abastecimento que será pago.
+
+      Na primeira opção (1), o abastecimento será selecionado a partir de uma
+      lista de abastecimentos realizados pelo usuário que efetuou o login no
+      terminal, independentemente do número do bico de origem.
+      Enquanto que na segunda opção (2), o abastecimento será selecionado a
+      partir de uma lista de abastecimentos de um determinado bico,
+      independentemente do usuário responsável pela sua realização.
+   Após a seleção do abastecimento, por quaisquer destas duas opções, o
+   LBC POS exibirá em uma nova tela um resumo do abastecimento (número
+   do bico, volume abastecido, preço por litro) e as opções de pagamento
+   disponíveis.
+
+
+
+
+   Após a seleção da modalidade de pagamento, o app poderá exibir uma
+   nova tela para demonstrar a aplicação de desconto ou acréscimo caso
+   tenha sido configurado. Em todo o caso, o fluxo não será alterado e
+   seguirá conforme uma das seguintes formas:
+● Para as opções de PAGAR NO CRÉDITO, PAGAR NO DÉBITO e PAGAR
+  COM FROTA será solicitada a inserção do cartão, dependendo das
+  configurações do Sitef outras informações poderão ser solicitadas;
+● Para a opção de CARTEIRA DIGITAL TEF será exibido o QR code;
+● Para a opção de PAGAR EM DINHEIRO será solicitado informar o valor
+  recebido. Informe o valor sem vírgula, ex: para R$ 20,50 digite 2050;
+● Para a opção de PAGAMENTO CLIENTE será solicitada a identificação
+  do consumidor cadastrado. Essa modalidade é destinada aos
+  pagamentos de clientes correntistas (venda à prazo). A utilização de
+  outras modalidades de pagamento dependerá de configuração;
+● Para a opção de DADOS CONSUMIDOR será solicitada a identificação
+  do consumidor (cadastrado ou não) antes da conclusão do pagamento.
+  Neste caso a identificação será pelo CPF/CNPJ, placa ou hodômetro.
+
+
+2. A opção PAGAMENTO COM PRESET (3) permite o pagamento do
+   abastecimento antes da sua realização.
+
+
+
+
+   Identifique o número do bico (1) onde o abastecimento será realizado,
+   informe o valor a pagar (2) e selecione a forma de pagamento (3). Após
+   confirmar o preset (4) será solicitada a efetivação do pagamento e, por
+   fim, a utilização do botão PRESET BICO para enviar a programação do
+   abastecimento para a bomba.
+   Esta opção permite o pagamento nas modalidades de cartão de crédito,
+   cartãode débito e carteira digital.
+
+   Ao realizar o abastecimento, a bomba finaliza o processo de
+   abastecimento de forma automática, assim que for atingido o valor
+   programado.
+3. O PAGAMENTO DE CUPOM FISCAL (4) é utilizado para efetivação do
+   pagamento de cupom já baixado no ponto de venda.
+   Essa opção necessita de configurações de formas de pagamento
+   específicas e exige que o pagamento seja realizado na mesma
+   modalidade de pagamento utilizada para a baixa do cupom no ponto de
+   venda.
+
+
+
+
+  Após a baixa do cupom no ponto de venda, acesse a opção de
+  PAGAMENTO DE CUPOM FISCAL, informe o número do cupom (1) e a
+  série caso seja preciso, utilize o botão LOCALIZAR e em seguida efetue
+  o pagamento (2).
+  Esta opção permite o pagamento nas modalidades de cartão de crédito,
+  cartãode débito e carteira digital.
+4. A opção PAGAMENTO AVULSO (5) permite o registro de pagamentos
+   sem a necessidade de selecionar abastecimentos para venda.
+
+
+
+
+   Informe o valor que será pago (1), a modalidade de pagamento (2) e
+   utilize obotão AVANÇAR para efetivar o pagamento.
+   Esta opção permite o pagamento nas modalidades de cartão de crédito,
+   cartãode débito e carteira digital.
+
+
+5. Utilize a opção IMPRESSÃO DE CFE (6) para imprimir o cupom fiscal
+   eletrônico emitido, referente ao último pagamento de abastecimento
+   realizado. Para que a impressão ocorra é necessário que o cupom tenha
+   sido baixado no ponto de venda.
+   Essa opção é utilizada quando a impressão não é realizada pelo usuário
+   imediatamente após a conclusão do pagamento.
+6. A opção PREÇO DIFERENCIADO (7) é utilizada para definir a
+   modalidade de pagamento que será utilizada antes da realização do
+   abastecimento.
+   Essa opção também pode ser utilizada para alteração do preço de venda
+   que será aplicado na realização do abastecimento, mediante
+   configuração.
+
+
+
+
+   Identifique o número do bico que será utilizado para a realização do
+   abastecimento (1) e selecione a modalidade de pagamento que será
+   utilizada (2). Em seguida confirme a escolha da forma de pagamento.Ao
+   finalizar o processo, o bico identificado será programado de acordo com
+   as definições selecionadas. O pagamento do abastecimento estará
+   restrito à modalidade de pagamento definida.
+
+7. Utilize a opção CORRENTISTA (8) para consultar informações sobre
+   clientes cadastrados como correntistas (venda à prazo).
+   A consulta poderá ser utilizada pela identificação do CPF/CNPJ, código
+   ou via cartão vinculado ao cliente.
+
+8. A opção PGTO MÚLTIPLOS ABASTECIMENTOS (9) é utilizada para a
+   realização do pagamento de vários abastecimentos em uma mesma
+   transação e emitidos em um mesmo cupom.
+  Essa opção permite que os abastecimentos sejam selecionados tanto
+  pela identificação do usuário logado no terminal quanto pela identificação
+  do bico de origem do abastecimento.
+
+
+
+
+  Utilize a opção ABASTECIMENTO (1) para selecionar abastecimentos de
+  acordo com o usuário logado ou a opção BICO (2) para selecionar
+  abastecimentos de acordo com o número bico. Os abastecimentos
+  selecionados serão mostrados na parte inferior da tela (3).
+
+  Após selecionar todos os abastecimentos utilize o botão PAGAMENTO
+  (4) para escolher a modalidade de pagamento (5) e finalizar o processo.
+
+9. O menu OUTRAS OPÇÕES (10) permite acesso a operações
+   administrativas do terminal.
+Esse menu permite gerar relatórios, reimpressão de comprovantes,
+cancelamentos.
+
+
+
+
+a. A opção de REIMPRESSÃO (1) permite a reimpressão dos
+   comprovantes de pagamentos, tanto a via do estabelecimento quanto
+   a via do cliente.
+b. A opção de CANCELAMENTO (2) permite realizar o estorno da
+   transação direto no terminal.
+c. As demais opções apresentam informações referentes aos
+   encerrantes atualizados de cada bico de abastecimento (3), o resumo
+   das vendas do usuário logado no terminal (4), o resumo geral do
+   terminal para o RV em aberto (5), permite imprimir ou encerrar o RV
+   atual (6), gerar relatório do terminal com data específica (7) e o resumo
+   sintético vendedor gera o relatório de acordo com horário específico
+   (8) .
+

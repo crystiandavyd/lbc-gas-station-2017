@@ -1,0 +1,16 @@
+  LBCGAS - SUGERIR ÚLTIMA COMISSÃO CADASTRADA AO
+                 CRIAR UM PRODUTO
+​      A partir da versão 10.11v Develop do LBCGAS, implementamos a
+configuração para sugerir o último valor de comissão informado na realização
+de novo cadastro de produto.
+
+Para ativação, acesse “Utilitários > Configurações > Cadastro > Produtos” e
+marque a opção “Validar a comissão cadastrada e sugerir ao usuário o uso do
+último valor informado caso a comissão não esteja preenchida”.
+
+
+
+
+Sempre que um novo produto for salvo, o LBCGAS irá perguntar ao usuário se
+deseja utilizar a última comissão cadastrada.
+

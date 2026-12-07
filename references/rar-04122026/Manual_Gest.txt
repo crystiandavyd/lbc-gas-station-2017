@@ -1,0 +1,628 @@
+     MANUAL
+
+
+GESTÃO DE COMPRAS
+
+
+
+
+      VERSÃO: 1.1
+
+     Março de 2024
+                                               SUMÁRIO
+1. Apresentação.................................................................................................3
+
+1.1 Pré-Requisitos..............................................................................................3
+
+2. Modelo operacional.......................................................................................4
+
+3. Ativação e configuração...............................................................................5
+
+3.1 Cadastrando novo usuário no portal de gestão de compras..................5
+
+3.2 Cadastro do workspace..............................................................................7
+
+3.3 Ativando a integração gestão de compras no LBCGAS..........................8
+
+3.4 Sincronizando cadastro de fornecedores.................................................9
+
+4. Solicitação de compras...............................................................................10
+
+4.1 Registrando uma solicitação de compras no LBCGAS.........................12
+
+4.2 Sincronização das solicitações de compras...........................................14
+
+5. Cotações de preços.....................................................................................18
+
+5.1 Criando cotação de preços.......................................................................19
+
+5.2 Formulário de cotação..............................................................................22
+
+5.3 Detalhes da cotação..................................................................................24
+
+5.4 Finalizando e encerrando a cotação........................................................27
+
+6. Pedido de compras......................................................................................30
+
+7. Perfil de acesso e usuários.........................................................................32
+
+7.1 Criando um perfil de acesso.....................................................................32
+
+7.3 Alterando o workspace.............................................................................35
+Controle de versão
+Versão Responsável            Data atualização   Alterações
+1.0    Vitor Marum Cruz       01/03/2022         Criação do documento
+1.1    Vitor Marum Cruz       18/03/2024         Atualização da página de
+                                                 pedido de compras permitindo
+                                                 o envio automático para o
+                                                 fornecedor.
+
+
+                             1. Apresentação
+        Este manual foi desenvolvido com objetivo de auxiliar na configuração e
+utilização do Módulo Gestão de compras.
+
+       Através dele, iremos apresentar as rotinas de solicitação de compras,
+cotação de preços e pedido de compras, automatizando processos e
+permitindo maior controle do usuário durante cada operação.
+
+
+
+                            1.1 Pré-requisitos
+   1. Módulo LBCGAS na última versão disponível;
+
+   2. Liberação do módulo junto à LBC Sistemas;
+                           2. Modelo operacional
+
+
+
+
+     Através do LBCGAS, o usuário pode realizar uma solicitação de
+compras. Esta solicitação é enviada através de nossa API para o portal de
+Gestão de compras, onde será aprovada ou rejeitada pelo usuário do portal.
+
+      Após aprovada, a solicitação de compra pode ser enviada a uma
+cotação de preços, onde são selecionados os fornecedores e enviado a cada
+um deles, um formulário de preços com os itens informados na solicitação de
+compras.
+
+      A partir do retorno de cada fornecedor, o usuário do portal pode decidir
+qual a melhor opção de compra e após definir a quantidade desejada, finalizar
+a cotação e gerar um pedido de compra a partir da decisão tomada.
+                     3. Ativação e configuração
+       Após a atualização da versão do LBCGAS e a atualização da licença de
+uso, iremos realizar o cadastro de um usuário no portal.
+
+      Além do cadastro do usuário, também iremos criar o Workspace* e o
+token de acesso para integração com a API.
+
+*Workspace ou Espaço de trabalho, é um termo usado em vários ramos da
+engenharia e desenvolvimento econômico, um espaço colaborativo que agrupa
+usuários, com a mesma função da área, compartilhando das mesmas
+informações e recursos.
+
+
+
+3.1 Cadastrando novo usuário no portal de gestão de compras
+        Acessando o portal de gestão de compras através do link
+https://compras.lbc.app.br/, clique na opção “solicitar cadastro” como é
+mostrado na imagem abaixo:
+      Preencha o formulário com os dados solicitados e clique em “registrar”.
+
+
+
+
+      Após registar o formulário, será enviado para o e-mail cadastrado um
+código de ativação.
+
+
+
+
+     Ao finalizar o cadastro, o usuário será redirecionado a página principal
+novamente para realizar o login.
+                      3.2 Cadastro do workspace
+      No primeiro login, após o cadastro do usuário, será solicitado um nome
+para criação do workspace.
+
+
+
+
+      Cada usuário possui seu Workspace, com a possibilidade de convidar
+usuários e ser convidado para outros.
+
+       Para prosseguirmos com a configuração, iremos acessar a opção
+Tokens no menu do usuário, para termos acesso à chave de acesso de
+integração via API.
+     O token será inserido nas configurações do LBCGAS, vinculando as
+empresas que serão gerenciadas por esse Workspace.
+
+   3.3 Ativando a integração gestão de compras no LBCGAS
+     Para habilitar a integração Gestão de compras no LBCGAS, acesse a
+opção Configurações no menu Utilitários, navegue até o tópico Gestão de
+compras e marque o checkbox “Ativar integração com Gestão de compras”.
+
+
+
+
+      No campo “Token do Workspace”, informe o token obtido previamente
+(sessão 3.2).
+           3.4 Sincronizando cadastro de fornecedores
+      Para realizar a cotação de preços, o modulo Gestão de compras utiliza o
+e-mail dos fornecedores para enviar o formulário de preços. Para que o
+cadastro de fornecedores do LBCGAS possa ser enviado ao portal é
+necessário realizar uma sincronização.
+
+
+
+
+      Na tela de configurações da integração, clique no botão “Sincronizar
+fornecedores” e aguarde até que o processo seja finalizado. Antes da
+sincronização, recomendamos revisar o cadastro de fornecedores,
+especialmente os campos CNPJ, contato, e-mail e telefone.
+
+       Para verificar a lista de fornecedores sincronizados, acesse no menu do
+usuário, a opção “Fornecedores” do workspace. É possível buscar entre os
+registros utilizando o campo de pesquisa.
+     Finalizando as configurações, iremos iniciar o fluxo de Gestão de
+compras através da Solicitação de compras no LBCGAS.
+
+                      4. Solicitação de compras
+       A solicitação de compras é o processo que permite ao usuário do
+LBCGAS criar uma movimentação de requisição de compra de determinado
+item (Produto ou Combustível) que será aprovada pelo gestor de compras e em
+seguida relacionada a uma cotação de preços.
+
+      Acessando a opção “Solicitação de compras” no menu Movimentações,
+teremos acesso a listagem de registros de solicitações.
+      As solicitações são listadas através de número, data (data de criação),
+responsável (usuário responsável pelo lançamento), última sincronização (data
+e hora da última sincronização de dados com o portal) e status.
+
+       É possível alterar a visualização dos registros de solicitações através do
+tipo de status:
+
+      - Pendente: Solicitação foi registrada no LBCGAS, porém ainda não foi
+      aprovada no portal de Gestão de compras. Solicitações com status
+      pendente não podem ser relacionadas a uma cotação de preços.
+
+      - Aprovada: Solicitação aprovada no portal de Gestão de compras e apta
+      a ser relacionada a uma cotação de preços.
+
+      - Rejeitada: Solicitação não aprovada no portal de Gestão de compras.
+
+      - Em cotação: Solicitação relacionada a uma cotação de preços.
+
+      - Finalizada: Solicitação finalizada em uma cotação de preços através de
+      um pedido de compras.
+    4.1 Registrando uma solicitação de compras no LBCGAS
+        A solicitação de compras pode ser registrada de maneira manual, ou
+calculada automaticamente através da sugestão de compras. Para criar uma
+solicitação manual, basta clicar no botão “Novo”, localizado no canto inferior da
+tela de listagem de solicitações.
+
+
+
+
+      Na aba “Dados da solicitação”, serão informados automaticamente a
+data de criação (a partir da data atual do computador), a empresa e o
+responsável (usuário logado no LBCGAS durante o registro do lançamento). O
+campo “Observação” pode ser utilizado de maneira opcional.
+       Prosseguindo para a aba 2, iremos incluir os itens da cotação. Selecione
+no campo “Tipo item” entre as opções produtos ou combustíveis, em seguida
+selecione o produto ou combustível pela sua descrição e informe a quantidade
+desejada.
+
+
+
+
+      Após informar os itens da solicitação clique no botão salvar. Nesse
+momento além de ser gravada no banco de dados, a solicitação é enviada pela
+API para o portal de Gestão de compras.
+
+      Além da solicitação de compras manual, é possível criar uma solicitação
+com base nas informações de sugestão de compras. Para isso, clique no botão
+“Sugestão de compras” no canto direito inferior da tela.
+      Este procedimento irá sugerir a compra de produtos ou combustíveis de
+acordo com as informações que são geradas no relatório de Sugestão de
+compras. Ao final do processamento, será exibida uma lista de itens que foram
+obtidos de acordo com os parâmetros informados pelo usuário.
+
+
+
+
+     É possível alterar a quantidade sugerida antes de salvar a solicitação de
+compras.
+
+          4.2 Sincronização das solicitações de compras
+       Logo que a solicitação de compra é gravada no LBCGAS, ocorre o
+processo de sincronização com a API. Esse processo dura alguns segundos, e
+enquanto é executado, o status atribuído à solicitação será “Sincronizando”.
+Finalizada a sincronização o status exibi a data e hora do último evento.
+
+
+
+
+     Sempre que a tela de Solicitação de compras é carregada, é realizada
+uma nova sincronização, com o objetivo de atualizar o status das solicitações.
+Essa sincronização também pode ser realizada de maneira manual,
+pressionando a tecla F5 ou clicando no botão “Sincronizar”, no canto inferior
+direito da tela.
+
+      Para gerenciar as solicitações de compras iremos acessar o portal na
+página Solicitações. Aqui serão exibidas todas as solicitações de compras de
+cada empresa relacionada ao Workspace, relacionadas por número, data de
+criação, empresa, responsável e valor.
+       Na listagem de solicitações do portal, é possível ver as informações da
+cotação clicando no botão “visualizar” da coluna detalhes. Além dos dados da
+cotação, é possível visualizar informações dos itens como, código de venda,
+descrição, tipo, quantidade (valor solicitado) e custo unitário*.
+
+
+
+
+       *Custo médio do item de acordo com o cadastro no LBCGAS na data de
+                                           criação da solicitação de compra.
+
+       A ação principal da tela de solicitações no portal de Gestão de compras,
+é permitir ao usuário dar prosseguimento à solicitação através da aprovação ou
+rejeição. Para isso, o usuário deve atribuir uma das opções na coluna Status.
+
+
+
+
+      Assim que atualizada, a informação do status também poderá ser
+observada no LBCGAS na tela de Solicitação de compra.
+
+        Para navegar de maneira prática na lista de solicitações no portal, utilize
+o campo “Pesquisar” para buscar por qualquer informação na tela e localizar a
+solicitação desejada. Uma vez aprovada a solicitação de compras, podemos
+iniciar o processo de cotação de preços.
+                         5. Cotações de preços
+        A cotação de preços, é o processo em que o usuário seleciona
+solicitações de compras aprovadas previamente e envia aos fornecedores com
+o objetivo de obter ofertas sobre os itens nelas relacionados. A partir dos
+orçamentos recebidos, o usuário pode realizar a tomada de decisão com base
+nos melhores preços, condições de pagamento e prazo de entrega antes de
+decidir com quais fornecedores pretende realizar o pedido de compra.
+
+      Acessando a página Cotações, será exibida a lista com as cotações
+criadas, relacionadas pelas seguintes informações:
+
+
+
+
+- Número: numeração sequencial das cotações por ordem de criação.
+
+- Data: data de criação da cotação de preço.
+
+- Responsável: usuário responsável pela criação da cotação de preço.
+
+- Detalhes: visualização de detalhes da cotação.
+
+- Orçamentos: quantidade de orçamentos enviados proporcional ao número de
+fornecedores selecionados para a cotação de preços.
+- Status: possíveis estados da cotação.
+
+      Aberto = cotação em andamento.
+
+      Finalizado = cotação não permite mais o recebimento de preços dos
+      fornecedores.
+
+      Encerrada = cotação consolidada e transformada em pedido de
+      compras.
+
+
+
+                    5.1 Criando cotação de preços
+        Clicando no botão “+ Nova cotação”, iremos realizar os 4 passos para a
+criação de um novo registro. Os passos são divididos em, escolha das
+solicitações, revisão dos itens, escolha dos fornecedores e resumo.
+
+      Iniciando pelo passo 1, o usuário irá visualizar a lista de solicitações
+aprovadas. Selecione um ou mais registros da lista, podendo estes serem de
+uma mesma empresa, ou combinados de origens diferentes.
+
+
+
+
+       Caso necessário, confira novamente os itens das solicitações clicando
+no botão “visualizar”. É possível reordenar a lista, através das colunas data e
+empresa e pesquisar entre os registros utilizando o campo localizado no canto
+da tela.
+        Seguindo para o passo 2, serão exibidos na tela os itens referentes às
+solicitações selecionadas no passo anterior. Aqui é possível editar a
+quantidade de itens solicitados, para isso clique no ícone “ ”.
+
+
+
+
+      Ao realizar a edição da quantidade, caso o item tenha sido solicitado por
+mais de uma empresa, é necessário informar o valor a ser alterada para cada
+uma delas.
+
+
+
+
+      Alterando a quantidade solicitada, o subtotal da cotação, estimado com
+base no custo unitário do item, também será recalculado. Após confirmar as
+quantidades que deseja enviar no orçamento, clique no botão “próximo” para
+avançar para o passo de seleção do fornecedor.
+       Avançando para o passo 3, iremos selecionar os fornecedores que
+receberão o formulário de orçamento relacionado a essa cotação. Deve ser
+selecionado ao menos um fornecedor para prosseguir com a cotação.
+
+
+
+
+       É possível ordenar a listagem de fornecedores através da coluna razão
+social e localizar registros através do campo de pesquisa utilizando as
+informações das colunas razão social, CNPJ ou e-mail. Os fornecedores
+exibidos na tela, são aquele sincronizados conforme demonstrado na sessão
+3.4 desse manual.
+
+      A seguir iremos para o passo final da criação da cotação, a revisão.
+
+
+
+
+      No passo 4, será apresentado o resumo da cotação. No canto superior
+esquerdo, serão exibidas as solicitações selecionadas no passo 1. No canto
+superior direito, serão exibidos os fornecedores selecionados no passo 3.
+
+       No canto inferior esquerdo, será solicitado ao usuário selecionar qual
+endereço de entrega será enviado para o fornecedor para cálculo do frete e
+prazo de entrega. As opções serão exibidas de acordo com a empresas que
+tiveram uma solicitação de compra relacionada a essa cotação.
+
+       No canto inferior direito, há um campo para observações que serão
+impressas no pedido de compras do fornecedor. Ao revisar todos os campos,
+clique em salvar.
+
+       Após gravar a cotação, o usuário será retornado à página de cotações e
+durante esse processo a API envia aos fornecedores selecionados um e-mail
+com link de acesso ao formulário de cotação, que veremos a seguir.
+
+
+
+                       5.2 Formulário de cotação
+       Ao acessar o link enviado por e-mail, o fornecedor terá acesso ao
+formulário de cotação de preço. Nele além de fornecer o preço unitário dos
+itens, será também informada a condição de pagamento, tipo de frete e prazo
+de entrega.
+
+
+
+
+       Em itens da cotação, o fornecedor deve preencher o campo “preço
+unitário” dos itens que possuir. Na coluna “imposto incluso”, marcar se o valor
+do item já tem o valor do imposto incidente.
+
+      A medida em que a lista é preenchida, é indicado no campo
+“preenchidos”, os itens ainda sem valor preenchido serão totalizados no campo
+“restante” conforme mostra o exemplo abaixo:
+
+
+
+
+       Em condições de pagamento, o fornecedor irá selecionar o tipo de
+modalidade (dinheiro, cheque, cartão e faturado). Caso a modalidade seja
+diferente de dinheiro, o fornecedor deve informar, o prazo da 1ª parcela (em
+dias), o número de parcelas, o prazo
+entre as parcelas (em dias).
+
+       Em relação a entrega e frete,
+devem ser preenchidos os campos,
+prazo de entrega (em dias), o tipo do
+frete (FOB ou CIF) e o valor caso o frete
+seja por conta do consumidor.
+
+        Caso existam descontos e
+acréscimos o fornecedor também pode
+inclui-los no formulário.
+
+      Após finalizar o preenchimento, o
+fornecedor deve clicar no botão “enviar”.
+Uma vez enviado o formulário, o
+fornecedor não consegue editar os
+valores a não ser que um novo
+formulário        seja        reenviado.
+                        5.3 Detalhes da cotação
+       Após gravada, é possível acessar as informações da cotação clicando
+no botão detalhes. A partir dessa tela, iremos acompanhar as respostas dos
+fornecedores através do formulário de cotação, analisar as melhores ofertas e
+realizar e decidir qual a quantidade a ser comprada.
+
+
+
+
+       No cabeçalho, iremos visualizar os dados principais da cotação e o
+status atual.
+
+        No card “Itens”, são listados os produtos/combustíveis pela sua
+descrição, custo unitário (conforme custo informado na solicitação), quantidade
+solicitada e quantidade orçada (a quantidade orçada poderá ser diferente da
+quantidade solicitada quando o usuário durante a criação da cotação editar a
+quantidade no passo 2).
+
+      No card “Valor estimado da cotação”, é totalizada a cotação com base
+na coluna custo unitário e a quantidade orçada. A medida que os fornecedores
+enviam os formulários de cotação de preço, o valor estimado com base no
+preço de custo ofertado por eles também será totalizado com base na
+quantidade orçada dos itens.
+      Ao lado direito, serão apresentados os cards dos Fornecedores, de
+acordo com quantidade selecionada no passo 3 da criação da cotação.
+
+      O cabeçalho do card será preenchido com a razão social do fornecedor.
+Passando o mouse sobre o ícone “i” é possível visualizar detalhes sobre o
+contato do fornecedor.
+
+       Quando o fornecedor enviar o formulário de cotação, seu card será
+exibido conforme a imagem abaixo, com o preço unitário ofertado para cara
+item cotado.
+
+      Para visualizar detalhes de condição de pagamento, frete e prazo de
+entrega, posicione o mouse sobre o ícone “i” no subtotal do card.
+        O formulário de cotação de preços é enviado ao fornecedor quando a
+cotação é gravada, se por algum motivo ele não receber o e-mail com o link, ou
+por algum motivo quiser enviar nova oferta de preços e condições de
+pagamento, basta realizar o reenvio utilizando o botão “Reenviar formulário de
+orçamento”.
+
+
+
+
+        Para reenviar o formulário, basta selecionar o fornecedor desejado. Na
+coluna “status de resposta” e possível verificar quais os fornecedores já
+enviaram a resposta do formulário.
+              5.4 Finalizando e encerrando a cotação
+         Quando a cotação receber uma quantidade satisfatória de orçamentos
+ou o usuário não desejar mais receber novos formulários de cotação de preço,
+podemos FINALIZAR a cotação. Para esse procedimento, basta acessar a tela
+de detalhes da cotação e clicar no botão finalizar.
+
+
+
+
+         Para auxiliar na tomada de decisões pela melhor compra, a tela de
+detalhes da cotação irá destacar os menores e maiores preços, prazos de
+entrega e condições de pagamento. O destaque será feito sempre entre o
+maior e o menor valor, conforme mostra o exemplo abaixo.
+
+
+
+
+         As informações sobre condição de pagamento, frete e prazo de
+entrega também são comparadas entre os fornecedores e podem ser
+visualizadas no ícone “i” no subtotal do card.
+         Para facilitar ainda mais a comparação, e possível ocultar o card de
+alguns fornecedores, clicando no ícone “ ” localizado no card de estimativa de
+valor da cotação. Após finalizar a cotação e analisar as melhores condições, o
+usuário deve informar o quanto irá comprar com cada fornecedor.
+
+          Para isso, clique no botão “editar” para habilitar a edição da cotação e
+utilize a coluna “comprar” do card do fornecedor para informar a quantidade
+que deseja adquirir de cada fornecedor.
+
+
+
+
+         Caso o item esteja sendo cotado para mais de uma empresa,
+devemos informar a quantidade que será adquirida por cada uma delas, pois o
+pedido de compra que será gerado ao encerrar a cotação, será único por
+empresa. Na coluna “Qtde”, o usuário informa quantas unidades irá comprar na
+coluna “requisitado”, é exibida a quantidade que foi cotada no orçamento.
+
+        Para “Comprar todos os itens desse fornecedor”, basta marcar a
+opção no card do fornecedor, para que a quantidade seja preenchida
+automaticamente. Para excluir um item que não deseja enviar no pedido de
+compras, basta desmarcá-lo no card de itens, através da coluna de seleção.
+        Após finalizar a edição da cotação, informando as quantidades
+desejadas, clique em salvar. Quando não houver nenhuma alteração a ser feita
+na cotação e todas as decisões de compra tiverem sido tomadas, clique no
+botão “ENCERRAR” na tela de cotação para que sejam gerados os pedidos
+de compra.
+
+         Uma vez encerrada a cotação, não é permitido nenhuma alteração em
+seu registro.
+                         6. Pedido de compras
+      Ao encerrar a cotação de preços, serão gerados os pedidos de compras
+para cada fornecedor e empresa relacionados a essa cotação de acordo com a
+quantidade a comprada.
+
+       Na página de pedidos de compras, serão exibidos por padrão os pedidos
+com status PENDENTE, que aguardam aprovação para serem encaminhados
+aos fornecedores e exportados para o LBCGAS.
+
+
+
+
+       Alterando o status para APROVADO, será exibido ao usuário a
+confirmação de envio do relatório de pedido de compras ao fornecedor.
+
+
+
+
+      Após a aprovação do pedido, serão habilitados os botões de download
+do relatório em PDF      e também a opção de reenviar         ao e-mail do
+fornecedor.
+      Ao acessar opção Pedidos de compras no LBCGAS (Movimentações >
+Pedidos de compra), serão importados automaticamente os pedidos gerados
+através do portal.
+
+      A coluna “origem” irá identificar pedidos de compras que tenham sido
+cadastrados manualmente pelo LBCGAS ou pelo portal do Gestão de compras.
+                    7. Perfil de acesso e usuários
+       O portal de Gestão de compras permite que o usuário dono do
+Workspace possa convidar outros usuários para compartilhar informações e
+trabalhar em conjunto. Para convidar outros usuários é necessário que antes,
+seja definido ao menos um perfil de acesso para que seja atribuído a esse
+usuário convidado definindo assim quais as permissões ele terá em cada uma
+das páginas.
+
+     A seguir iremos realizar o cadastro de um perfil de acesso, e convidar
+um novo usuário para o Workspace criado.
+
+                   7.1 Criando um perfil de acesso
+       Acessando o menu do usuário, clique na opção Perfil de acesso. Será
+exibido na tela a listagem de perfis cadastrados. Caso ainda não tenha
+realizado o cadastro, clique no botão “novo perfil” para realizar a ação.
+
+
+
+
+       Para cadastrar um novo perfil, informa uma descrição que melhor defina
+o seu tipo. Em seguida em “definição de acesso”, selecione na coluna acesso o
+tipo de interação que os usuários convidados poderão ter para cada uma das
+páginas.
+      Os tipos de acesso são classificados em:
+
+      Total: o usuário tem todas as permissões de interação com a página.
+      Leitura: o usuário pode apenas visualizar a página.
+      Negado: o usuário não tem acesso a página.
+
+      Após configurar as definições do perfil de acesso, é possível definir se
+esse perfil será utilizado como padrão ao convidar novos usuário para seu
+workspace. Apenas um perfil de acesso pode ser utilizado como padrão.
+
+        É possível editar “ ” ou excluir “ ” um perfil de acesso, para isto basta
+utilizar os botões de ação na lista de perfis. Não é permitido a exclusão de um
+perfil de acesso que já esteja vinculado a um usuário, para isso é necessário
+alterar o perfil do usuário antes de realizar a exclusão. A mesma regra se aplica
+quando o perfil estiver definido como padrão para novos cadastros.
+                   7.2 Convidando novos usuários
+      Para convidar um usuário para um determinado Workspace, é
+necessário que ele esteja previamente cadastrado no portal de Gestão de
+compras.
+
+      Acessando a opção indicada no menu lateral, será exibida a página de
+gerenciamento de usuários. Aqui são listados os usuários que foram
+convidados para esse workspace, a data em que foram incluídos, o qual o perfil
+de acesso atual.
+
+      Para convidar um novo usuário clique no botão “+ convidar”.
+
+
+
+
+       No formulário que será exibido, informe o endereço de e-mail do usuário
+no primeiro campo e pressione o botão “+” para confirmar a inclusão. É
+possível convidar mais de um usuário por vez, para isso basta informar os e-
+mails separados por ponto e vírgula.
+      Em seguida escolha o perfil de acesso que será atribuído a esse
+usuário. O perfil de acesso padrão que foi definido anteriormente, será
+automaticamente selecionado.
+
+      Após preencher todos os campos basta enviar o convite.
+
+
+
+                      7.3 Alterando o Workspace
+       Para alternar entre o seu workspace padrão e
+outro que tenha sido convidado, basta clicar no
+nome do workspace no menu do usuário, e alternar
+entre eles.
+
+       O último  workspace     acessado   será
+armazenado como padrão para os próximos acesso
+ao site.
+

@@ -1,0 +1,70 @@
+                             LBC AVIATION
+      A partir da versão 9.97 DEVELOP do LBCGAS está disponível o registro
+do consumo de Aeronaves no LBCGAS, através do LBCAviation.
+
+Ative o módulo criando o arquivo AVIATION.ON dentro da EMP, configure um
+novo atalho do LBCGAS e informe o parâmetro /AVIATIONLANCAMENTO. Ao
+executar o atalho configurado identifique a aeronave pelo seu prefixo ou
+identifique o cliente pelo seu nome ou código. Após identificação informe o
+volume do abastecimento, o número do cupom e registre.
+
+
+
+
+Depois de registrar o consumo será exibido o resumo do lançamento. Também
+é possível que seja verificado o histórico de registros a partir do botão Ver
+lançamentos.
+
+
+
+
+OBS! Caso exista algum usuário específico para a realização dos lançamentos,
+informe seu login no arquivo AVIATION_LANÇAMENTO.INI, dentro da EMP.
+Neste cenário, é dispensável a configuração de um novo atalho, pois na
+execução padrão do LBCGAS o sistema exibirá a tela do Aviation
+automaticamente.
+ATENÇÃO! Os consumos registrados não podem ser excluídos a partir da tela
+de lançamento ou de exibição do histórico. Qualquer ajuste ou correção devem
+ser realizados a partir do Fechamento de caixa, no LBCGAS.
+
+   ❖​ CONSULTA DE AERONAVES E EMPRESAS
+
+      A partir da versão 10.47t Develop do LBCGAS, está disponível o recurso
+de consulta dos clientes com base no prefixo da aeronave ou na identificação
+do mesmo.
+
+OBS! Atualmente, este recurso é independente da funcionalidade de registro
+dos consumos, ou seja, são utilizações distintas.
+
+Com o módulo ativado, configure um novo atalho do LBCGAS e informe o
+parâmetro /AVIATION-CONSULTA. Ao executar o atalho configurado selecione
+a opção de pesquisa (Prefixo, CPF/CNPJ, Nome), informe o critério de
+pesquisa e utilize o ENTER para que sejam apresentados os dados do cliente.
+
+
+
+
+OBS! Caso exista algum usuário específico para a realização das consultas,
+informe seu login no arquivo AVIATION_CONSULTA.INI, dentro da EMP. Neste
+cenário, é dispensável a configuração de um novo atalho, pois na execução
+padrão do LBCGAS o sistema exibirá a tela de consulta automaticamente.
+      ❖​ LBCGAS
+
+       No LBCGAS é feita a importação dos consumos registrados no
+LBCAviation. No menu Movimentações > Fechamento de caixa, selecione ou
+inclua um novo caixa, acesse a aba de Recebimentos de Vale-cliente e utilize
+o botão   para poder realizar a importação dos lançamentos registrados.
+
+
+
+
+A partir do registro dos lançamentos no fechamento de caixa, os mesmos
+estarão disponíveis para faturamento do cliente e outras operações
+relacionadas à rotina de Vale-cliente.1
+
+
+
+
+1
+    Versão do documento: SET/2026
+

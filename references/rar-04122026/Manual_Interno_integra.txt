@@ -1,0 +1,243 @@
+ MANUAL INTERNO
+
+
+INTEGRAÇÃO SOUTAG
+                                                          SUMÁRIO
+
+Sumário
+1.   Introdução .......................................................................................................................... 3
+2.   Pré-requisitos .................................................................................................................... 3
+3.   Configuração ..................................................................................................................... 4
+4.   Processo de utilização .................................................................................................... 6
+5.   Relatórios ........................................................................................................................... 7
+6.   Regras para identificação de um abastecimento de origem SOUTAG .............. 8
+7.   Fluxo de envio de dados .............................................................................................. 10
+8.   Informações adicionais ................................................................................................ 13
+                                1. Introdução
+Este documento descreve os procedimentos necessários para configurar a
+integração com a Soutag.
+
+A integração utilizará a string de automação no espaço originalmente destinado
+ao IdentifId do frentista(RFID). Durante o abastecimento via Soutag, esse campo
+será redefinido para armazenar informações essenciais do abastecimento,
+substituindo a identificação do frentista.
+
+                              2. Pré-requisitos
+Para realizar esse processo é preciso que o estabelecimento contenha os
+seguintes requisitos.
+
+         ● Licença – Integração BI (5029) - Server BI ativo para sincronização
+           do cadastro de vendedores e envio das vendas.
+
+         ● Versão do LBCGAS superior a v.10.03 Develop;
+
+         ● Versão do LBCAUTOMAÇÃO superior a v.35.96 Develop;
+
+         ● Versão do LBCPDV superior a v.45.94 Develop
+                              3. Configuração
+Todo o processo descrito a seguir deve ser acompanhado por um técnico da
+LBC para assegurar o sucesso da integração.
+
+Para habilitar a configuração, acesse a aba Utilitários > Configurações >
+Integrações > Soutag.
+
+Após habilitar a configuração é preciso preencher dois campos:
+
+1. Endereço do servidor (GasMobile service): O campo não é mais utilizado
+e será removido em futuras versões.
+
+2. Chave API (apiKey): Nesse campo iremos preencher com a chave da API
+que gerada ao cadastrar o posto na plataforma da GasMobile.
+
+3.Opção para habilitarmos a emissão automática. A emissão será realizada
+nos abastecimentos solicitados pela soutag que possuam uma forma de
+pagamento válida. ATENÇÃO! Para o correto funcionamento da emissão, é
+necessário que a emissão automática também esteja ativa em: Configuração >
+Módulo PDV > Emissão automática > Habilitar impressão automática.
+
+
+
+
+Após concluir os passos anteriores, é necessário exportar os dados para o PDV
+acessando Utilitários > Exportação de dados para o PDV.
+ATENÇÃO! Após a ativação da configuração, é necessário reiniciar o server BI.
+Crie o arquivo "soutag.start" dentro do diretório de instalação do LBCGas,
+inserindo a data de ativação da integração. Em seguida, reinicie o Server BI para
+forçar o envio das informações de vendedores. Caso contrário, o envio ocorrerá
+automaticamente em até 30 minutos, dependendo da última execução da thread.
+Caso não seja criado o arquivo "soutag.start" o envio das informações ocorrerá
+por volta das 01:00 e 06:00 do dia seguinte.
+
+Quando os dados forem recebidos no LBCPDV, realize a atualização e, em
+seguida, reinicie o MÓDULOS SERVIDOR - LBCPDV, localizado minimizado ao
+lado do relógio na barra de tarefas. Após o fechamento, ele será reiniciado
+automaticamente em 60 segundos.
+                          4. Processo de utilização
+A utilização da integração Soutag funciona através do aplicativo “HGF”, cujo app
+está disponível em todas as plataformas das adquirentes de cartões, com isso o
+app roda diretamente no SmartPOS do Cliente (Posto), sendo necessário baixar
+o app da Soutag, ativar o Terminal junto a Equipe de Suporte da HGF.
+
+Todo o processo de instalação do aplicativo será realizado pela equipe da
+Soutag.
+
+Com o aplicativo habilitado e operando no terminal o frentista tem a possibilidade
+de realizar o PRESET de acordo com o volume ou o valor que o cliente desejar.
+
+Após finalizado o abastecimento, ele será exibido na tela de vendas do LBCPDV
+na coloração laranja e poderá ser finalizado como os demais abastecimentos.
+
+
+
+
+Quando houver o símbolo “+” no final, significa que este abastecimento está
+com um cliente identificado.
+                                 5. Relatórios
+No LBCGAS na aba de Relatórios temos a opção de gerar o “Abastecimentos
+via Soutag”. Esse relatório é gerado no formato de PDF e é possível realizar
+filtros de “Cliente” e “Período”.
+
+
+
+
+O objetivo do relatório é visualizar os abastecimentos que vieram da SOUTAG e
+fornece uma visão geral, oferecendo assim uma possibilidade de monitorar o
+desempenho da integração.
+
+
+
+
+O relatório também pode ser gerado em rede, acessível através da aba
+relatórios da rede. Esse relatório pode ser gerado das seguintes maneiras:
+
+   •   Modelo sintético: Exibe os abastecimentos consolidados por tipo de
+       combustível dentro do período, com detalhamento por empresas.
+
+   •   Modelo analítico: Apresenta os abastecimentos detalhados no período,
+       também com detalhamento por empresas.
+   6. Regras para identificação de um abastecimento de origem
+                              SOUTAG
+Para identificar que um abastecimento tem origem Soutag, o sistema verificará
+a string de automação utilizada no espaço originalmente dedicado ao IdentifId
+(RFID). Durante a operação de abastecimento via Soutag, esse campo será
+modificado para conter informações relevantes do abastecimento, permitindo ao
+sistema interpretar corretamente os dados e aplicar as regras correspondentes.
+
+A string é composta por cinco partes, possuindo ao todo 16 caracteres:
+
+(AAAFFFFFCCCCCPPS)
+
+   •   A [03]: Assinatura Soutag (ABC) – hexadecimal
+
+   •   F [05]: Código do frentista no PDV – decimal
+
+   •   C [05]: Código do cliente – decimal
+
+   •   P [02]: Código da forma de pagamento – decimal
+
+   •   S [01]: Comando do sistema (0-9) – decimal
+
+String de exemplo: ABC0350103447220
+
+   •   ABC → Identifica abastecimento Soutag.
+
+   •   03501 → Código do frentista no PDV.
+
+   •   03447 → Código do cliente no PDV.
+
+   •   22 → Código da forma de pagamento.
+
+   •   0 → Comando do sistema.
+Regras de Identificação e Aplicação no PDV
+
+O último caractere da string define as regras e restrições do abastecimento,
+conforme a tabela a seguir:
+                       7. Fluxo de envio de dados
+Através o Server BI, são enviadas diariamente as vendas consolidadas por
+combustível e por posto, e o cadastro de vendedores entre as 01:00 e 06:00. O
+envio das informações de vendas tem como requisito a importação dos caixas,
+para garantir que toda a movimentação foi exportada, existem algumas regras e
+parâmetros que são utilizados:
+
+• As vendas são enviadas com D-2. Ou seja, no horário programado, serão
+enviadas as informações de 2 dias anteriores a data atual.
+
+• Além da última movimentação enviada, também serão enviadas informações
+de 2 dias anteriores, garantindo assim que qualquer atraso na importação dos
+caixas seja comtemplado em algum envio.
+
+• O envio é feito para todas as empresas que possuem o módulo SOUTAG ativo.
+
+• A cada envio, é gravado no log “Thr_Soutag_MM-AAAA.LOG”, na pasta COMIS
+de cada empresa, o retorno do sucesso ou eventuais falhas no disparo da
+comunicação com a SOUTAG.
+
+• A cada envio, é gravado na pasta “…\COMISS\SouTAG”, o Json enviado com
+as informações de vendas e vendedores. Nesta pasta sempre serão
+armazenados os 7 últimos arquivo enviados.
+
+• As informações sobre o cadastro de vendedores com cartão RFid vinculados,
+são enviados apenas quando ocorre uma exportação para o PDV, identificando
+assim que houve uma alteração no cadastro.
+
+• Para forçar o envio das informações do cadastro de vendedores e das vendas,
+caso necessário, crie um arquivo chamado "soutag.start" dentro do diretório de
+instalação do LBCGas. Na primeira linha do arquivo, informe a data base
+desejada para a exportação. O envio dos dados não ocorrerá imediatamente;
+será necessário aguardar a próxima execução da thread, o que pode levar até
+30 minutos, dependendo do horário da última execução.
+Json de vendas consolidadas
+
+As informações enviadas no Json, são baseadas no relatório sintético de
+Abastecimentos via SOUTAG. Abaixo um exemplo do Json, e das informações
+exibidas no relatório.
+
+
+
+
+IMPORTANTE: Caso o relatório esteja sem informações, devido à falta de
+importação de caixa é necessário revisar a importação antes do próximo envio.
+Para situações em que houve falha no PDV durante a integração com os
+abastecimentos, tais vendas não serão visualizadas no relatório e
+consequentemente não serão enviadas na exportação.
+Json de vendedores
+
+As informações enviadas no Json, são baseadas no cadastro de usuários e
+cartões RFID. Abaixo um exemplo do Json e as informações dos cadastros.
+
+
+
+
+Cadastro do usuário:
+
+
+
+
+Cadastro do cartão RFID:
+                          8. Informações adicionais
+•   Caso um abastecimento Soutag esteja com cliente identificado a emissão de
+    cupom acontecerá de forma exclusiva, não é permitido incluir outros itens.
+    Também não é possível modificar o cliente, placa ou KM.
+•    Para abastecimentos que foram integrados sem cliente, estes podem ser
+    baixados junto com os demais itens, ficando a critério do operador.
+•   Não é permitido alterar o STATUS do abastecimento para recebido utilizando
+    “R”.
+•   Quando for realizado o pagamento via LBCPOS, será alterado para as cores
+    padrões do POS.
+•   A SOUTAG é responsável pelo cadastro de clientes, que é realizado de forma
+    manual em sua plataforma. O código do cliente nos é enviado no campo
+    idCliente. A busca do cliente é realizada com base neste código. Quando o
+    código não for válido, não realizaremos a identificação do cliente, para evitar
+    a associação de um cliente indesejado ao abastecimento.
+•   Após realizar o abastecimento via preset, a SOUTAG retornar o bico para o
+    preço original, que é o mesmo que enviamos na exportação. Inicialmente não
+    temos o controle sobre qual o preço a SOUTAG irá praticar em seus preset,
+    visualizamos o preço após ler o abastecimento na placa.
+•   Exportação do cadastro de vendedores, ocorrerá sempre que LBCPDV
+    recebe uma atualização de dados do LBCGAS.
+•   Exportação do cadastro de bicos com preço, será enviado em dois
+    momentos: Quando aberto o servidor de módulos, e quando alterado o preço
+    na bomba, ou estrutura do bico. (Importante destacar que o preço enviado é
+    o que está sendo praticado na bomba(PPL_COMUM))
+•   É possivel consultar a última exportação no servidor de módulos.
+

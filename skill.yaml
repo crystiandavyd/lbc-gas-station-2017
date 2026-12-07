@@ -1,5 +1,5 @@
 name: "lbc-gas-station"
 title: "LBC Gas Station - Manual do Modulo Gerencial"
-description: "Use os manuais do LBC Gas Station e do LBC POS para explicar e executar procedimentos do modulo gerencial, do PDV, de integracoes e de relatorios de rede, como fechamento de caixa, medicao de tanques, entrada de notas, LBC POS e Gestor Tributario."
+description: "Use os manuais do LBC Gas Station e do LBC POS para explicar e executar procedimentos do modulo gerencial, do PDV, de integracoes e de relatorios de rede, como fechamento de caixa, medicao de tanques, entrada de notas, LBC POS e Gestor Tributario, incluindo as atualizacoes de 2026 sobre reforma tributaria, biometria, 99 Abastece no POS, BR Mania, Prime Pay, Shell Box e novos modelos de notas."
 category: "Work and knowledge"
 include_in_prompt: true

@@ -1,0 +1,105 @@
+ PREÇO ESPECIAL POR RFID: CONFIGURAÇÃO DE NÍVEL DE
+                      PREÇO
+      A partir da versão 51.77 Develop do LBCPDV e 36.07 do
+LBCAutomacao, é possível realizar o cadastro de preços especiais nas placas
+de automação Companytech e Eztech, utilizando-se do recurso de Nivel de
+preços dessas automações.
+
+Este recurso term o objetivo de otimizar o processo de Alteração de preços via
+RFID, visto que, com sua utilização, o preço especial será alterado diretamente
+pela placa automação.
+
+A automação Companytech possui este recurso disponível desde as versões
+45.59 Develop do LBCPDV e 35.93 do LBCAutomacao.
+
+   ❖​ ENVIO DOS PREÇOS PARA AUTOMAÇÃO
+
+Os preços especiais serão cadastrados na placa a partir do LBCAutomacao,
+durante o processo de Atualização de preços nas bombas realizado a partir
+do LBCPDV para alterações imediatas. Porém, é preciso que esses preços
+tenham sido cadastrados em tabela de Preço especial e a mesma seja
+identificada no arquivo NivelPrecoPorTabela.INI
+
+OBS! A tabela que será identificada no arquivo não deve possuir acentuação
+ou outros caracteres especiais e precisa ser exportada para o PDV.
+
+O arquivo de configuração está disponível na pasta Instalação, do pacote de
+versão do LBCPDV, e deve ser colocado dentro da pasta DATA para utilização.
+Sua configuração será apresentada a seguir, conforme a automação utilizada.
+OBS! A quantidade de preços que podem ser cadastrados no concentrador vai
+depender da marca/modelo do equipamento.
+
+   ❖​ EZTECH
+
+Nas automações Eztech é possível realizar o cadastro de dois preços de
+venda. Sendo eles identificados como:
+   ●​ Preco1 - preço à vista - O preço que é mostrado no visor da bomba,
+      por padrão.
+   ●​ Preco2 - preço especial - Preço cadastrado a partir de tabela de preço
+      especial.
+
+Para envio do preço especial (Preco2), identifique a tabela referente ao preço,
+configurando o arquivo da seguinte forma:
+   ➔​ A opção “Ativo” deve estar definida como SIM;
+   ➔​ A opção “NomeTabela_NivelUm” deve ter o nome da tabela;
+   ➔​ A opção “NomeTabela_NivelDois” será ignorada pois não está
+       disponível para a Eztech;
+   ➔​ A opção “PlacaEztech” deve estar definida como SIM.
+
+
+
+
+Durante a alteração dos preços de venda, o sistema exibirá rapidamente os
+preços que estão sendo envidados na alteração, conforme imagem abaixo.
+Após a alteração dos preços, os preços enviados poderão ser verificados no
+log padrão do LBCAUTOMACAO ou no aplicativo da Eztech.
+
+
+
+
+   ❖​ COMPANYTECH
+
+Nas automações Companytec é possível realizar o cadastro de até três preços
+de venda. Sendo eles identificados como:
+   ●​ Nível 0 - preço à vista. O preço que é mostrado no visor da bomba, por
+      padrão.
+   ●​ Nível 1 - preço crédito. Preço cadastrado a partir de tabela de preço
+      especial.
+   ●​ Nível 2 - preço débito. Preço cadastrado a partir de tabela de preço
+      especial.
+
+Para envio dos preços especiais (Nivel 1 e Nivel 2), identifique a tabela
+referente ao preço, configurando o arquivo da seguinte forma:
+    ➔​ A opção “Ativo” deve estar definida como SIM;
+    ➔​ A opção “NomeTabela_NivelUm” deve ter o nome da tabela de preço
+       especial que contém os preços de Nivel 1;
+    ➔​ A opção “NomeTabela_NivelDois” não é obrigatória, mas pode ser
+       preenchida com o nome da tabela que contém os preços de Nivel 2;
+    ➔​ A opção “PlacaEztech” deve estar definida como NÃO.
+Durante a alteração dos preços de venda, o sistema exibirá rapidamente os
+preços que estão sendo envidados na alteração, conforme imagem abaixo.
+
+
+
+
+Após a alteração dos preços, os preços enviados poderão ser verificados no
+log padrão do LBCAUTOMACAO ou no aplicativo da Companytech.
+
+      ❖​ IMPORTANTE
+
+Para utilizar os Niveis de preços nas automações é preciso que o Técnico de
+Automação realize a configuração dos respectivos cartões de Identifid que irão
+ser utilizados para alteração dos preços, assim como, verificar a
+compatibilidade da placa com esse recurso.
+
+ATENÇÃO! Nesta modalidade de configuração não é preciso habilitar a opção
+para “Permitir que esta tabela de preços seja aplicada diretamente na bomba, a
+a partir da leitura de cartões com tecnologia RFID”, no cadastro da tabela de
+preço especial no LBCGAS.1
+
+
+
+
+1
+    Versão do documento: AGO/2026
+

@@ -1,0 +1,44 @@
+  LBCGAS: ENTRADA DE NOTAS - DESTACAR ORIGEM DOS
+       COMBUSTIVEIS EM NOTAS DE DEVOLUÇÃO
+       A partir da versão 10.53t Develop do LBCGAS, está disponível o
+destaque da Origem dos combustíveis nas notas de devolução de
+combustíveis com tributação monofásica. O objetivo é garantir que essas
+notas repliquem as informações das origens informadas nas notas originais.
+
+OBS! Para registro dessas informações, a nota de devolução deve ser gerada
+a partir da tela de Entrada de notas > Opção Gerar nota de devolução da
+nota fiscal selecionada.
+
+Durante o processo de geração da nota, na última etapa, onde são
+apresentadas as observações da nota, agora também são exibidos os campos
+para preenchimento das informações da origem do combustível:
+   ●​ Indicador de importação - 0 para Nacional / 1 para Importadado;
+   ●​ UF - Estado de origem do combustível;
+   ●​ Percentual de origem da UF - Percentual correspondente a UF.
+
+Estas informações podem ser preenchidas manualmente, através do duplo
+clique/Enter sobre o campo selecionado, ou importadas automaticamente do
+XML, caso a nota de entrada tenha sido registrada via Manifestação do
+destinatário.
+
+
+
+
+No lançamento manual, caso seja necessário informar mais de uma origem
+para um determinado combustível, utilize o INSERT para informar o novo
+percentual. Para exclusão de algum lançamento utilize o CTRL+DEL.
+Os percentuais informados devem totalizar 100%, por combustível, para que
+seja possível o registro das informações e geração da nota de devolução.
+
+
+
+
+Na emissão da NFe, a informação será destacada no XML, conforme
+informações registradas durante o processo de devolução.1
+
+
+
+
+1
+    Versão do documento: NOV/2026
+

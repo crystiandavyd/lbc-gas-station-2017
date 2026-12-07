@@ -1,0 +1,12 @@
+ LBCPDV - Melhoria no processo de fechamento de caixa, para
+      turnos referenciados a loja (venda de produtos).
+
+
+      A partir da versão 43.59 Develop do LBCPDV, ao fechar um turno que não
+possui bicos selecionados, o processo de fechamento não irá apresentar a tela
+de fechamento de encerrantes finais (tela abaixo).
+
+      O intuito dessa novidade é promover melhoria no processo, tornando o
+dia a dia do usuário mais fácil, simplificando o procedimento quando não
+necessário aplicar a leitura dos encerrantes.
+

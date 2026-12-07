@@ -1,0 +1,24 @@
+      LBCGAS: ADIANTAMENTO DE CLIENTE - IMPRESSÃO DO
+                     SALDO DISPONÍVEL
+       A partir das versões 10.25z Develop do LBCGAS e 49.48 Develop do
+LBCPDV, está disponível a funcionalidade de exibir o saldo disponível do
+cliente, na via adicional de nota a prazo, quando habilitado o Adiantamento de
+clientes/fornecedores. O objetivo é possibilitar ao consumidor visualizar seu
+saldo disponível a cada consumo realizado.
+
+Para utilização, no LBCGAS, marque a opção “Imprimir no comprovante
+adicional de nota a prazo o saldo disponível para consumo”, em Utilitários
+> Configurações > Financeiro > Adiantamento cliente/fornecedor.
+
+
+
+
+Após o consumo, a via adicional do cupom exibirá a informação “Saldo
+disponível para consumo”, referente ao saldo do cliente após o consumo.1
+
+
+
+
+1
+    Versão do documento: DEZ/2025
+

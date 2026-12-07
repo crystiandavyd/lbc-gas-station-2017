@@ -1,0 +1,524 @@
+MANUAL INTERNO
+
+
+SALES MONITOR
+
+
+
+
+    VERSÃO: 1.0.4
+
+   Novembro de 2023
+                                                SUMÁRIO
+
+
+1. Apresentação.................................................................................................5
+
+         1.1 Objetivo..............................................................................................5
+
+2. Pré-requisitos.................................................................................................5
+
+3. Ativação e configuração...............................................................................6
+
+         3.1 Cadastro de usuário..........................................................................6
+
+         3.2 Ativação do SERVER BI....................................................................7
+
+         3.3 Ativação LBC AutConnector............................................................8
+
+         3.4 Ativação do Sales Monitor...............................................................9
+
+4. Modelo operacional.....................................................................................10
+
+5. Sales Monitor...............................................................................................11
+
+         5.1 Página Início....................................................................................11
+
+         5.2 Página Rede.....................................................................................13
+
+                   5.2.1 Venda por combustível na rede...........................................14
+
+                   5.2.2 Estoque atual na rede..........................................................15
+
+         5.3 Card do posto..................................................................................15
+
+                   5.3.1 Comparativo de vendas.......................................................15
+
+                   5.3.2 Vendas por combustível......................................................16
+
+                   5.3.3 Estoque atual.......................................................................17
+
+                   5.3.4 Resumo de vendas..............................................................17
+
+                   5.3.5 Resumo de vendas por turno..............................................18
+
+                   5.3.6 Resumo de vendas por grupo de produtos.........................18
+
+                   5.3.7 Resumo de vendas por vendedor........................................19
+6. Página Ajuda................................................................................................20
+
+7. FAQ...............................................................................................................21
+
+8. Atualizações.................................................................................................22
+Controle de versão
+Versão   Responsável        Data atualização   Alterações
+1.0.0    Vitor Marum Cruz   22/08/2022         Criação do documento
+1.0.1    Vitor Marum Cruz   14/11/2022         Atualização 2.1.00.221114
+1.0.2    Vitor Marum Cruz   29/11/2022         Atualização 2.1.00.221129
+1.0.3    Vitor Marum Cruz   02/12/2023         Revisão dos pré-requisitos
+1.0.4    Vitor Marum Cruz   16/11/2023         Atualização 2.2.01.231121
+                             1. Apresentação
+      A plataforma Sales Monitor, desenvolvida com o intuito de trazer ao
+usuário informações de venda e estoque de combustíveis em tempo real,
+detalhadas com base na emissão de documentos fiscais.
+
+      1.1 Objetivo
+
+     Este manual tem o objetivo de apresentar os pré-requisitos para ativação
+do módulo, a origem de informações e como elas são apresentados ao usuário.
+
+
+
+                             2. Pré-requisitos
+1. Licença de uso Integração BI (cód. 5029)
+
+2. Licença de uso Sales Monitor (cód. 5949)
+
+3. Licença de uso GAS Monitor (cód. 5201)
+
+4. Módulo LBCPDV na última versão disponível (versão mínima 41.56).
+
+5. Integração com módulo LBC BI.
+
+6. LBC AutConnector (Link para download).
+
+7. Ativar exibição de estoque on-line dos tanques na tela do PDV. (Utilitários >
+Configuração > Medição de tanques > Configurações)
+
+* Na versão atual os postos que serão visualizados no Sales monitor
+serão os mesmos vinculados no App de Mudança de Preços.
+                      3. Ativação e configuração
+      Para a utilização do Sales monitor, além requisitos de licença de uso e
+versão do LBCDV atualizada, são necessárias ativações de outros módulos e
+componentes que irão fornecer dados para sua utilização.
+
+      3.1 Cadastro de usuário
+
+        Para ter acesso Sales Monitor, os usuários devem se cadastrar na
+plataforma. Caso já tenha acesso ao app de Mudança de Preços, podem
+utilizar o mesmo login e senha.
+
+
+
+
+      O cadastro pode ser realizado acessando o link. Após preencher o
+formulário, será enviado ao e-mail cadastrado um link para confirmação do
+cadastro.
+
+      O setor responsável irá vincular o usuário ao cadastro da rede de postos
+que ele tem acesso, como já ocorre no App de Mudança de Preços.
+      3.2 Ativação do SERVER BI
+
+      Para fornecer dados de cadastro do LBCGAS (vendedor, combustível,
+grupos de produtos) para o Sales Monitor, o SERVER BI será utilizado para
+essa função. Ele deve estar ativado e em execução no servidor do LBCGAS.
+
+      Por padrão a sincronização de dados do SERVER BI com o Sales
+Monitor é realizada diariamente conforme horário configurado para cada
+servidor.
+
+      Caso ele ainda não esteja em execução no servidor do LBCGAS, crie
+um atalho do executável do LBCGAS.exe com o parâmetro /BI:8835.
+
+
+
+
+       Por padrão, o SERVER BI opera na porta 8835, podendo ser alterada
+caso necessário, incluído o número da porta precedido de “:” (exemplo:
+/BI:8836).
+      3.3 Ativação LBC AutConnector
+
+       Além das informações de venda em tempo real, o Sales Monitor também
+informa o estoque atual de volume dos tanques com base nas informações
+exibidas no LBCPDV (podendo ser através do medidor de tanques ou
+manualmente com dados do LBCGAS).
+
+     Para que essa informação seja enviada ao Sales Monitor, é necessário
+que o LBC AutConnector esteja ativo e em execução através do LBC
+Automação.
+
+       Após realizar o download do seu pacote de instalação (link no tópico de
+pré-requisitos) os arquivos “lbcautconnector.bin” e “lbcautconnector.exe” devem
+ser extraídos na pasta raiz do LBC Automação.
+      3.4 Ativação do Sales Monitor
+
+       Após atualizar a licença de uso do LBCPDV, é possível verificar a
+ativação do módulo Sales Monitor através do painel de status no LBCPDV
+SERVER conforme mostra a imagem abaixo.
+
+
+
+
+      Em sua primeira execução, após 5 minutos da inicialização do LBCPDV
+SERVER serão carregadas informações de vendas dos últimos 14 dias para
+gerar a massa de dados que serão utilizados nos gráficos comparativos do
+Sales Monitor.
+
+      Depois da carga inicial, a cada documento fiscal emitido, ocorre o envio
+dos dados para nossa base de processamento. É possível visualizar no
+painel do LBCPDV SERVER a informação da data e horário da última
+sincronização e o último documento processado.
+                       4. Modelo operacional
+      O modelo operacional abaixo retrata o fluxo de informações do Sales
+Monitor.
+
+
+
+
+      Através da sincronização com o LBCPDV SERVER, são recebidos os
+dados de documentos ficais emitidos e estoque de combustível, pelo SERVER
+BI são enviadas as informações cadastrais do LBCGAS que serão utilizadas
+nos gráficos e relatórios.
+
+      O tempo médio de processamento de um documento, para que
+suas informações sejam enviadas ao Sales Monitor é de 35 segundos. Já
+o intervalo de atualização de novas informações no Sales Monitor é de 1
+minuto.
+
+       Para situações em que o Sales Monitor não apresentar informações
+de venda de uma determinada empresa, deve-se inicialmente ser
+verificado na tela do LBCPDV SERVER se o recurso está ATIVO e se não
+houve falha na última sincronização.
+                              5. Sales Monitor
+      Realizados os procedimentos de ativação e configuração do Sales
+Monitor, o usuário já poderá acessar a plataforma através do link https://sales-
+monitor.lbc.app.br.
+
+
+
+
+      Nos tópicos a seguir iremos detalhar a estrutura da plataforma e cada
+informação que ela apresenta ao usuário.
+
+      5.1 Página Início
+
+        Ao realizar o login no Sales Monitor, o usuário será direcionado a página
+Início. Nela serão exibidos os cards da rede e dos postos.
+
+
+
+
+      Na lateral esquerda da tela, fica localizado o menu onde o usuário pode
+navegar entre as páginas (Início, Rede e Ajuda) e realizar “logoff” da
+plataforma. Para expandir o menu, clique no ícone localizado no topo da tela
+como mostra a imagem abaixo.
+
+
+
+
+      Para localizar um card especifico de uma empresa, utilize o botão
+Pesquisar no canto superior direito da tela. Através dele é possível pesquisar
+qualquer texto ou valor da tela, facilitando ainda mais a navegação.
+
+
+
+
+                  *exemplo de pesquisa utilizando nome de uma das empresas.
+
+
+
+      Cada card exibido na tela Início, traz informações de venda do dia até o
+momento atual, com atualizações sendo realizadas a cada 1 minuto. Os
+valores de volume vendido e faturamento são sempre baseados nos
+documentos fiscais emitidos, e não apenas pelos abastecimentos realizados.
+
+      O card da rede, exibe o somatório de volume vendido e faturamento dos
+cards dos demais postos.
+
+
+
+
+      Além do volume e faturamento, será destacado o percentual de queda
+ou crescimento das vendas em relação ao mesmo dia da semana anterior.
+      5.2 Página Rede
+
+      Para acessar a página com as informações detalhadas da rede, clique
+no card correspondente a ela ou no botão    localizado no menu lateral. Nesta
+página serão exibidos os cards “Venda por combustível” e “Estoque atual”.
+      5.2.1 Venda por combustível na rede
+
+       Este card detalha dois níveis de informação, o primeiro através da
+representação gráfica, mostra a variação de venda do combustível
+selecionado, seja ela em litros ou reais, dentro do intervalo de dias
+selecionados.
+
+
+
+
+      Para navegar entre os combustíveis da rede através das setas (1) no
+topo do gráfico. Para mudar a visualização de volume para reais utilize os
+botões na lateral esquerda do gráfico (2). É possível também alterar o intervalo
+de dias que o gráfico irá exibir pelos botões (3) localizados a direita.
+
+       Abaixo do gráfico, são detalhados os totais de venda de combustíveis da
+rede, de acordo com o intervalo de dias selecionado, com informações de
+volume vendido, faturamento, ticket médio, preço (média por litro) e margem de
+lucro (em centavos por litro vendido). A última linha apresenta o total de todas
+as informações da venda de combustível da rede.
+
+
+
+
+      Para maiores detalhes sobre o card, clique no botão         localizado no
+canto superior direito do card.
+      5.2.2 Estoque atual na rede
+
+      No card de estoque, será exibido o somatório de estoque de cada um
+dos combustíveis da rede de acordo com a informação de medição dos
+tanques exibido no LBCPDV.
+
+
+
+
+      Para maiores detalhes sobre o card, clique no botão      localizado no
+canto superior direito. Para que as informações desse card sejam exibidas, é
+necessário que os requisitos 3, 6 e 7 sejam atendidos.
+
+      5.3 Card do posto
+
+      Para acessar as informações detalhadas de um posto, clique no card
+correspondente a ele na página de início. Aqui serão exibidos os cards de
+“Comparativo de vendas”, “Venda por combustível”, “Estoque atual” “Resumo
+de vendas”, “Resumo de vendas por turno”, “Resumo de vendas por grupo de
+produtos” e “Resumo de vendas por vendedor”.
+
+      5.3.1 Comparativo de vendas
+
+      O card Comparativo de vendas, traz duas visões, mensal e diária.
+
+
+
+
+       A primeira delas, detalha o acumulado de venda de combustíveis do
+mês atual até o momento da última atualização, e o total vendido no mês
+anterior. Além do total de vendas, na coluna Projeção, é informado o volume ou
+valor que se estima alcançar ao final do período utilizando a média dos últimos
+dias vendidos.
+      A segunda visão, mostra o total de vendas atual e comparando se houve
+crescimento ou queda em relação ao mesmo dia da semana anterior.
+
+
+
+
+      5.3.2 Vendas por combustível
+
+      Assim como apresentado na página da rede, este card detalha a venda
+por combustível do posto.
+      5.3.3 Estoque atual
+
+     O card de Estoque Atual do posto, detalha o volume por tanques ou por
+combustível, com base nas informações de medição de tanques do LBCPDV.
+
+
+
+
+      Para que as informações desse card sejam exibidas, é necessário que
+os requisitos 3, 6 e 7 sejam atendidos.
+        *Utilize o botão no canto superior esquerdo do card para alterar entre tanque e combustível.
+
+
+      5.3.4 Resumo de vendas
+
+       Baseado nos cupons fiscais emitidos até a última atualização, o card
+Resumo de vendas irá detalhar ao usuário os totais em vendas e recebimentos
+realizados desde o início do dia (00:01).
+
+
+
+
+      Através da coluna de porcentagem presente nesse e nos demais
+cards de resumo de venda, é possível analisar o quanto o valor de cada
+informação representa no total geral do dia.
+      5.3.5 Resumo de vendas por turno
+
+      O card de Resumo de vendas por turno, irá totalizar vendas de produtos
+e combustíveis por cada turno utilizando a informação dos cupons fiscais
+emitidos.
+
+
+
+
+* A totalização desse card não é baseada no momento de abertura e
+fechamento do turno/caixa e sim em sua data e hora de emissão. Para
+casos em que um turno for iniciado em um dia e finalizado em outro, os
+totais do card serão referentes apenas aos cupons emitidos no dia atual.
+
+      5.3.6 Resumo de vendas por grupo de produtos
+
+
+
+
+        Sales Monitor também irá trazer informações de venda de produtos
+totalizados por grupos. Assim como nos demais, será detalhado o percentual
+que a venda do grupo representa no total de venda do dia.
+* Como a totalização de venda de produtos é feita através do grupo, é
+importante que estes estejam classificados de maneira correta evitando
+duplicidades como no exemplo abaixo.
+
+
+
+
+      5.3.7 Resumo de vendas por vendedor
+
+
+
+
+     Este card foi criado com o objetivo de permitir o acompanhamento de
+vendas por vendedor registrado no documento fiscal. Além do total vendido
+também o percentual permite ranquear aqueles com maior percentual de
+vendas no dia.
+
+      Em algumas situações, pode ser apresentado o código do vendedor
+no lugar do nome. Isso pode acontecer quando houver um novo cadastro
+de vendedor e a informação ainda não tiver sido sincronizada com o
+Sales Monitor através do SERVER BI, apenas exportada para o LBCPDV.
+Nestes casos deve-se aguardar uma nova sincronização, que é realizada
+diariamente pelo SERVER BI, para que a informação seja atualizada.
+      Na imagem abaixo é possível verificar um exemplo dessa situação.
+
+
+
+
+                               6. Página Ajuda
+      Criada a partir de perguntas e dúvidas frequentes sobre os termos e
+componentes da plataforma Sales Monitor a página de ajuda ira conta com
+perguntas e respostas que serão frequentemente atualizadas para auxiliar ao
+usuário no melhor proveito da plataforma.
+                                 7. FAQ
+Pergunta: Como verificar se os dados estão sendo sincronizados?
+
+Resposta: No painel de Sincronismo Sales Monitor (no LBCPDV Server), é
+possível verificar se o módulo esta ativo, se existem informações em
+processamento e o número, data e hora do último documento sincronizado.
+
+Pergunta: Por que vejo valores “sem dados” no card de Comparativo de
+vendas?
+
+Resposta: A partir da sua ativação, o LBCPDV irá enviar informações com
+dados de até 14 dias retroativos a data atual. Caso no período anterior ao
+atual, não tenha ocorrido venda do combustível, ele irá apresentar essa
+informação no campo.
+
+Pergunta: Como são sincronizados os valores de Estoque atual de
+combustível?
+
+Resposta: Utilizando o LBC AutConnector, a sincronização do volume de
+combustível dos tanques é realizada a cada abastecimento processado pelo
+LBC Automação.
+
+Pergunta – Por que aparece a informação ??123 ao invés do nome do
+vendedor?
+
+Resposta: O Sales Monitor processa informações em tempo real enviadas
+com base nos documentos emitidos. Caso algum vendedor tenha sido
+cadastrado no LBCGAS durante o dia e exportado para o LBCPDV, seu código
+de venda será enviado para o Sales Monitor, porém a informação cadastral
+(Descrição/nome) somente é processada uma vez ao dia pelo Server BI e por
+esse motivo só será atualizado a partir dessa sincronização.
+                          8. ATUALIZAÇÔES
+                        Atualização em 14/11/2022
+
+       A partir da versão 2.1.00.221114 do módulo Sales Monitor, foram
+adicionados novos recursos no card de Venda por Combustíveis que irão
+permitir melhor análise dos dados, tanto na versão desktop quanto na versão
+mobile.
+
+      Novo gráfico com total de vendas da rede
+
+
+
+
+      O novo gráfico apresenta o volume ou valor em reais do total de venda
+de combustíveis de acordo com o intervalor de período selecionado. Na versão
+mobile, é possível navegar entre os totais de caba combustível.
+      Filtro de combustíveis
+
+
+
+
+       Utilizando os botões com as siglas de cada combustível, é possível
+selecionar quais deles serão detalhados no gráfico e totalizados na tabela.
+
+       Inclusão do percentual de participação da venda do combustível no
+total vendido no período
+
+
+
+
+       O percentual é baseado no volume ou valor vendido do combustível
+relacionado ao total da venda no intervalo de dias selecionado.
+                        Atualização em 29/11/2022
+
+       A partir da versão 2.1.02.221130 do módulo Sales Monitor, foram
+adicionados novos filtros permitindo ao usuário alterar a data no card de
+Resumo de vendas e definir período personalizado nos gráficos do card Venda
+de combustíveis.
+
+Alterar data do card de Resumo de vendas
+
+       Utilizando o botão de calendário, o usuário poderá selecionar datas
+anteriores à atual com limite de até 30 dias.
+
+
+
+
+     A data selecionada será utilizada tanto para o comparativo de vendas
+como para os dados do resumo de caixa.
+      A opção também está disponível na versão mobile.
+
+
+
+
+Personalizar data no card de Venda por combustíveis
+
+       Foi incluído o botão “personalizado” no card de Venda por combustíveis,
+para permitir ao usuário selecionar um intervalo diferente dos padrões
+existente.
+       Ao clicar no botão, o usuário pode selecionar um dia especificou um
+intervalo entre datas, com limite de até 60 dias anteriores à data atual.
+
+
+
+
+     O filtro personalizado também pode ser utilizado na versão mobile,
+quando o dispositivo estiver sendo utilizado na orientação horizontal.
+                        Atualização em 21/11/2023
+
+      A partir da versão 2.2.01.231121 do módulo Sales Monitor, adicionamos
+a coluna Projeção no card Comparativo de vendas e a venda total de
+combustíveis no gráfico do card Venda por Combustíveis.
+
+Inclusão da coluna de Projeção no card Comparativo de vendas
+
+      A coluna de projeção exibe uma estimativa de vendas no final do
+período utilizando como base a média de vendas até a data atual. O valor da
+projeção é calculado através da fórmula:
+
+       Volume atual / Qtd de dias x Qtd de dias do mês
+
+   •   Versão desktop
+
+
+
+
+   •   Versão Mobile
+Inclusão da venda total de combustíveis no gráfico de Venda por
+Combustíveis.
+
+  •   Versão desktop
+
+
+
+
+  •   Versão Mobile
+

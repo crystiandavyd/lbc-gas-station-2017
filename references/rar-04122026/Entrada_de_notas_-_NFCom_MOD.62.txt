@@ -1,0 +1,29 @@
+        LBCGAS: ENTRADA DE NOTAS MOD. 62 - NFCOM
+      A partir da versão 10.23i Develop do LBCGAS, está disponível a
+possibilidade de realizar entrada de notas do Modelo 62 - Nota Fiscal Fatura
+Eletrônica de serviços de comunicação – NFCom.
+
+Na aba Movimentações > Entrada de notas, ao registrar uma nova nota, em
+Tipo de entrada, selecione a opção “Nota Fiscal Fatura Eletrônica de
+serviços de comunicação ( NFCOM) - MOD.62” e informe os dados de
+identificação da nota, inclusive a Chave de acesso do documento.
+
+
+
+
+Na aba 2. Detalhes do consumo, informe os demais dados da nota.
+
+
+
+
+OBS! Os dados tributários e demais informações de impostos devem ser
+verificados com a contabilidade do estabelecimento.
+     A NFCom lançada será escriturada no Sped EFD ICMS/IPI, nos registros
+D700 e D730.
+
+Além disso, o MOD.62 também foi incluído na configuração de "Aproveitar
+crédito de ICMS operação própria em ENTRADAS (modelo 21,22,62) de
+aquisição de serviço de comunicação e telecomunicação.”, disponível em
+Módulos > Sped Fiscal > Configurações > Regras para apuração do ICMS
+(Bloco E).
+

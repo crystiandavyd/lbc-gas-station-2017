@@ -1,0 +1,158 @@
+        MANUAL
+
+
+FECHAMENTO DE CAIXA POR
+      INVENTÁRIO
+
+
+
+
+        VERSÃO: 1.0.0
+
+         Abril de 2024
+                        SUMÁRIO
+
+
+
+1. INTRODUÇÃO
+2. PRÉ-REQUISITOS
+3. CONFIGURAÇÃO
+4. PROCESSO DE UTILIZAÇÃO
+         Controle de versão
+Versão    Responsável    Data atualização   Alterações
+
+1.0.0     Yam Santana    01/04/2024         Criação do documento
+                                 1. Introdução
+        Este documento descreve os procedimentos necessários para configurar
+e utilizar a opção “Fechamento de caixa por inventário”.
+
+      O objetivo de utilizar essa função é assegurar o controle eficiente do
+estoque. Ao realizar o inventário no fechamento do caixa, previnem-se potenciais
+perdas decorrentes de erros de registro, ao mesmo tempo que se garante a
+conformidade fiscal. Caso ocorra discrepância entre o estoque registrado e o
+esperado, o sistema emite automaticamente o cupom fiscal correspondente.
+
+                               2. Pré-requisitos
+      Para realizar esse processo é preciso que o estabelecimento contenha os
+seguintes requisitos.
+          ● Versão do LBCGAS superior a v.9.91z Develop;
+          ● Versão do LBCPDV superior a v.45.25 Develop;
+
+
+
+                               3. Configuração
+       Para realizar a ativação dessa função é preciso que as configurações a
+seguir sejam realizadas.
+
+       No LBCGAS vamos habilitar acessando a aba de Utilitários >
+Configurações > Módulo PDV > Fechamento de caixa > 3.aba Fechamento por
+inventário (produtos) > habilitar opção “Fechamento de caixa por inventário.
+
+      Após habilitar a configuração é preciso realizar as seguintes definições:
+
+       1. Tipo de ordenação dos produtos a serem contados: Nesta lista,
+devemos escolher o método desejado para contar os produtos no LBCPDV. As
+opções incluem: Curva ABC por preço de CUSTO, Curva ABC por preço de
+VENDA, Curva ABC por custo (últimos 30 dias de venda), Curva ABC por
+venda (últimos 30 dias de venda), Nenhuma (ordenado pelo próprio PDV)
+e, por fim, Produtos selecionados manualmente.
+
+Observação: A curva ABC por preço é uma técnica de análise de gestão de
+estoque que classifica os itens com base no seu valor financeiro. Ela divide os
+itens em três categorias principais (A, B e C) com base no seu custo unitário ou
+preço de venda. Os itens da categoria A são os de maior valor, seguidos pelos
+itens da categoria B e, por fim, os itens da categoria C, que são os de menor
+valor.
+      2. Contagem obrigatório para os primeiros produtos listados: Neste
+campo, especificamos a quantidade mínima de itens que o usuário deve informar
+ao fechar o caixa. Essa configuração torna obrigatória a contagem, seguindo a
+ordem dos primeiros produtos listados. Será exibido no campo para digitação do
+estoque a palavra PENDENTE para esses produtos obrigatórios.
+
+       3. Diferença máxima, em unidades, aceita entre o estoque informado
+e o estoque do sistema: Neste campo, indicamos a quantidade máxima
+permitida para a discrepância entre o estoque contado ao fechar o caixa
+
+
+
+
+       Se o tipo de ordenação "Produtos selecionados manualmente" for
+selecionado, uma tabela será apresentada para que o usuário escolha os
+produtos desejados. Basta pressionar a tecla INSERT para abrir uma nova tela
+com a lista de todos os produtos. Além disso, são apresentadas duas opções
+adicionais:
+
+   1. Apenas os produtos selecionados manualmente serão exibidos no
+      PDV: Se ativada, apenas os produtos selecionados manualmente serão
+      exibidos ao fechar o caixa. Caso contrário, ao fechar o caixa, os produtos
+      selecionados serão exibidos primeiro, seguidos pela exibição de todos os
+      produtos.
+  2. Ordenar os produtos alfabeticamente para exibição no PDV: Esta
+     opção afeta apenas a ordenação dos produtos. Em vez de serem exibidos
+     na ordem em que foram selecionados, o sistema os organizará em ordem
+     alfabética.
+
+
+
+
+      Após realizar as configurações no LBCGAS é necessário realizar a
+exportação de dados para o PDV.
+      No LBCPDV também temos uma configuração que irá definir o modelo de
+fechamento de caixa.
+
+       Disponível em Utilitários > Configurações > Módulo de vendas > Modelo
+de fechamento de caixa, podemos optar por "Por inventário com exibição dos
+estoques" ou "Por inventário sem exibição dos estoques".
+       Por padrão, o sistema traz a opção "Simplificado - sem informações
+adicionais", que, ao usar a função de fechamento de caixa por inventário,
+proporciona a mesma visualização que a opção "Por inventário com exibição dos
+estoques".
+      Ao selecionar a opção "Por inventário com exibição dos estoques" ao
+fechar o caixa será exibida a tela abaixo para o usuário realizar a contagem.
+Nessa tela vamos ter as informações:
+
+         •   Descrição do produto: Campo com a descrição do produto;
+         •   Código: Campo com o código do produto;
+         •   Preço R$: Campo com o preço de venda;
+         •   Est. Inicial: Campo com estoque inicial;
+         •   Venda: Campo com quantidade vendida daquele produto;
+         •   Est. Final: Campo para o usuario informar a quantidade do
+             produto;
+         •   Diferença: Campo que informa a diferença entre o estoque
+             esperado e o estoque informado.
+       Ao selecionar a opção "Por inventário sem exibição dos estoques" ao
+fechar o caixa será exibida a tela abaixo para o usuário realizar a contagem.
+Nessa tela vamos ter as informações:
+
+         •   Descrição do produto: Campo com a descrição do produto;
+         •   Código: Campo com o código do produto;
+         •   Preço R$: Campo com o preço de venda;
+         •   Est. Final: Campo para o usuario informar a quantidade do
+             produto.
+                          4. Processo de utilização
+       Após realizarmos a configuração do processo de fechamento de caixa por
+inventário no LBCGAS e definir qual modelo de fechamento utilizaremos no
+LBCPDV, iremos realizar o processo de fechamento de caixa normalmente.
+
+      No LBCPDV vamos acessar a tela de vendas e utilizar o comando “CRTL
++ F11” para realizar o encerramento do turno.
+
+       Após utilizar o comando, o sistema abrirá a tela para que o usuário realize
+o inventário dos produtos de acordo com o que foi configurado no LBCGAS.
+
+
+
+
+       O usuário precisa fornecer a quantidade para todos os produtos com
+status "PENDENTE" no estoque final.
+      Após preencher o estoque dos produtos, se houver uma diferença
+negativa, o sistema emitirá automaticamente um cupom contendo todos os
+produtos afetados, registrando assim a venda correspondente.
+       Se algum cupom for emitido devido a uma diferença no inventário ao
+fechar o caixa, podemos verificar essa informação no LBCGAS.
+
+      Após importar o caixa, na aba de OBSERVAÇÕES, haverá um registro
+informando "REGISTRO DE VENDA DO PRODUTO "XXXXX" QTD "X" AO
+FECHAR O CAIXA DEVIDO A DIFERENÇA NO INVENTÁRIO". Além disso, a
+venda desse produto também será registrada na aba "Venda de produtos".
+

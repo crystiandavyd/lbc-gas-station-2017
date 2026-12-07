@@ -1,0 +1,81 @@
+                          PIX LBC - MULTI PIX
+       A partir das versões 10.19o Develop do LBCGAS e 47.85 do LBCPDV
+está disponível a possibilidade de realizar recebimentos de PIX em paralelo a
+execução de outras operações do PDV, como por exemplo a baixa de cupons
+de outros abastecimentos. Para utilização observe o passo a passo a seguir:
+
+           ATENÇÃO: Necessita utilização da operadora Way Plus.
+
+   ●​ Na tela de vendas, selecione um ou mais abastecimentos com a BARRA
+      DE ESPAÇO do teclado e acione as teclas CTRL+P.
+
+
+
+
+Observe que será apresentada uma nova tela exibindo o QR Code para
+pagamento, os dados do abastecimento selecionado e os botões referentes às
+opções disponíveis na tela.
+
+
+
+
+   ●​ Para desistir do pagamento via PIX utilize o botão F6-Cancelar para
+      descartar o QR Code gerado.
+   ●​ Realize a impressão do QR Code utilizando o botão F4-Imprimir ou
+      copie a URL do QR Code utilizando o botão F3-Copiar PIX , em seguida
+      utilize o botão F2-Ocultar para fechar a tela.
+
+ATENÇÃO: A partir do momento em que a tela do QR Code é oculta o PDV
+fica livre para realização de novas operações, como emissão de cupom,
+emissão de cupom com cliente identificado, seleção de novos
+abastecimentos para recebimento via PIX, etc.
+
+
+
+
+Observe que o abastecimento que foi selecionado para geração do QR Code é
+exibido com destaque diferente dos demais, indicando que trata-se de
+Abastecimento com pagamento via PIX pendente.
+
+Também é possível perceber que o botão do ícone do PIX atualizará o
+contador, que tem o objetivo de indicar quantas transações estão pendentes
+de pagamento via PIX.
+
+   ●​ Quando o pagamento tiver sido realizado, o operador deve verificar o
+      pagamento, podendo fazê-lo de duas formas diferentes.
+         ○​ Tecla P - Clique no abastecimento destacado e utilize a tecla “P”
+            para que o PDV exiba novamente a tela de exibição do QR Code
+            apresentada no início do processo e utilize o botão F5-Verificar
+            pagamento.
+
+         ○​ Transações realizadas via PIX LBC - Clique sobre o ícone do
+            PIX para que o PDV exiba a lista das transações que estão
+            pendentes de pagamento e utilize o botão F5-Verificar transação
+            selecionada .
+OBS: A tela exibida quando utilizado o botão do ícone do PIX é a mesma tela
+de “Reimpressão de transações PIX LBC”, porém já com filtro de transações
+pendentes ativo.
+
+   ●​ Após confirmação do pagamento o abastecimento será destacado em
+      azul, assim como ocorre para recebimentos do POS.
+
+
+
+
+ATENÇÃO: A emissão automática dos abastecimento recebidos pelo POS
+também se aplica aos abastecimentos recebidos via PIX por este processo.
+   ❖​PREÇO ESPECIAL
+       Para os recebimentos via Multi PIX, caso seja necessário aplicação de
+tabela de preço especial, acesse Utilitários > Configurações > Integrações >
+PIX e identifique a tabela de especial no campo correspondente.
+
+
+
+
+Após configurada, e tendo sido sincronizados os dados no PDV, logo que for
+exibido o QR Code no PDV, o preço especial já terá sido aplicado no
+abastecimento.
+
+      Na importação do caixa o preço especial será identificado com descrição
+específica, para indicar em qual operação o mesmo foi aplicado.
+

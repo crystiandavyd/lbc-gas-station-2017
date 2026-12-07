@@ -1,0 +1,188 @@
+   MANUAL INTERNO
+
+INTEGRAÇÃO SHELL BOX
+
+
+
+
+        Versão 1.0.0
+        JULHO2026
+CONTROLE DE VERSÃO
+
+Versão   Responsável   Data         Atualização
+
+1.0.0    Yam Santana   10/07/2026   Criação do documento.
+SUMÁRIO
+1. INTRODUÇÃO.................................................................................................4
+2. OBJETIVO....................................................................................................... 4
+3. PROCEDIMENTO INICIAL.............................................................................. 4
+4. PRÉ-REQUISITOS.......................................................................................... 4
+5. CONFIGURAÇÃO DA INTEGRAÇÃO.............................................................5
+    5.1. Cadastro das Formas de Pagamento......................................................5
+    5.2. Configuração do arquivo shellbox.ini.......................................................6
+    5.3. Validação através do LBCAUTCONNECTOR.LOG................................ 7
+6. UTILIZAÇÃO NO LBCPDV.............................................................................. 8
+7. FAQ..................................................................................................................9
+ 1.​   INTRODUÇÃO
+       A Integração Shell Box permite que os abastecimentos pagos pelo
+aplicativo Shell Box sejam registrados automaticamente no LBCPDV. Após o
+cliente concluir o pagamento no aplicativo, a plataforma Shell Box envia a
+transação para a LBC. O LBCAUTCONNECTOR recebe essas informações e o
+LBCPDV conclui a venda utilizando a forma de pagamento configurada.
+
+Todo esse processo acontece automaticamente, sem necessidade de
+lançamento manual pelo operador de caixa. Isso reduz erros operacionais,
+agiliza o atendimento e garante que os pagamentos realizados pelo aplicativo
+sejam registrados corretamente no sistema.
+
+ 2.​   OBJETIVO
+      Este manual apresenta orientações sobre os passos necessários para a
+configuração e utilização da integração.
+
+ 3.​   PROCEDIMENTO INICIAL
+        Para ínicio do processo de integração é preciso que o estabelecimento
+esteja habilitado junto a Shell e que seu Gestor acesse o Portal do Revendedor
+e registre um chamado na categoria “Shell Box → Integração com PDV',
+solicitando o vínculo do CNPJ com a LBC Sistemas.
+Após a conclusão do chamado, a Shell iniciará automaticamente o envio das
+transações para a LBC e o processo de configuração da integração poderá ser
+iniciado.
+
+ 4.​   PRÉ-REQUISITOS
+      Para que a integração possa ser configurada conforme o esperado são
+necessárias algumas informações e ações prévias:
+
+         ●​ Ter sido realizado o processo de vinculação mencionado acima;
+         ●​ LBCPDV na versão 51.14 Develop ou superior;
+         ●​ LBCAUTCONNECTOR na versão 5.0.00.17032026 ou superior;
+         ●​ Enviar e-mail com o assunto “Ativação da Integracao Shellbox”
+            para area.produto@lbcsistemas.com.br, com o CNPJ e IBM do
+            estabelecimento.
+ 5.​   CONFIGURAÇÃO DA INTEGRAÇÃO
+       5.1.​   Cadastro das Formas de Pagamento
+      No LBCGAS, cadastre as formas de pagamento que representarão os
+meios utilizados pelo Shell Box. Será preciso identificar os indexfields dos
+cadastros para a configuração.
+
+
+
+
+OBS! Caso a empresa deseje um controle mais analítico das transações do
+Shell Box, recomenda-se criar uma forma de pagamento específica para cada
+modalidade disponível.
+
+Modalidades suportadas: Cartão de Crédito, Cartão de Débito, Voucher
+Combustível, Pix, PayPal, Carteira Digital, Empresas, Crédito
+Combustível, Parceiro de Abastecimento, NuPay Crédito, NuPay Débito,
+Desconto Raízen, Shell Box Clube, Minhas Campanhas e Gestão de
+Preços SBE.
+
+Após a criação das formas de pagamento, cada modalidade deverá ser
+associada ao seu respectivo Indexfield no arquivo shellbox.ini.
+     5.2.​   Configuração do arquivo shellbox.ini
+
+
+
+       Na pasta raiz do LBCAutomacao, cole o arquivo shellbox.ini. Por meio
+deste arquivo será realizado o relacionamento entre os methodCodes enviados
+pelo Shell Box e o Indexfield das formas de pagamento cadastradas no
+LBCGAS. O parâmetro 'codigoFormaPagamento' funciona como padrão
+(fallback), sendo utilizado quando um methodCode não estiver mapeado.
+
+
+
+
+OBS! Para a correta utilização da integração, recomenda-se que o LBCPDV
+possua no mínimo duas formas de pagamento cadastradas:
+   ●​ Uma forma de pagamento geral, que será utilizada para registrar os
+      pagamentos realizados pelo Shell Box;
+   ●​ Uma forma de pagamento específica para Desconto, destinada ao
+      registro dos valores de desconto concedidos pelo Shell Box.
+
+Dessa forma, independentemente da modalidade utilizada pelo cliente (Cartão
+de Crédito, Pix, Carteira Digital, entre outras), todas as transações serão
+registradas utilizando a mesma forma de pagamento, mantendo apenas a
+forma de pagamento Desconto separada para o correto registro dos descontos
+concedidos pela plataforma Shell Box.
+     5.3.​   Validação através do LBCAUTCONNECTOR.LOG
+      Para facilitar a implantação e o suporte, recomenda-se habilitar o arquivo
+LBCAUTCONNECTOR. LOG. Uma vez que esse arquivo for criado será
+gerado um log com o nome “lbcautconenector_mês-ano” na raiz do
+LBCAutomacao.
+
+Este arquivo registra todas as comunicações realizadas pela integração e é a
+principal ferramenta para verificar seu funcionamento. O log possibilita as
+seguintes verificações:
+          ●​ Confirmar que a integração está ativa;
+          ●​ Verificar se os abastecimentos estão sendo recebidos;
+          ●​ Visualizar os dados sincronizados pela Shell Box;
+          ●​ Identificar erros de comunicação ou processamento.
+
+
+
+
+      Sempre que houver dúvidas sobre o funcionamento da integração,
+consulte primeiro o arquivo LOG. Na maioria dos casos ele permite identificar
+rapidamente se a comunicação entre a Shell Box e a LBC está ocorrendo
+normalmente. Após finalizar o suporte ou implantação delete o arquivo
+LBCAUTCONNECTOR. LOG.
+ 6.​   UTILIZAÇÃO NO LBCPDV
+OBS! É recomendado que a Emissão automática dos cupons esteja
+configurada.
+
+       Após a configuração da integração, o processo de utilização é
+totalmente automático, conforme resumido abaixo:
+    ●​ O cliente realiza o pagamento pelo aplicativo Shell Box;
+    ●​ A Shell envia os dados da transação para a LBC;
+    ●​ O LBCAUTCONNECTOR recebe e processa a transação;
+    ●​ O LBCPDV destaca o abastecimento correspondente a transação na
+       coloração laranja.
+
+
+
+
+ATENÇÃO! A forma como o abastecimento é apresentado no PDV indica se o
+mesmo foi pago pelo aplicativo ou não (ou seja, se há necessidade de
+pagamento ao frentista).
+   ●​ Abastecimento COM o símbolo "$" depois do valor: indica que o
+      pagamento foi realizado pelo aplicativo Shell Box. Nesse caso, a venda
+      será finalizada automaticamente pela emissão automática ou pela
+      utilização do ENTER sobre o mesmo..
+   ●​ Abastecimento SEM o símbolo "$": indica que o cliente informou no
+      aplicativo Shell Box que realizará o pagamento ao operador,
+      normalmente em dinheiro. Nesse cenário, a venda não será finalizada
+      automaticamente, sendo necessário ao operador de caixa realizar o
+      recebimento da venda.
+ 7.​   FAQ
+   ●​ Como a forma de pagamento é definida?
+A forma de pagamento é determinada pelo arquivo shellbox.ini, que realiza o
+mapeamento entre os methodCodes enviados pelo Shell Box e o Indexfield das
+formas de pagamento cadastradas no LBCGAS.
+
+  ●​ Como verificar se a integração está funcionando?
+Consultando o arquivo LBCAUTCONNECTOR. LOG.
+
+   ●​ A integração com o Shell Box precisa ser habilitada pela Shell?
+Sim. Antes de utilizar a integração, é necessário que o representante do posto
+abra um chamado no Portal do Revendedor Shell solicitando o vínculo do
+CNPJ com a LBC Sistemas. Somente após essa habilitação as transações
+passarão a ser enviadas para a LBC.
+
+   ●​ O que fazer se uma venda não for sincronizada?
+Verifique o LBCAUTCONNECTOR.LOG, confirme a configuração                      do
+shellbox.ini e valide se a integração foi habilitada pela Shell e pela LBC.
+
+   ●​ O que significa quando o abastecimento aparece com o símbolo "$"
+       depois do valor?
+O símbolo "$" indica que o pagamento foi realizado pelo aplicativo Shell Box.
+Nessa situação, a venda será finalizada automaticamente, se ativada a
+emissão automática, utilizando a forma de pagamento configurada no arquivo
+shellbox.ini.
+
+    ●​ O que acontece quando o abastecimento não possui o símbolo
+        "$"?
+Neste caso, o cliente informou no aplicativo Shell Box que realizaria o
+pagamento diretamente no caixa, normalmente em dinheiro. A venda não será
+finalizada automaticamente, permitindo que o operador informe a forma de
+pagamento no momento da conclusão da venda.
+

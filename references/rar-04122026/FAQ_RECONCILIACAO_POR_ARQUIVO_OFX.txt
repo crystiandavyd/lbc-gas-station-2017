@@ -1,0 +1,324 @@
+   PERGUNTAS FREQUENTES
+
+
+RECONCILIAÇÃO POR ARQUIVO
+           OFX
+
+
+
+
+          VERSÃO: 1.0.0
+
+           Março de 2023
+                                   Sumário
+1. O que é reconciliação bancária?
+2. O que é um arquivo OFX?
+3. Quais são as principais vantagens de usar um arquivo OFX para
+    reconciliação?
+4. Como gerar o arquivo OFX?
+    4.1. Santander
+    4.2. Banco do Brasil
+    4.3. Itaú
+    4.4. Bradesco
+    4.5. Caixa Econônimica
+    4.6. Sicredi
+    4.7. Banco Inter
+    4.8. Nubank
+5. O que é DATA BASE e SALDO R$ que informamos ao iniciar o processo
+    de reconciliação?
+6. Meu sistema LBCGAS está na NUVEM, onde deve salvar os arquivos
+    OFX que serão utilizados?
+7. O que significa o arquivo na cor VERDE na tela de importação de arquivo
+    OFX?
+8. Qual a diferença entre saldo informado e saldo reconciliado.
+9. Meu lançamento na LBC está com o valor maior que o lançamento do
+    arquivo OFX, o que fazer para vinculá-los?
+10. Realizei um recebimento de cartão de crédito que não está sendo
+    exibido na tela de Reconciliação por arquivo OFX, o que fazer?
+11. Posso reconciliar contas manualmente sem o uso de um arquivo OFX?
+12. Com que frequência devo reconciliar minhas contas usando um arquivo
+    OFX?
+13. O que devo fazer se encontrar uma discrepância durante a
+    reconciliação?
+14. O que acontece se eu reimportar um arquivo OFX que já possui dias que
+    foram reconciliados?
+                     1. O que é reconciliação bancária?
+        A Reconciliação bancária é um processo financeiro que envolve a
+comparação das transações registradas em sua conta bancária com as
+transações registradas no sistema da LBC. O objetivo da reconciliação bancária
+é garantir que suas informações financeiras estejam precisas e atualizadas,
+identificando qualquer discrepância entre as transações registradas no seu
+extrato bancário e as transações registradas no LBCGAS.
+
+
+
+                         2. O que é um arquivo OFX?
+      Um arquivo OFX é um formato de arquivo eletrônico usado para importar
+informações financeiras de várias instituições financeiras para um software de
+gerenciamento financeiro.
+
+
+
+       3. Quais são as principais vantagens de usar um arquivo
+                    OFX para reconciliação?
+       Algumas das principais vantagens de usar um arquivo OFX para
+reconciliação incluem a economia de tempo, a redução de erros manuais e a
+precisão nas transações financeiras.
+                    4. Como gerar o arquivo OFX?
+
+   4.1. Santander
+   Entre com o login e senha no site de Internet Banking do Santander:
+
+1. Abra o menu de 'Conta Corrente'
+
+2. Clique em 'Extrato Conta Corrente'
+
+
+
+
+1. Escolha o período do extrato que deseja consultar
+
+2. Clique em 'Money 2000 ou Superior'
+      O arquivo com o formato OFX será baixado em seu computador e poderá
+ser importado no LBCGas para a realização da Conciliação Bancária.
+
+
+
+      4.2. Banco do Brasil
+      Entre com o login e senha no site de Internet Banking do Banco do Brasil:
+
+   1. Abra o menu de 'Conta Corrente'
+
+   2. Clique em 'Conta Corrente' dentro do menu
+
+
+
+
+   1. Escolha o período do extrato que deseja consultar
+
+   2. Clique em 'Money 2000+ (ofx)'
+
+
+
+
+      O arquivo com o formato OFX será baixado em seu computador e poderá
+ser importado no LBCGas para a realização da Conciliação Bancária.
+   4.3. Itaú
+   Entre com o login e senha no site de Internet Banking do Itaú:
+
+1. Abra o menu
+
+2. Clique em 'Extrato'
+
+
+
+
+1. Escolha o período do extrato que deseja consultar
+
+2. Clique em 'Salvar' e escolha a opção 'Salvar em OFX'
+      O arquivo com o formato OFX será baixado em seu computador e poderá
+ser importado no LBCGas para a realização da Conciliação Bancária.
+
+      4.4. Bradesco
+      Entre com o login e senha no site de Internet Banking do Bradesco:
+
+   1. Abra o menu de 'Saldos e Extratos'
+
+   2. Clique em 'Extrato Mensal / Por Período'
+
+
+
+
+   1. Escolha o período do extrato que deseja consultar
+
+   2. Clique em 'Buscar'
+Com o extrato do período na tela, clique em 'Salvar como arquivo'.
+
+
+
+
+Escolha o tipo de arquivo 'OFX (Money 2000 em diante)'.
+      O arquivo com o formato OFX será baixado em seu computador e poderá
+ser importado no LBCGas para a realização da Conciliação Bancária.
+      4.5. Caixa Econômica
+      Entre com o login e senha no site de Internet Banking da Caixa:
+
+   1. Abra o menu de 'Contas da empresa'
+
+   2. Clique em 'Extrato por período'
+
+
+
+
+   1. Escolha o período do extrato que deseja consultar
+
+   2. Selecione a opção OFX e clique em 'Continuar'
+
+
+
+
+      O arquivo com o formato OFX será baixado em seu computador e poderá
+ser importado no LBCGas para a realização da Conciliação Bancária.
+      4.6. Sicredi
+      Entre com o login e senha no site de Internet Banking do Sicredi e clique
+em 'Extrato'.
+
+
+
+
+   1. Escolha o período do extrato que deseja consultar
+
+   2. Clique em 'Gerar OFX'
+
+
+
+
+      O arquivo com o formato OFX será baixado em seu computador e poderá
+ser importado no LBCGas para a realização da Conciliação Bancária.
+      4.7. Banco Inter
+      Entre com o login e senha no site de Internet Banking do Banco Inter:
+
+   1. Clique em 'Extrato'
+
+   2. Com o extrato em tela, clique em 'Exportar OFX'
+
+
+
+
+      O arquivo com o formato OFX será baixado em seu computador e poderá
+ser importado no LBCGas para a realização da Conciliação Bancária.
+      4.8. Nubank
+      Entre com o seu CPF e senha no acesso pelo site do Nubank e clique em
+'Faturas'.
+
+      Escolha o período e clique em ‘Exportar para OFX’.
+
+
+
+
+      O arquivo com o formato OFX será baixado em seu computador e poderá
+ser importado no LBCGas para a realização da Conciliação Bancária.
+        5. O que é DATA BASE e SALDO R$ que informamos ao
+               iniciar o processo de reconciliação?
+       Ao iniciarmos o processo de reconciliação precisamos de informar a
+DATA BASE e o SALDO R$ referente ao dia que pretendemos finalizar a
+reconciliação. Ou seja, a DATA BASE é a data final, nossa data de corte, onde
+iremos verificar se as transações financeiras registradas no LBCGAS estão
+corretamente refletidas no extrato bancário.
+
+       Já o SALDO R$ é o valor que consta no extrato bancário na DATA BASE,
+ou seja, é o saldo que a empresa tinha na conta bancária na data final escolhida
+para a reconciliação. Esse valor é importante para que se possa comparar com
+o saldo contábil da empresa na mesma data e identificar eventuais diferenças
+entre os registros contábeis e o extrato bancário.
+
+          6. Meu sistema LBCGAS está na NUVEM, onde deve
+           salvar os arquivos OFX que serão utilizados?
+      Caso o seu sistemas LBCGAS esteja em NUVEM, basta salvar os
+arquivos OFX no dico “C” do seu computar > pasta LBC > pasta do SEU
+USUARIO > pasta da EMP em que será realizado a reconciliação.
+
+      Abaixo segue um exemplo do caminho:
+      “C:\LBC\SUPORTELBC\EMP0001-00442351000152”
+          7. O que significa o arquivo na cor VERDE na tela de
+                   importação de arquivo OFX?
+      Quando vamos importar o arquivo OFX para realizar a reconciliação
+bancária, é apresentado uma tela onde tem todos os arquivos OFX que foram
+salvos na pasta de origem.
+
+      Caso apareça algum arquivo na coloração verde nessa tela de
+importação, significa que todos os lançamentos que constam dentro daquele
+arquivo já foram reconciliados e, portanto, não é possível fazer sua reimportarão.
+            8. Qual a diferença entre saldo informado e saldo
+                            reconciliado?
+      O saldo informado é o saldo que consta no extrato bancário na data
+escolhida como base para iniciar a reconciliação. Esse saldo é utilizado como
+ponto de partida para a conciliação entre as transações financeiras registradas
+no LBCGAS e as informações contidas no extrato bancário.
+
+      Por outro lado, o saldo reconciliado é o resultado final da última
+reconciliação entre as informações do LBCGAS e as informações do extrato
+bancário.
+
+      Dessa forma, a diferença entre o saldo informado e o saldo reconciliado
+representa as transações financeiras que foram identificadas e ajustadas
+durante o processo de conciliação, tais como cheques não compensados,
+depósitos não registrados, taxas bancárias, entre outras.
+
+       Isso pode ser verificado na parte superior da tela, onde é exibido as
+parciais do processo de reconciliação.
+
+
+
+
+      9. Meu lançamento na LBC está com o valor maior que o
+   lançamento do arquivo OFX, o que fazer para vinculá-los?
+        Ao realizar o processo de reconciliação é possível que apareça um
+lançamento no LBCGAS que está com o valor maior que no extrato bancário.
+Isso pode ocorrer pois os depósitos que são feitos no banco geralmente já são
+com o valor líquido e o lançamento no LBC pode estar faltando uma taxa ou
+tarifa.
+
+        Nesse caso basta realizar a vinculação dos lançamentos normalmente e
+criar o lançamento dessa taxa/tarifa pelo botão + que fica localizado a direta da
+tabela extrato bancário. Assim os valores registrados na LBC vão coincidir com
+os valores do extrato bancário.
+      10. Realizei um recebimento de cartão de crédito que não
+está sendo exibido na tela de Reconciliação por arquivo OFX, o
+                           que fazer?
+       Ao realizar o processo de reconciliação é possível que o usuário veja que
+tem um lançamento no extrato bancário e esse mesmo lançamento não está
+registrado no LBCGAS.
+
+       Sendo assim é possível que no meio do processo de reconciliação o
+usuário possa navegar entre as abas dos sistema e realizar qualquer tipo de
+lançamento. Como exemplo, efetuar um recebimento de cartão de crédito no
+meio do processo de reconciliação, porém, para que esse lançamento apareça
+na tela é preciso utilizar o botão “Atualizar informações”, pois assim o sistema
+irá recarregar todos os lançamentos que o usuário possa ter criado ou alterado
+no LBCGAS para tela de reconciliação por arquivo OFX.
+
+       11. Posso reconciliar contas manualmente sem o uso de
+                       um arquivo OFX?
+      Sim, você pode reconciliar contas manualmente, mas isso pode levar mais
+tempo e exigir mais esforço. A reconciliação manual também pode ser mais
+suscetível a erros.
+
+        12. Com que frequência devo reconciliar minhas contas
+                   usando um arquivo OFX?
+       A frequência com que você deve reconciliar suas contas depende de suas
+preferências pessoais e de suas necessidades financeiras. Alguns usuários
+preferem reconciliar suas contas diariamente, enquanto outros podem optar por
+fazê-lo semanalmente ou mensalmente.
+
+          13. O que devo fazer se encontrar uma discrepância
+                     durante a reconciliação?
+       Se você encontrar uma discrepância durante a reconciliação, verifique se
+a transação foi lançada corretamente em sua origem no LBCGAS. Se ainda
+houver uma discrepância, entre em contato com a instituição financeira para
+esclarecer a questão.
+       14. O que acontece se eu reimportar um arquivo OFX que
+             já possui dias que foram reconciliados?
+       Como exemplo, vamos imaginar que o usuário realizou a reconciliação do
+dia 01/03/2023, depois ele gerou um novo arquivo OFX com o período do dia
+01/03/2023 até o dia 05/03/2023. Temos que ter em mente que o processo de
+reconciliação só considera os lançamento do LBCGAS que estão pendentes.
+
+        Sendo assim, quando o usuário importar esse novo arquivo o sistema irá
+exibir todas as transações do OFX, ou seja, vai ser exibido na tabela extrato
+bancário todos os lançamentos do dia 01/03/2023 até o dia 05/03/2023.
+
+       Porém, na tabela LBC será exibido os lançamentos do dia 02/03/2023 até
+o dia 05/03/2023, pelo fato do dia primeiro já ter sido reconciliado.
+
+       Com isso pode se gerar dúvidas sobres os valores, pois na parte superior
+da tela são exibidas algumas parciais sobre tudo o que ainda está pendente de
+vinculação.
+
+
+
+
+       Sendo assim, é recomendável que o usuário sempre gere o arquivo OFX
+de um período que ainda está pendente, para que fique muito mais fácil a
+visualização dos valores a serem reconciliados.
+

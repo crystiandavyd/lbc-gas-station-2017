@@ -1,0 +1,55 @@
+   LBC FOOD SERVICE: POSTO + LOJA DE CONVENIÊNCIA
+                           Documento para conhecimento interno
+
+
+                                     Você Sabia?
+
+      Em 2018 foi criado a possibilidade de habilitar a funcionalidade LBC
+Food Service Comanda Para atender os clientes que possuem posto de
+combustível e loja de conveniência em um mesmo CNPJ.
+      O intuído dessa customização é disponibilizar os recursos do LBC Food
+Comanda nos PDV(s) exclusivos da loja de conveniência.
+
+Pré-Requisitos
+   • LBCGAS versão atualizada superior a 916
+   • LBCPDV versão atualizada superior a 36.30
+   • Incluir os módulos Food Service e Comanda eletrônica na licença de uso
+      do cliente.
+
+Configurações
+  • Instalação de estrutura LBCGAS separadas para Loja de conveniência.
+
+          o Faça a instalação do PDV loja normalmente na pasta “LBCPDV”
+            crie o arquivo “W61693663.ON” com intuito de ativar os módulos
+            Food Service.
+
+          o Crie os atalhos do PDV comanda.
+
+   •   Instalação de estrutura LBCGAS única (Posto + Loja de conveniência).
+
+          o No PDV servidor de PDV, na pasta “LBCPDV” crie o arquivo
+            “W61693663.ON” com intuito de ativar os módulos Food Service.
+
+          o No processo de instalação os PDVs de atalho da loja de
+            conveniência ou posto devem ser instalados separadamente.
+             O intuito dessa instalação é aplicar as configurações de PDVs loja e posto
+             separadamente (exibição de turnos, bicos, tanques dados de medição etc.
+
+
+          o Crie os atalhos do PDV comanda.
+Emissão de cupom itens de comanda + abastecimentos
+
+    Além deste recurso é possível também baixar comandas em PDVs
+relacionados a posto de combustível.
+
+    O intuito desta customização é possibilitar realizar baixa de comandas em PDVs
+relacionados a posto de combustível, permitindo assim emitir um cupom contendo os
+itens de uma comanda e adicionar um ou mais abastecimentos ao mesmo cupom.
+
+      Obs.: Exclusivo para instalação de estrutura LBCGAS única (Posto + Loja de conveniência).
+
+
+      Essa mudança se fez necessária uma vez que atendemos alguns clientes
+que possuem estabelecimentos de Food Service e Posto de combustível em um
+mesmo CNPJ e necessitam da prática de cobrança dos clientes em cupom único.
+

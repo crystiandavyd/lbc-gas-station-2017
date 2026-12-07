@@ -1,0 +1,233 @@
+MANUAL INTERNO
+
+
+
+  PIX LBC
+
+
+
+
+     Versão 1.4
+   Fevereiro 2025
+                                                     SUMÁRIO
+1. APRESENTAÇÃO........................................................................................... 4
+2. PRÉ-REQUISITOS.......................................................................................... 4
+3. ATIVAÇÃO E CONFIGURAÇÃO.....................................................................4
+    3.1. Cadastro da forma de pagamento...........................................................5
+    3.2. Definições do Perfil de acesso................................................................ 6
+4. PAGAMENTO VIA PIX.................................................................................... 7
+    4.1. LBCPDV............................................................................................................. 7
+    4.2. LBC POS............................................................................................................ 9
+    4.3. Reimpressão de transações PIX LBC.............................................................. 10
+5. APLICAÇÃO DE PREÇO ESPECIAL COM PIX...................................................... 12
+6. INFORMAÇÕES COMPLEMENTARES................................................................... 13
+                      CONTROLE DE VERSÃO
+Versão Responsável         Data         Alterações
+  1.0  Vitor Marum Cruz    21/06/2023   Criação do documento
+  1.1  Vitor Marum Cruz    30/06/2023   Consulta      e    reimpressão       de
+                                        comprovante de pagamento.
+                                        * Atualização da versão mínima do
+                                        PDV.
+ 1.2    Vitor Marum Cruz   20/07/2023   * Melhorias na tela de reimpressão
+                                        de comprovante de PIX, incluindo
+                                        operador responsável pela emissão.​
+                                        * Atualização da versão mínima do
+                                        PDV.
+ 1.3    Bruna Alves        25/09/2023   * Melhoria na rotina de pagamento,
+                                        possibilidade de “Copiar e colar” para
+                                        uma área de transferência chave Pix
+                                        para pagamento.
+ 1.4    Anderson José      26/02/2025   * Implementada a utilização do PIX
+                                        LBC no LBC POS com mSitef.
+                                        * Incluída a possibilidade de utilizar a
+                                        operadora Way Plus para transações
+                                        do PIX.
+    1.​   APRESENTAÇÃO
+       Este manual tem o objetivo de apresentar os pré-requisitos para
+ativação do módulo PIX LBC, as configurações necessárias para sua utilização,
+bem como seu funcionamento no LBCPDV e no LBC POS.
+
+    2.​   PRÉ-REQUISITOS
+​     Para a implantação do módulo são necessárias informações prévias
+para configuração:
+   ●​ Login e senha de cadastro na plataforma LBC PAY ou token fornecido
+      pela Way Plus;
+   ●​ LBCGAS na última versão disponível (versão mínima 9.81n);
+          ○​ A utilização da operadora Way Plus está disponível a partir da
+             versão 10.07k Develop.
+   ●​ LBCPDV na última versão disponível (versão mínima 43.61);
+          ○​ A utilização da operadora Way Plus está disponível a partir da
+             versão 47.12 Develop.
+   ●​ Forma de pagamento do tipo “Carteira digital” com a comunicação
+      “PIX (LBC)”.
+
+    3.​   ATIVAÇÃO E CONFIGURAÇÃO
+​     A ativação da Integração PIX é realizada no LBCGAS. Acesse Utilitários
+> Configurações > Integrações > PIX, marque o checkbox e selecione a
+operadora (1), conforme mostrado na imagem abaixo.
+Em seguida, informe as Credenciais de acesso (2) de acordo com a operadora
+que foi selecionada para as transações do PIX.
+    ●​ Operadora LBC - informe o login e senha que foram cadastrados no
+        LBC PAY;
+    ●​ Operadora Way Plus - informe o token de acesso fornecido pela Way
+        Plus.
+No caso de suprimir a impressão dos comprovantes de pagamentos de PIX, ao
+finalizar a emissão do cupom, marque o checkbox (3) dessa configuração.
+
+  3.1.​   Cadastro da forma de pagamento
+​     Após realizar as configurações de ativação, realize o cadastro da forma
+de pagamento que deve ser identificada para acionamento da integração no
+PDV.
+Os principais requisitos no cadastro da forma de pagamento são o “Tipo” e o
+“Tipo de comunicação” que devem ser configurados, respectivamente, como
+“Carteira digital” e “PIX (LBC)”, conforme destacado na imagem abaixo.
+
+
+
+
+Os dados padrões do cadastro - a descrição, a conta bancária de destino e os
+valores das taxas administrativas - devem ser cadastrados de acordo com a
+necessidade da empresa.
+  3.2.​   Definições do Perfil de acesso
+​      Nas definições do Perfil de acesso foram incluídas duas opções
+relacionadas à Carteira digital PIX.
+   ●​ Estornar transação: Opção para permitir cancelar o processo de
+      pagamento via PIX.
+   ●​ Reimpressão de transações PIX: Opção para bloquear o acesso a
+      consulta e reimpressão de comprovantes de transação.
+
+
+
+
+       Após realizar as configurações, o cadastro da forma de pagamento e
+aplicar as definições no Perfil de acesso, exporte os dados para o PDV e
+aguarde a sincronização.
+ 4.​   PAGAMENTO VIA PIX
+
+  4.1.​   Pagamento pelo LBCPDV
+​      Para realizar o pagamento utilizando o PIX, informe o código ou
+descrição da forma de pagamento cadastrada no fechamento do cupom. O
+sistema irá apresentar na tela o QR Code com os dados do pagamento que
+será realizado.
+Realize a leitura do QR Code ou copie a Chave PIX para uma área de
+transferência, utilizando a tecla de atalho F3 ou clicando no botão “F3 - PIX
+Copia e cola”.
+
+
+
+
+Ainda na tela de exibição do QR Code o operador de caixa pode realizar a
+impressão do QR Code através da tecla de atalho F4 ou clicando no botão “F4
+- Imprimir”. Caso seja preciso cancelar o processo de pagamento do PIX
+pressione a tecla ESC ou clique no botão “ESC - Cancelar”.
+      Após o pagamento ter sido realizado pelo consumidor, o operador do
+caixa deve consultar o pagamento clicando no botão “F5 - Verificar
+pagamento” ou através da tecla de atalho correspondente. Quando o
+pagamento estiver confirmado pela API do PIX, será exibida a mensagem
+abaixo.
+
+
+
+
+A emissão do cupom e do comprovante somente é concluída após a
+confirmação do pagamento, caso o mesmo ainda não tenha sido realizado pelo
+consumidor, o sistema irá retornar a mensagem abaixo.
+
+
+
+
+ATENÇÃO: Caso o cupom seja cancelado, é importante lembrar que não é
+possível estornar o pagamento do PIX.
+4.2.​    Pagamento pelo LBC POS
+       No LBC POS, para realizar o pagamento utilizando o PIX, selecione o
+meio de pagamento “Pagar com PIX LBC” para que o sistema apresente na
+tela o QR Code com os dados do pagamento que será realizado.
+
+ATENÇÃO: O PIX LBC está disponível para a adquirente mSitef, atualmente,
+nos terminais GPOS700 e GPOS720.
+
+
+
+
+Após o pagamento ter sido realizado pelo consumidor, o operador deve
+consultar o pagamento clicando no botão “Verificar pagamento”. Quando o
+pagamento tiver sido realizado, será informado que “Pagamento confirmado
+com sucesso”, caso contrário, será informado “Pagamento não confirmado.
+Tente novamente”.
+Assim que o pagamento for confirmado, será emitido o comprovante do
+pagamento e o abastecimento será destacado no PDV como pago para que o
+cupom possa ser emitido.
+    4.3.​Reimpressão de transações PIX LBC
+​     Através do menu “Outros Lançamentos”, ou pelo atalho F7, é possível
+acessar a opção Reimpressão de transações PIX LBC, tanto realizadas no
+LBCPDV, quanto no LBC POS.
+
+
+
+
+A partir da utilização dessa opção, na tela de Transações realizadas via PIX
+LBC, é possível verificar a Data/Hora da transação, o operador responsável, o
+código ID da transação, seu status de pagamento e seu valor. Nessa tela
+também é possível a realização de novas verificações de pagamentos e da
+reimpressão de comprovante de pagamento PIX.
+Referente às opções existentes na tela de Transações realizadas via PIX LBC,
+temos ainda as seguintes informações:
+
+   ●​ Status das transações
+As transações apresentadas na tela são classificadas pelos seguintes tipos:
+          ○​ Pago – Status atribuído após verificado o pagamento durante a
+             emissão do cupom.
+          ○​ Cancelado operador – Atribuído a transações em que o
+             operador cancelou o processo de pagamento via PIX. Após
+             verificar a transação, o status pode ser alterado para PAGO, se o
+             pagamento tiver sido confirmado pela API.
+          ○​ Pendentes – Status temporário que é atribuído a transação em
+             caso de desligamento forçado do equipamento de PDV ou
+             encerramento do sistema antes da finalização do pagamento.
+             Após realizada a verificação da transação este status pode ser
+             alterado para PAGO ou NÃO PAGO de acordo com o retorno da
+             API.
+          ○​ Não pago – Status atribuídos às transações não confirmadas.
+
+   ●​ F5 - Verificar transação realizada
+Selecionando uma das transações da listagem, utilize o botão (1) para
+consultar novamente o status de um pagamento. Quando o pagamento tiver
+sido confirmado, será exibido o PDF do comprovante de pagamento, caso
+contrário será exibida a mensagem “Pagamento NÃO confirmado”.
+
+    ●​ F4 - Reimprimir última transação
+Utilize o botão (2) para reimprimir a última transação PIX registrada no PDV.
+    5.​   APLICAÇÃO DE PREÇO ESPECIAL COM PIX
+​       É possível vincular uma tabela de preços especiais para formas de
+pagamento do tipo Carteira Digital como no caso do PIX.Para isto, no cadastro
+da Forma de pagamento, identifique a tabela de Preço especial que deve ser
+utilizada no campo Tabelas de preços especiais.
+
+
+
+
+Para que o preço especial seja aplicado a um pagamento no LBCPDV, o
+operador do caixa deve utilizar o comando Alt + F10 antes de iniciar a abertura
+do cupom. Assim que a forma de pagamento é informada, o sistema retornará
+a tabela de preços especiais vinculada a ela.
+
+
+
+
+OBS: No LBC POS a tabela de Preço especial será aplicada de forma
+automática, quando selecionado o tipo do pagamento.
+As vendas realizadas com tabela de Preço especial, vinculada a forma de
+pagamento PIX, serão detalhadas na aba de Descontos e Acréscimos do
+Fechamento de caixa, de acordo com o tipo de preço especial aplicado sobre
+a venda realizada.
+
+
+
+
+    6.​   INFORMAÇÕES COMPLEMENTARES
+​        Outras informações relevantes sobre a integração:
+      ●​ Após a sincronização das configurações do PDV, pode ser necessário
+         reiniciar o Server do POS para que o PIX fique disponível nos terminais
+         móveis.
+      ●​ Exemplo do Comprovantes de pagamento e da impressão do Qr Code.
+

@@ -1,0 +1,39 @@
+LBCGAS - EXCLUSÃO DO ICMS DA INCIDÊNCIA E DA BASE
+DE CÁLCULO DOS CRÉDITOS DE PIS E COFINS
+
+       Para atender à MP nº 1.159, publicada 01/12/2023, foi implementado na
+versão 9.79N do LBCGAS uma nova configuração que permite realizar a
+exclusão da base de cálculos dos créditos de PIS e COFINS, o valor de ICMS
+incidente sobre a mercadoria.
+
+     Para ativar a configuração, acesse Utilitários > Configurações >
+Movimentações > Entrada de notas e marque a opção conforme mostra a
+imagem abaixo.
+
+
+
+
+      O cálculo da exclusão é realizado no momento da importação do XML
+ou também no lançamento dos itens, quando realizado o registro manual de
+entrada de notas.
+
+      É importante ressaltar que essa redução ocorre apenas em notas fiscais
+onde ou ICMS incide sobre a operação (CSTs 000, 010, 020, 030, 070 e 090),
+ou seja, que tenham o valor de ICMS destacado na nota pelo Fornecedor.
+      Exemplo de item SEM exclusão do ICMS na base de PIS e COFINS.
+
+
+
+
+      Exemplo de item COM exclusão do ICMS na base de PIS e COFINS.
+
+
+
+
+      A MP produzirá efeitos a partir de 01/05/2023, por isso, pedimos a
+atenção de todos para a escrituração do imposto a partir dessa data.
+
+Para acessar o conteúdo a MP na integra acesse o link:
+https://www.in.gov.br/en/web/dou/-/medida-provisoria-n-1.159-de-12-de-janeiro-
+de-2023-457601785
+

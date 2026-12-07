@@ -1,0 +1,25 @@
+LBCGAS - INCLUSÃO DE FILTRO DE DESCONTOS E
+ACRÉSCIMOS NO RELATÓRIO DE CUSTO, LUCRO E VENDA DE
+COMBUSTÍVEIS
+       A partir da versão 9.87d do LBCGAS, foi incluído novo filtro no relatório
+de Venda de combustíveis para não processar descontos e acréscimos para
+clientes selecionados.
+
+
+
+
+      Para utilizar o filtro, clique no botão “...” e selecione os clientes que não
+deseja que o preço especial seja processado. Essa opção só será aplicada
+quando o filtro “Processar descontos e acréscimos” estiver marcado.
+
+     No exemplo a seguir, o relatório foi gerado com a opção de processar
+descontos e acréscimos ativado:
+     Utilizando o novo filtro, vamos excluir do seu processamento o desconto
+concedido ao cliente LBC Sistemas:
+
+
+
+
+     Relatório gerado após a exclusão do cliente do processamento de
+descontos e acréscimos:
+

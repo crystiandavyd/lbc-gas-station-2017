@@ -1,0 +1,39 @@
+LBCPDV - Possibilidade de informar número do item e o pedido de compra
+no abastecimento/produto
+        A partir da versão 45.24 do LBCPDV, está disponível a opção para informar o número
+do item e o pedido de compra de uma abastecimento ou produto.
+
+        O propósito deste projeto é viabilizar que o frentista tenha a capacidade de registrar
+essa informação para um abastecimento/produto específico, sendo essa informação
+escriturada no XML dentro das tags <xPed> e <nItemPed>.
+
+       Para realizar esse processo, vamos iniciar o LBCPDV e dentro da tela de VENDAS
+precisamos realizar a identificação do nosso cliente, esse processo pode ser feito pelo da tecla
+F10 ou CRTL + F10 caso tenha o módulo de “Conta corrente online” habilitado.
+
+
+
+
+       Após identificarmos o cliente, vamos selecionar todos os abastecimento/produtos que
+foram consumidos.
+          Agora que já temos todos os nossos itens relacionados, basta clicar sobre um item e
+utilizar o atalho “CRTL + ALT + N” para que seja aberta a tela para informarmos o número do
+item e o Pedido de compra.
+
+
+
+
+       Um vez preenchido os campos de número do item e o Pedido de compra, basta clicar
+em registrar que o sistema irá salvar essa informação e irá escriturá-la no XML assim que o
+cupom for emitido.
+
+        IMPORTANTE: Se houver mais de um item associado ao nosso cliente, ao
+inserirmos o número do item e o pedido de compra para qualquer item, essa mesma
+informação será automaticamente aplicada aos outros itens. Se for preciso fazer alguma
+alteração, basta clicar no item desejado e usar o atalho "CTRL + ALT + N" novamente
+para abrir a tela e inserir o número do item e o pedido de compra desejado.
+
+
+       O número do pedido de compra também será exibido nos dados adicionais do cupom.
+E no XML podemos verificar que foram escrituradas as tags <xPed> e <nItemPed>.
+

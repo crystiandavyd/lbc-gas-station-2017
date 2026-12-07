@@ -1,0 +1,108 @@
+     GUIA DO USUÁRIO
+
+INTEGRAÇÃO 99 ABASTECE
+
+
+                        ​
+              ​
+              ​
+              ​
+              ​
+              ​
+              ​
+
+
+
+
+         Versão 1.0.0
+         MARÇO/2026
+​         Neste documento, iremos demonstrar a utilização da integração no
+LBCPDV. As principais instruções são referentes ao código de desconto e ao
+recurso Antifraude.
+
+ATENÇÃO! Deve existir conexão de internet no PDV para que o código de
+desconto seja validado pelo sistema.
+
+    1.​   Geração do código de desconto
+​         Através da integração, os abastecimentos realizados no posto poderão
+ter aplicação de descontos, mediante código informado pelo motorista.
+
+          1.1.​   APP MOTORISTA
+          No aplicativo, após a realização do abastecimento, devem ser realizados
+os seguintes passos:
+
+          OBS! As imagens do APP da 99 foram obtidas no link 99 Abastece.
+
+      ●​ Abrir o aplicativo da 99 e, no menu, acessar a opção 99 Abastece.
+●​ Localizar o posto e confirmar o valor do desconto.
+
+
+
+
+●​ Gerar o código para apresentação ao frentista.
+    2.​   Aplicação do código de desconto no LBCPDV
+​         Após o código de desconto ser informado pelo motorista, o operador
+deve informá-lo assim que a tela da 99 for apresentada.
+
+          2.1.​   CÓDIGO DE DESCONTO AO FINAL DA VENDA
+          Por padrão, o código de desconto será solicitado após a forma de
+pagamento. Utilize o ESC se não houver um código de desconto para informar.
+
+
+
+
+Após validação do código junto a 99, será apresentada a mensagem abaixo e o
+valor da venda será recalculado com o valor dos descontos aplicados.
+
+
+
+
+O operador precisará informar novamente a forma de pagamento para avançar.
+     2.2.​   CÓDIGO DE DESCONTO VIA ATALHO
+      Quando disponível na tela de vendas, o código da 99 poderá ser
+informado ao clicar sobre o ícone da integração. Neste fluxo, primeiro deve ser
+selecionado o abastecimento e em seguida utilizado atalho disponível na tela.
+
+
+
+
+Após validação do código junto a 99, será apresentada a mensagem abaixo e o
+valor da venda será recalculado com o valor dos descontos aplicados.
+
+
+
+
+A tela para informar a forma de pagamento será apresentada de forma
+automática, após o “Ok” na mensagem.
+ 3.​   Aplicação do código de desconto no LBC POS (Getnet)
+       O código da 99 também pode ser informado no LBCPOS da Getnet,
+desde que habilitado no LBCGAS.
+
+Após selecionar o(s) abastecimento(s), na tela de selecionar a modalidade de
+pagamento, utilize a opção “Verificar desconto 99 Abastece”, informe o
+código e utilize o botão “Verificar”.
+
+Realizada a validação do código junto a 99, será apresentada mensagem ao
+operador e o valor da venda será recalculado com o valor dos descontos
+aplicados.
+
+
+
+
+Selecione a modalidade de pagamento e conclua o recebimento do
+abastecimento.
+
+OBS! No PDV o abastecimento ficará destacado em azul e será emitido assim
+como ocorre com os demais abastecimentos de POS. O desconto será
+destacado no cupom, independente de configuração.
+    4.​   Recurso Antifraude
+​         Quando habilitado este recurso, o PDV poderá solicitar código de
+autorização para validação do código de desconto na 99.
+
+
+
+
+O código deve ser solicitado ao responsável e informado na tela da seguinte
+forma: “Código da 99 : Código de autorização”. Por exemplo “1A2B3:456789”.
+Após informados os códigos é preciso registrar (F4) para avançar.
+

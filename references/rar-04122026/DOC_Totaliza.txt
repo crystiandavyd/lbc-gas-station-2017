@@ -1,0 +1,7 @@
+  LBCGAS - EXIBIR TOTAL DOS CUPONS NO RELATÓRIO DE
+                  CUPONS FATURADOS
+       A partir da versão 10.05x Develop do LBCGAS, no relatório de Cupons
+faturados (Análitico ou Sintético), gerado a partir do botão “Imprimir” na tela de
+de Faturamento, foi incluído o total dos cupons que foram faturados nas
+Faturas listadas no documento.
+

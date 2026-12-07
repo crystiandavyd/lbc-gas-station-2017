@@ -1,0 +1,27 @@
+   LBCGAS: LANÇAMENTO DE REEMBOLSO NA CONTA DE
+        ADIANTAMENTO CLIENTE/FORNECEDOR
+​      A partir da versão 10.35b Develop do LBCGAS, está disponível a
+funcionalidade de reembolso nas contas de adiantamento de clientes e
+fornecedores. O objetivo é permitir o registro de devolução de valores
+previamente antecipados.
+
+Para lançamento, no LBCGAS, em Financeiro > Adiantamento (Dep/Saq) >
+Adiantamento Cliente/Fornecedor, selecione a conta desejada e clique em
+Alterar, em seguida, na aba 2. Extrato financeiro, utilize o botão Reembolso.
+
+
+
+
+O valor do reembolso será registrado como saque no extrato financeiro.
+
+
+
+O reembolso também atualizará a Movimentação bancária, da seguinte forma:
+   ●​ Para Cliente: Crédito da conta de adiantamento e Débito na Conta
+      bancária identificada no lançamento;
+   ●​ Para Fornecedor: Débito na conta de adiantamento e Crédito na Conta
+      bancária identificada no lançamento.
+
+ATENÇÃO! O reembolso não permite estorno por ser um lançamento
+financeiro.
+

@@ -1,0 +1,21 @@
+    LBCGAS - CONFIGURAR EXCEÇÃO DE SUBGRUPOS NA
+            DEFINIÇÃO DE PREÇOS ESPECIAIS
+
+
+      A partir das versões 9.77 Develop do LBCGAS e 41.95 do LBCPDV está
+disponível a possibilidade de selecionar os subgrupos que não devem ser
+considerados na definição das regras de Preços especiais.
+
+Em Cadastros > Preços especiais > Definição, quando selecionado o tipo
+Grupo de produto, será possível marcar a opção “Não aplicar esta tabela para
+os seguintes subgrupos” para que possam ser selecionados os subgrupos que
+devem ser excluídos da regra de preço especial cadastrada.
+
+
+
+
+Para exemplificar, na tabela de Preço especial acima foi configurado o preço de
+venda de R$ 4,99 para os produtos do grupo BARDAHL, exceto para aqueles
+produtos que pertencem aos subgrupos BARDAHL COMUM, BARDAHL LIMPA
+VIDROS e BARDAHL PRO.
+

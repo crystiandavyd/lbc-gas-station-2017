@@ -1,0 +1,20 @@
+ LBCGAS - LIBERAÇÃO DO CAMPO Nº RV PARA FORMAS DE
+                  PAGAMENTO PIX
+​     A partir da versão 10.13f do LBCGAS, foi liberado para edição o campo
+Nº RV na Conciliação de cartões, exclusivamente em formas de pagamento
+PIX. O objetivo é permitir ao estabelecimento realizar o controle das transações
+PIX conforme necessidade.
+
+Para realizar o processo, acesse Movimentações > Fechamento de caixa >
+Selecione o turno > Clique no botão Cartões.
+
+
+
+
+Ao informar o número do RV no registro pai, o valor é automaticamente
+replicado para todos os registros filhos, ou seja, para as transações que
+compõem o lote.
+
+ATENÇÃO: A liberação para edição do campo é verificada com base no texto
+da descrição da forma de pagamento.
+

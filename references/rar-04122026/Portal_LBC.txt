@@ -1,0 +1,11 @@
+         Portal LBC – Encerramento de cessão do LBCGAS
+
+       Está disponível a todos os usuários do portal LBC a possibilidade de realizar o
+encerramento de cessão do LBCGAS.
+
+        O intuito dessa liberação é dar a possibilidade dos usuários do portal, realizar o
+log off de uma sessão que ficou aberta em um determinado período.
+
+      Para realizar esta operação o usuário deve clicar sobre o perfil do usuário
+conectado e em seguida clicar na opção “Encerrar sessão”.
+

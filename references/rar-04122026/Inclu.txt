@@ -1,0 +1,47 @@
+ LBCGAS: INCLUSÃO DE MULTAS E JUROS NA UNIFICAÇÃO
+                   DE FATURAS
+       A partir da versão 10.35b Develop do LBCGAS, está disponível a
+possibilidade de aplicar Multas e Juros na unificação de faturas, conforme a
+data de emissão da fatura unificadora. O objetivo é otimizar o controle
+financeiro do estabelecimento, apoiando o processo de cobrança das faturas
+em atraso.
+
+Para ativação, desde que o estabelecimento utilize a Unificação de faturas,
+acesse o menu Utilitários > Configurações > Financeiro > Faturamento e
+marque a opção “Ativar o controle de multa e juros para faturas
+unificadas”.
+
+
+
+
+O controle das multas e juros está relacionado a tabela de faturamento
+utilizada, portanto, após ativar a opção acima, acesse o cadastro das Tabelas
+de faturamento e marque a opção “Ativar juros e multa na unificação de
+faturas” nas tabelas em que a funcionalidade será utilizada.
+ATENÇÃO!
+  ●​ É preciso que o cadastro do cliente possua definições para Atraso de
+     pagamento, em Cadastros > Clientes > Aba 3. Faturamento.
+  ●​ Os valores de Multa R$ e Juro R$ serão calculados considerando a data
+     de VENCIMENTO das faturas originais até a data de EMISSÃO da
+     fatura unificadora.
+
+Após ativadas as configurações, ao realizar unificação de faturas, para clientes
+vinculados às tabelas de faturamento habilitadas, a tela exibirá os novos
+campos criados, informando os valores de Multa R$, Desc. R$ e Juro R$.
+
+
+
+
+Após a unificação, a Fatura Unificadora será gerada aplicando-se os valores de
+multa, descontos e juros calculados a partir das faturas unificadas.
+
+
+
+
+OBS! Os totais das taxas unificadas são destacados para evidenciar para o
+usuário os valores que compõem o total do documento.1
+
+
+1
+    Versão do documento: MAR/2026
+

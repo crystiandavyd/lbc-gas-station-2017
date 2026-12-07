@@ -1,0 +1,46 @@
+       FOOD SERVICE – MELHORIAS NO CONTROLE DAS
+                       COMANDAS
+      A partir da versão 49.74 Develop do LBCPDV, foram implementadas
+melhorias no controle de comandas com o objetivo de evitar interrupções
+durante a operação no PDV.
+
+Cenários considerados
+
+Foram observados dois contextos principais no uso das comandas:
+
+1. Cancelamento total de itens da comanda - Mesmo sem itens válidos, a
+comanda permanecia registrada com itens cancelados e era considerada ativa
+pelo sistema, podendo impactar a liberação na catraca.
+
+2. Comanda em uso travada - Em casos de interrupção no PDV durante o
+lançamento de itens, a comanda permanecia com status de “em uso”,
+bloqueando novas operações.
+
+
+
+Melhorias implementadas
+
+1. Cancelamento automático da comanda:
+
+Ao cancelar todos os itens e finalizar o lançamento, as comandas passam a ser
+automaticamente canceladas e liberadas na catraca.
+
+2. Evolução no controle de comandas em uso:
+
+Ao acessar a tela de vendas, o sistema passa a realizar automaticamente a
+verificação e liberação das comandas em uso vinculadas ao PDV, evitando
+bloqueios indevidos após interrupções.
+Além disso, o controle continua utilizando o arquivo numero_comanda.CTL,
+porém seu armazenamento foi reorganizado, passando a ser salvo em um
+diretório específico, localizado em: LBCPDV/DATA/COMANDAS_EM_USO.
+OBS! Após o cancelamento de todos os itens e a finalização dos lançamentos,
+observa-se que o status da comanda passa a ser exibido como “liberada” no
+servidor.
+1
+
+
+
+
+1
+    Versão do documento: ABR/2026
+

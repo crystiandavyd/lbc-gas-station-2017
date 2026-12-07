@@ -1,0 +1,40 @@
+LBCGAS    -           TRIBUTAÇÃO            MONOFÁSICA             SOBRE
+COMBUSTÍVEIS
+
+
+       A partir da versão 9.79N do LBCGAS e 43.23 do LBCPDV, foram
+incluídos novos CSTs e novas TAGs no XML da NFe e NFCe, para
+atendimento da Nota Técnica 2023.001.
+
+      Com obrigatoriedade a partir de 01/05/2023, as novas informações têm
+como objetivo realizar o preenchimento correto das informações referentes a
+comercialização de do Diesel conforme estabelecido pelo Convênio ICMS
+199/22. Conforme o cronograma de implantação da NT2023.001, a validação
+destas informações somente entra em vigor a partir de 04/09/2023.
+
+      Para a correta escrituração das informações é necessário que o
+LBCGAS e LBCPDV estejam atualizados para as versões destacadas acima.
+Além disso, é necessário revisar no cadastro de combustíveis o preenchimento
+do código CST e o código ANP.
+
+      Novos CSTs conforme Ajuste SINIEF Nº 1 de 2023:
+
+02    Tributação monofásica própria sobre combustíveis
+      Tributação monofásica própria e com responsabilidade pela retenção
+15
+      sobre combustíveis
+53    Tributação monofásica sobre combustíveis com recolhimento diferido
+61    Tributação monofásica sobre combustíveis cobrada anteriormente
+
+
+
+
+       A tabela com códigos de combustíveis sujeitos à tributação monofásica
+pode ser acessada Portal Nacional da NFe, Menu “Documentos”, Opção
+“Diversos”, “Tabela de códigos de combustíveis sujeitos à tributação
+monofásica de ICMS”.
+    A NT também trouxe alterações na impressão do DANFE, na totalização
+das operações que são informadas no campo INFORMAÇÕES
+COMPLEMENTARES.
+Exemplo de impressão com saída de combustível utilizando o CST 061.
+

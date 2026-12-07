@@ -1,0 +1,16 @@
+LBCGAS – CONFIGURAÇÃO PARA EXIBIR O PREÇO DE
+CUSTO NEGOCIADO NO RELATÓRIO DE RECEBIMENTO DE
+PRODUTOS E COMBUSTÍVEIS.
+A partir da versão 9.22 do LBCGAS, será possível selecionar o tipo de preço de
+custo apresentado no relatório de recebimento de produtos e combustíveis.
+
+Através da configuração localizada em UTILITÁRIOS > CONFIGURAÇÕES >
+RELATÓRIOS > RECEB. DE PROD/COMBUSTÍVEL, o relatório passa a exibir
+o custo negociado ao invés do custo unitário.
+
+O sistema levará em conta a incidência de impostos para realizar o cálculo do
+custo negociado, além de ser possível somar o valor do frete ao preço de
+custo.
+É necessário lembrar que a alteração tem apenas incidências no relatório, não
+alterando o custo do produto ou o total da nota.
+

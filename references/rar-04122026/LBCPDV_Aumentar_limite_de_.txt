@@ -1,0 +1,31 @@
+LBCPDV – AUMENTAR QUANTIDADE DE DOCUMENTOS
+FICAIS EMITIDOS PARA REIMPRESSÃO NO PDV
+
+
+       A partir da versão 41.56 do LBCPDV, será possível aumentar a
+quantidade de registros exibidos na listagem de reimpressão de documentos
+emitido no PDV. Atualmente o valor máximo de exibição são de até 1000
+registros, com essa configuração será possível listar os 5.000 últimos
+documentos emitidos para reimpressão.
+
+       Para permitir que o operador do caixa tenha acesso a essa opção, é
+necessário iniciar o LBCPDV em modo de configuração (através do parâmetro
+/CONFIG). Após informar o usuário e senha para acessar o modo de
+configuração, selecione a opção “**Editar configurações**” no menu lateral.
+
+
+
+
+       Em seguida, procure pelo tópico Módulo de vendas – Configurações, e
+altere o trecho “Permitir a exibição de até 5.000 registros na listagem de últimos
+documentos emitidos para reimpressão de DANFE” alterando a configuração para S,
+conforme a imagem a seguir.
+     Após realizar a configuração, ao acessar a tela de reimpressão de
+cupons (ctrl + alt + F3 na tela de vendas) a opção estará disponível.
+
+
+
+
+* O tempo de carregamento da listagem de últimos documentos emitidos irá
+variar de acordo com a quantidade de registros a serem listados.
+

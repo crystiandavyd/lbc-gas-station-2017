@@ -1,0 +1,62 @@
+                                    TEF SCOPE
+      A partir das versões 10.21k Delevop do LBCGAS e 47.97 Develop do
+LBCPDV, está disponível a integração com o TEF dedicado NCR Scope. Após
+terem sido concluídos os procedimentos iniciais da integração1 junto a
+Scope, devem ser verificados os requisitos abaixo:
+         ●​ Licença 5802 - TEF Dedicado;
+         ●​ Terminal pinpad Gertec PPC 930;
+         ●​ Configurações do Scope NA e scope.ini;
+         ●​ VPN GSurf.
+
+Em seguida, no LBCGAS, em Cadastros > Formas de pagamento selecione o
+tipo de comunicação NCR Scope (Itaú).
+
+
+
+
+As demais configurações das formas de pagamento também podem ser
+aplicadas nos cadastros se houver necessidade.
+
+1
+ Os procedimentos iniciais e a configurações dos aplicativos listados como pré-requisitos
+serão detalhados nos manuais da integração, que serão publicados posteriormente.
+ATENÇÃO! Selecionar corretamente o tipo da Operação da forma de
+pagamento. Para identificação das formas de pagamento no fechamento do
+caixa é preciso configurar o campo “Identificação da forma de pagamento
+deste cartão na TEF e LBC POS” nos demais cadastros.
+
+​      No PDV, em Utilitários > Configurações > Módulo TEF > NCR Scope,
+informe o diretório da pasta SCOPE-NA, o Código da loja, o Código da filial e o
+Número do PDV (fornecidos pela Scope). Habilite a opção para Exibir QR Code
+na tela do pinpad no caso de houver realização de transações PIX2.
+
+
+
+
+Após realizar as configurações e reiniciar o sistema terá sido criado o arquivo
+scope.ini na raiz do PDV. O arquivo será exibido de forma semelhante à
+imagem abaixo.
+
+
+
+
+2
+    O PIX ainda não foi homologado.
+       Após concluídas as configurações, quando utilizada a forma de
+pagamento configurada com o meio de comunicação NCR Scope, o sistema
+estabelecerá comunicação com o pinpad para coletar os dados das transações
+de cartões.
+
+
+
+
+A partir deste momento, poderão ser exibidas mensagens específicas ao
+cliente/operador para coleta de informações, conforme a operação ou cartão
+utilizado.
+
+
+
+
+OBS: O processo de finalização da venda e emissão do cupom ocorrem assim
+como é feito para o TEF Dedicado da Software Express.
+

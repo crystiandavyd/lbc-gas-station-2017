@@ -1,0 +1,122 @@
+Cadastro de Produtos
+    Compostos da
+ Integração Ipiranga
+   1. Objetivo
+       A funcionalidade de Produtos Compostos permite importar
+automaticamente os kits e combos disponibilizados pela Ipiranga, cadastrando
+todos os componentes necessários para sua comercialização com controle
+correto de estoque.
+
+      Ao concluir a importação, o produto será cadastrado como um KIT ou
+como um produto de fabricação própria, conforme a configuração definida.
+Durante a venda, o sistema efetuará automaticamente a baixa de estoque de
+todos os itens que compõem o produto, garantindo o controle preciso dos
+componentes utilizados.
+   2. Cadastro de Produto Composto
+     Para realizar o cadastro de um produto composto, acesse o menu
+Cadastros → Cadastro Ipiranga.
+
+       Nesta tela serão exibidos os produtos disponibilizados pela integração da
+Ipiranga, incluindo produtos convencionais e produtos compostos (kits e
+combos).
+
+       A identificação pode ser realizada através da coluna Tipo:
+
+   •   P: Produto convencional;
+   •   PC: Produto Composto;
+   •   KIT: Kit ou Combo.
+
+      Os produtos classificados como PC ou KIT possuem uma composição
+formada por outros itens e utilizam um fluxo específico de cadastro e vinculação
+de componentes.
+       Localize o produto desejado e realize um duplo clique sobre o registro
+para iniciar o processo de cadastro. Ao selecionar um produto composto ou um
+KIT, será exibida a tela de composição, onde serão apresentados todos os itens
+que fazem parte do kit importado pela Ipiranga.
+
+
+
+
+     Ao abrir a composição, o sistema verifica automaticamente se todos os
+componentes já existem no cadastro interno.
+
+      Caso existam componentes não cadastrados:
+
+         •   O sistema bloqueará o avanço do processo.
+         •   Será exibida uma mensagem informando a existência de produtos
+             pendentes.
+
+      Enquanto houver componentes sem cadastro, o produto composto ou kit
+não poderá ser concluído.
+Para cadastrar um componente não encontrado:
+
+   1. Dê duplo clique sobre a linha do componente pendente ou pressione F2.
+
+
+
+
+   2. Escolha o tipo de cadastro desejado:
+         o Matéria-prima
+         o Produto de revenda
+   3. Preencha as informações obrigatórias.
+   4. Clique em Salvar.
+
+Após Salvar:
+
+   1. O produto será cadastrado automaticamente.
+   2. O vínculo com o item importado será realizado automaticamente.
+   3. O status do componente será atualizado na composição.
+
+
+
+
+   •    Nesta tela também é possível editar a composição sugerida pela Ipiranga,
+        adicionando ou removendo produtos conforme a necessidade.
+        Para remover um item da composição, selecione o produto desejado e
+        clique no botão Deletar (DEL). Caso seja necessário incluir um novo
+        componente, utilize o botão Inserir (INS) e selecione o produto que
+        deverá fazer parte da composição.
+   •    Nessa tela também devermos informar o Preço de venda do nosso
+        produto composto.
+Após todos os componentes estarem cadastrados, clique em Avançar.
+Cadastrando produto do tipo KIT
+
+  1.   Caso o produto seja do tipo KIT, será aberta a tela de cadastro de KIT já
+       preenchida com os itens da composição importada. Após conferir as
+       informações e realizar os ajustes necessários, basta salvar o cadastro.
+Cadastrando produto do tipo PC
+
+  1. Caso seja um produto composto, será aberta a tela de cadastro de
+     produtos onde o sistema calculará automaticamente o custo,
+     considerando o preço de custo e a quantidade definida para cada
+     componente da composição. Preencha as demais informações
+     obrigatórias
+   2. Na aba 5. Composição, é possível visualizar todos os produtos que
+      compõem o kit ou combo, bem como suas respectivas quantidades
+      utilizadas na formação do produto.
+
+
+
+
+   3. Após validar as informações da composição, conclua o cadastro do
+      produto clicando em salvar.
+
+     Após salvar o produto composto ou o KIT, o sistema retornará
+automaticamente para a tela de Cadastro Ipiranga.
+
+       Neste momento, será realizado o vínculo automático entre o produto
+criado no sistema LBC e o respectivo cadastro recebido pela integração da
+Ipiranga.
+       Com o vínculo concluído, basta clicar no botão Processar ou pressionar
+a tecla F4 para efetivar a sincronização das informações.
+
+       Após o processamento, o produto estará disponível para exportação ao
+PDV.
+
+      Realize a exportação dos dados para o PDV e, em seguida, o kit ou combo
+poderá ser comercializado normalmente, com controle automático dos
+componentes definidos em sua composição.
+
+   Importante: Produtos convencionais continuam utilizando o fluxo atual de cadastro
+   e vinculação, o processo demonstrado acima afeta somente produtos compostos.
+

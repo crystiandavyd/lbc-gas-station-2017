@@ -1,0 +1,383 @@
+          MANUAL INTERNO
+
+TABELA DE PREÇOS ESPECIAIS EM REDE
+
+
+
+
+              Versão 1.0.0
+              ABRIL/2025
+SUMÁRIO
+1. INTRODUÇÃO............................................................................................................ 4
+2. DESTAQUES...............................................................................................................4
+3. PRÉ-REQUISITOS...................................................................................................... 4
+4. ALTERAÇÕES NA TELA DE PREÇOS ESPECIAIS................................................. 5
+5. DISPONIBILIZAR TABELA NA REDE....................................................................... 7
+    5.1. Novo cadastro.....................................................................................................7
+    5.2. Alteração de cadastro LOCAL para REDE.........................................................8
+6. VINCULAÇÃO DAS TABELAS EM REDE............................................................... 10
+    6.1. Inclusão de clientes na tabela...........................................................................11
+        6.1.1. ALTERAÇÕES NAS TABELAS A PARTIR DO CADASTRO DE
+        CLIENTES......................................................................................................... 12
+    6.2. Alterando o vínculo do cliente na tabela...........................................................13
+    6.3. Exclusão de clientes da tabela......................................................................... 13
+    6.4. Definição das formas de pagamento da tabela................................................ 14
+    6.5. Filtrar clientes por status do vínculo à tabela................................................... 15
+    6.6. Mapa da tabela de preços................................................................................ 15
+7. VISUALIZAÇÃO DAS TABELAS EM REDE............................................................ 16
+    7.1. Status dos vínculos...........................................................................................16
+    7.2. Alterando os vínculos das Tabelas................................................................... 17
+8. INFORMAÇÕES COMPLEMENTARES................................................................... 18
+CONTROLE DE VERSÃO
+Versão Responsável       Data         Alterações
+ 1.0.0  Anderson José​   30/04/2025   Criação do documento.
+         Yam Santana
+ 1.​   INTRODUÇÃO
+       Este documento descreve e orienta como utilizar a funcionalidade de
+replicar na REDE as tabelas de Preços especiais. Esse recurso foi
+implementado para facilitar a gestão e melhorar a eficiência operacional e a
+consistência das informações relacionadas aos cadastros de Preços especiais.
+
+ 2.​   DESTAQUES
+      A replicação das tabelas de Preços especiais em REDE possui os
+seguintes pontos de destaque:
+   ●​ Possibilita uma visão geral das tabelas de Preços especiais em toda a
+      REDE.
+   ●​ Permite o gerenciamento das definições das tabelas, tanto na
+      manutenção dos itens quanto dos preços de venda, na REDE a partir
+      da empresa logada.
+   ●​ Permite o gerenciamento dos vínculos da tabela com o cadastro dos
+      Clientes, em diferentes empresas da REDE, a partir da empresa logada.
+
+ 3.​   PRÉ-REQUISITOS
+      Para a correta utilização deste recurso em sua totalidade é necessário
+observar as seguintes instruções:
+   ●​ O LBCGAS deve estar atualizado na versão 10.13f Develop ou superior;
+   ●​ Possuir o cadastro de clientes em REDE;
+   ●​ Possuir o cadastro de produtos em REDE;
+   ●​ Garantir que os combustíveis tenham a mesma sigla e o mesmo código
+      em todas as empresas da REDE.
+ 4.​   ALTERAÇÕES NA TELA DE PREÇOS ESPECIAIS
+​      Ao acessar o menu Cadastros > Preços especiais, logo que a tela for
+exibida, será possível identificar a exibição de novas informações, que estão
+diretamente relacionadas à funcionalidade apresentada neste manual.
+
+
+
+
+    ●​ Filtro “Somente ativos” (1)
+Incluído no cadastro da tabela de Preço especial a possibilidade de
+ativação/inativação do registro, com isso foi adicionado a tela principal a opção
+do filtro para poder exibir somente cadastros ativos, somente cadastros
+inativos, ou ambos.
+
+   ●​ Coluna “Disponível em” (2)
+Este campo tem o objetivo de permitir ao usuário perceber, de forma mais ágil,
+quais tabelas estão cadastradas somente naquela empresa e quais estão com
+seus registros (descrição e definições) replicados em REDE.
+
+   ●​ Botão “Visualizar (Rede)” (3)
+Ao utilizar este botão será apresentada a visualização dos Clientes e suas
+respectivas tabelas na REDE, de forma consolidada. Esse botão será
+apresentado com mais detalhes ao longo deste manual.
+   ●​ Botão “Replicação”
+Será utilizado para gerenciamento da tabela na REDE, a partir do mesmo o
+usuário poderá atribuir ou remover o vínculo de clientes à tabela, em toda a
+REDE. Esse botão será apresentado com mais detalhes ao longo deste
+manual.
+ 5.​   DISPONIBILIZAR TABELA NA REDE
+       A replicação de tabelas de Preços especiais em REDE está disponível
+tanto para cadastros novos quanto para cadastros já existentes na base. A
+seguir são apresentadas orientações sobre o processo em ambas as situações.
+
+ATENÇÃO: Para garantir a correta utilização de tabelas de Preços especiais
+em REDE, é imprescindível que todos os produtos e combustíveis cadastrados
+tenham a mesma descrição, sigla e código em todas as empresas. Caso
+contrário, a replicação da tabela poderá resultar em inconsistências e falhas.
+Certifique-se de que todos os cadastros estejam devidamente padronizados
+antes de iniciar o processo de criação e replicação da tabela de Preço especial
+na REDE.
+
+       5.1.​   Novo cadastro
+​     A tabela pode ser disponibilizada na REDE no momento do seu
+cadastro, para isto, observe as orientações a seguir:
+
+   ●​ Com a tela de "Preços Especiais" aberta, utilize o botão "Novo" ou a
+      tecla INSERT para criar uma nova tabela;
+   ●​ Preencha o campo "Identificação" com o nome da tabela;
+   ●​ Se houver controle específico quanto ao código de rede, informe-o no
+      campo “Cod. rede”. Caso contrário o mesmo será preenchido de forma
+      automática pelo sistema;
+
+       OBS: É recomendado que o campo Cód rede seja preenchido de forma
+       automática pelo sistema, para isto foi reservada a faixa a partir do
+       código 10.000.000.
+
+   ●​ Altere o campo "Registro Disponível" para a opção "Em todas as
+       empresas (REDE)" e clique em Salvar.
+         ○​ O sistema apresentará uma tela para seleção de quais empresas
+            essa tabela será replicada com o cadastro ATIVO. Clique em
+            Salvar.
+
+               OBS: As empresas que não forem selecionadas também terão o
+               cadastro da tabela, porém, o mesmo constará como INATIVO.
+
+       A partir deste momento são aplicadas as validações referentes aos
+cadastros, mencionadas acima. Exceto, nas empresas em que a tabela
+tenha sido salva como INATIVA. Utilize o botão “Definições” para ajustar as
+regras da tabela conforme necessário.
+     5.2.​   Alteração de cadastro LOCAL para REDE
+​      Quando a tabela que será disponibilizada na REDE já estiver
+cadastrada, em resumo, será necessário apenas a alteração do campo
+"Registro Disponível" para a opção "Em todas as empresas (REDE)". Porém,
+três comportamentos principais devem ser observados:
+
+ATENÇÃO: As configurações existentes na tela de Informações cadastrais da
+tabela, não são replicadas na REDE.
+
+OBS: Os comportamentos citados abaixo, também podem ser identificados em
+tabelas cadastradas já em REDE.
+
+   ●​ Não será exibida a tela para seleção das empresas em que a tabela
+      deve ser replicada como cadastro ATIVO;
+         ○​ Em regra, TODAS as empresas vão ser selecionadas. Porém, o
+             usuário pode utilizar o botão “+” (após a identificação “Registro
+             disponível”) para editar a lista das empresas;
+   ●​ A mensagem abaixo pode ser apresentada logo na primeira tentativa de
+      salvar o cadastro, caso alguma inconsistência tenha sido identificada em
+      alguma empresa da REDE selecionada para replicação;
+         ○​ A mensagem será apresentada de acordo com o número de
+             empresas em que houver inconsistência de cadastro;
+   ●​ Ainda que a mensagem acima seja apresentada, a tabela será replicada
+      em REDE, todavia, nas empresas em que foram identificadas as
+      divergências de cadastro, a tabela não poderá ser utilizada ou ter
+      suas definições editadas;
+         ○​ A tabela ficará bloqueada e uma nova mensagem será exibida.
+
+
+
+
+Para corrigir esta situação o usuário deve ajustar os cadastros na REDE,
+retornar à empresa de origem da tabela e Salvar novamente o cadastro.
+ 6.​   VINCULAÇÃO DAS TABELAS EM REDE
+       Após ter sido disponibilizado o cadastro da tabela na REDE, utilize o
+botão “Replicação” para definir em quais empresas a tabela deve estar, ou
+não, vinculada a determinado cliente.
+
+
+
+
+Na tela que for exibida são apresentadas informações e ferramentas para
+utilização do usuário:
+     1)​ Nome da tabela que está sendo utilizada;
+     2)​ Ícone de impressora para possibilitar exportar a lista em Excel (ALT+I);
+     3)​ Opção de filtro para visualização dos clientes que estejam com vínculo
+         ativo, inativo ou ambos;
+     4)​ Nome das empresas da REDE;
+     5)​ Lista dos clientes localizados na empresa logada;
+             ●​ Os cadastros disponíveis na REDE são apresentados na cor
+                 VERDE;
+     6)​ Status do vínculo da tabela para o Cliente-Empresa selecionados:
+             ●​ ATIVO - indica que a tabela está vinculada ao cliente na empresa
+                 correspondente à célula que está com o status preenchido;
+             ●​ INATIVO - indica que a tabela não está vinculada ao cliente na
+                 empresa correspondente à célula que está com o status
+                 preenchido;
+             ●​ “VAZIO” - indica que não é permitido fazer alterações do vínculo
+                 da tabela ao cliente na empresa correspondente à célula que está
+                 sendo analisada. Isto ocorre quando a tabela está INATIVADA ou
+                 ocorreu alguma FALHA na replicação da tabela na empresa;
+   7)​ Alerta sobre o motivo da empresa estar bloqueada para alterações no
+       status do vínculo da tabela em uso (posicione o mouse sobre o nome
+       da empresa para verificar o motivo do bloqueio):
+           ●​ Empresas com a célula destacadas em VERMELHO indicam que
+              foi identificada alguma inconsistência na replicação da tabela
+              naquela empresa;
+           ●​ Empresas com a célula destacadas em CINZA CLARO indicam
+              que a tabela está inativada naquela empresa;
+   8)​ Botões de ação e identificação das teclas de atalho:
+           ●​ Incluir clientes (INS) - para inclusão de novos clientes na tabela;
+           ●​ Excluir cliente (DEL) - para exclusão de clientes da tabela,
+              removendo seu vínculo;
+           ●​ Modalidade pagamento (F1) - para definição das modalidades de
+              pagamento que vão ser utilizadas na tabela de preço especial;
+           ●​ Sair (ESC) - para sair da tela de “Replicação”;
+           ●​ Rodapé - Instruções sobre teclas de atalho disponíveis na tela.
+
+     6.1.​   Inclusão de clientes na tabela
+       Para incluir clientes na tabela a partir da tela de “Replicação” utilize o
+botão “Incluir clientes (INS)” ou a tecla “Insert”. Em seguida selecione o grupo
+de clientes que deseja adicionar à tabela e clique em “Processar”.
+
+OBS: Caso não seja necessário incluir todos os clientes dos grupos
+selecionados, após marcá-los, utilize o ENTER para que seja exibida a lista de
+clientes para seleção. Marque os clientes utilizando a barra de espaço e utilize
+novamente o ENTER para confirmar a seleção realizada, por fim, clique em
+“Processar”.
+Após o processo, os clientes adicionados serão exibidos na lista já com o
+status “ATIVO” em todas as empresas da REDE em que a tabela esteja ativa e
+sem inconsistências.
+
+
+
+
+          6.1.1.​   ALTERAÇÕES NAS TABELAS A PARTIR DO
+                    CADASTRO DE CLIENTES
+      As tabelas vinculadas ao cliente a partir da tela de “Replicação”, serão
+apresentadas no cadastro do mesmo, na aba 2.Comercial, na lista
+disponibilizada para a utilização de múltiplas tabelas.
+
+
+
+
+ATENÇÃO: Após vinculação das tabelas pela tela de Replicação, novas
+alterações relacionadas aos Preços especiais não devem ser realizadas a partir
+do cadastro do Cliente, mas SEMPRE a partir da nova tela. O usuário será
+alertado caso realize alterações a partir do cadastro do cliente.
+Esta orientação tem o objetivo de evitar que ocorra a sobrescrição das
+configurações aplicadas pela tela de Replicação.
+     6.2.​   Alterando o vínculo do cliente na tabela
+       Para inativar o vínculo da tabela para determinado cliente, aplique
+duplo clique sobre a célula que indica o status de ATIVO para o
+Cliente-Empresa identificados. Caso o cliente selecionado esteja em REDE, o
+usuário será questionado se a tabela deve ser desvinculada somente na
+empresa selecionada ou em toda a REDE:
+    ●​ Ao clicar no botão SIM, o status da tabela será alterado para INATIVO
+       em TODAS as empresas.
+    ●​ Ao clicar no botão NÃO, o status da tabela será alterado para INATIVO
+       APENAS na empresa selecionada.
+
+
+
+
+Após o processo, a célula será apresentada na cor vermelha e seu status será
+INATIVO.
+
+
+
+
+     6.3.​   Exclusão de clientes da tabela
+      Para remover clientes da tabela selecione-o e utilize o botão “Excluir
+(DEL)”, em seguida clique em SIM.
+
+OBS: Lembre-se que o processo será executado em REDE.
+     6.4.​   Definição das formas de pagamento da tabela
+        Para definir para quais formas de pagamento a tabela deve ser aplicada,
+utilize o botão “Modalidade pagamento (F1)”, selecione as modalidades
+necessárias e clique em “Processar”.
+
+
+
+
+Após o processo, as definições de modalidades de pagamento serão
+atualizadas em todos os clientes que estejam com a tabela vinculada na REDE.
+
+ATENÇÃO: Tabelas que estejam disponibilizadas na REDE só poderão ter
+alterações quanto às modalidades de pagamento a partir da tela de
+Replicação.
+      6.5.​   Filtrar clientes por status do vínculo à tabela
+​      Utilize o filtro disponível na tela para visualizar os clientes de acordo com
+o status do vínculo à tabela. A visualização padrão é Ativos e inativos, que
+apresenta tanto os clientes com status ATIVO quanto com status INATIVO
+(visualização utilizada até o momento neste documento).
+
+   ●​ Filtro Somente ativos - apresenta todos os clientes que estejam com o
+      vínculo à tabela ATIVO em ao menos uma empresa da REDE.
+
+
+
+
+   ●​ Filtro Somente inativos - apresenta todos os clientes que estejam com
+      vínculo à tabela INATIVO em toda a REDE
+
+
+
+
+      6.6.​   Mapa da tabela de preços
+​       Na tela de “Replicação” também é possível gerar relatório com as
+informações apresentadas na tela. O documento será gerado em Excel e
+exibirá o nome dos clientes, das empresas e o status de vinculação à tabela
+utilizada.
+ 7.​   VISUALIZAÇÃO DAS TABELAS EM REDE
+      Com o cadastro de tabelas replicado na REDE e vinculado aos
+respectivos clientes, a partir do botão “Visualizar (REDE)”, ou pela tecla F11, é
+possível acessar uma nova lista para exibição das Tabelas-Clientes.
+
+Na tela apresentada serão exibidos os status dos vínculos dos cadastros de
+Clientes em REDE com as Tabelas em REDE, ou seja, nessa tela não serão
+apresentadas informações de cadastros LOCAIS.
+
+OBS: Para que a tabela seja visualizada nesta tela, a mesma deve estar ATIVA
+em pelo menos uma empresa da REDE.
+
+       7.1.​   Status dos vínculos
+      Nesta tela, os vínculos serão classificados em três tipos, conforme
+apresentado abaixo:
+   ●​ ATIVO - Tabela vinculada ao cliente em TODAS as empresas da REDE;
+   ●​ INATIVO - Tabela não vinculada ao cliente em TODAS as empresas;
+   ●​ PARCIAL - Tabela vinculada ao cliente em AO MENOS UMA empresa
+      da REDE, mas não em todas;
+         ○​ Ao posicionar o mouse sobre a célula PARCIAL é apresentada a
+            lista das empresas em que a tabela está vinculada ao cliente.
+
+
+
+
+Exemplificando, na imagem acima, por exemplo, é possível verificar que o
+cliente LBC está vinculado à tabela “Combustível a vista” somente na Empresa
+1, e por isso está sendo apresentado o status PARCIAL; vinculado à tabela
+“Nova tabela” em todas as empresas da REDE, e por isso está sendo
+apresentado o status ATIVO; e não vinculado à tabela “Tabela em rede” em
+nenhuma empresa, e por isso está sendo apresentado o status INATIVO.
+     7.2.​   Alterando os vínculos das Tabelas
+        Na tela de Visualização (Rede), além da possibilidade de utilizar o filtro
+de grupos dos clientes, é possível alterar o vínculo das tabelas na REDE. Para
+isto, é preciso que seja aplicado duplo clique sobre a célula correspondente ao
+status da Tabela-Cliente.
+
+Neste cenário são possíveis as seguintes situações:
+  ●​ Duplo clique sobre célula com status de ATIVO - O sistema irá
+      remover o vínculo do cliente com a tabela selecionada em TODA a
+      REDE e atualizará o status para INATIVO;
+          ○​ Caso não seja possível remover o vínculo em alguma empresa, o
+             sistema informará o motivo ao usuário e atualizará o status para
+             PARCIAL;
+  ●​ Duplo clique sobre célula com status de INATIVO - O sistema irá
+      vincular o cliente a tabela selecionada em TODA a REDE e atualizará o
+      status para ATIVO;
+          ○​ Caso não seja possível realizar o vínculo em alguma empresa, o
+             sistema informará o motivo ao usuário e atualizará o status para
+             PARCIAL;
+  ●​ Duplo clique sobre célula com status de PARCIAL - O sistema irá
+      vincular o cliente as tabela selecionada nas empresas onde o vínculo
+      não existe e atualizará o status para ATIVO;
+          ○​ Caso não seja possível realizar o vínculo em alguma empresa, o
+             sistema informará o motivo ao usuário e manterá o status de
+             PARCIAL.
+ 8.​   INFORMAÇÕES COMPLEMENTARES
+​     Abaixo seguem outras informações referente a utilização das tabelas de
+Preços especiais em REDE:
+   ●​ Uma vez em REDE a tabela não poderá ser alterada para cadastro
+      LOCAL;
+   ●​ A partir da replicação da tabela na REDE, é recomendado que as
+      alterações dos vínculos da tabela com o cadastro do cliente sejam
+      realizadas sempre pela tela de Replicação;
+   ●​ O código de rede informado no cadastro da tabela, quando replicada em
+      REDE, não pode ser editado;
+   ●​ No caso de ser utilizada a unificação das tabelas na REDE através do
+      código de Rede no cadastro LOCAL, pode não ser viável a replicação do
+      cadastro em REDE por este novo método, pois poderá haver
+      sobrescrição de informações. Para este cenário, no caso da
+      necessidade de replicação conforme apresentado neste documento, o
+      recomendado é que as definições dessas tabelas sejam migradas para
+      novos cadastros e então feita a replicação;
+   ●​ Nas empresas em que a tabela estiver INATIVA não serão validadas
+      possíveis inconsistências dos cadastros incluídos em suas definições
+      através da REDE, porém isto não impede a utilização da tabela nas
+      demais empresas;
+   ●​ Em bases que utilizem a EMP1000 (arquivo “.UNI” para cadastro
+      unificado) não será possível disponibilizar o cadastro da tabela em
+      REDE, conforme orientações deste manual;.
+   ●​ A modalidade de pagamento Vale cliente só será aplicada para clientes
+      Correntistas, quando editada a partir da tela de Replicação.
+

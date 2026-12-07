@@ -1,0 +1,17 @@
+LBCGAS: DESTACAR PRODUTOS INATIVOS NO INVENTÁRIO E
+ NÃO EXIBI-LOS NO RELATÓRIO DE POSIÇÃO DE ESTOQUE
+       A partir da versão 10.11e Develop do LBCGAS quando identificado, na
+lista de Inventário, o lançamento de item que esteja com cadastro inativo o
+mesmo será apresentado com destaque na cor vermelha, assim como ocorre
+no cadastro de Produtos.
+
+Disponível em Movimentações > Inventário de produtos > Visualização do
+inventário.
+
+
+
+
+Também está disponível, a partir dessa versão, a possibilidade de ignorar os
+produtos inativos no relatório de Posição de estoque, para isto, ao acessar o
+menu para geração do relatório marque a opção “Somente produtos ativos”.
+

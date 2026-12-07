@@ -1,0 +1,18 @@
+  OBRIGATORIEDADE DO CSRT NA EMISSÃO DE NFC-e/NF-e
+                    (SEFAZ PR)
+
+
+        A partir da versão 10.33w Develop do LBCGAS e 49.90 Develop do
+LBCPDV, passa a ser atendida a obrigatoriedade da SEFAZ do Paraná
+referente à inclusão do Código de Segurança do Responsável Técnico (CSRT)
+na emissão de NFC-e/NF-e em ambiente de produção, conforme exigido a
+partir de 01/04/2026.
+
+Com essa atualização, o sistema passa a gerar automaticamente as tags
+idCSRT e hashCSRT no XML, conforme definido pela Nota Técnica 2018.005.
+
+
+
+
+¹ Versão do documento: MAR/2026
+

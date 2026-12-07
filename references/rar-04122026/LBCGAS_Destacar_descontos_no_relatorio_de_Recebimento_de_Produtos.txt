@@ -1,0 +1,22 @@
+    LBCGAS – DESTACAR DESCONTOS NO RELATÓRIO DE
+       RECEBIMENTO DE PRODUTOS/COMBUSTÍVEIS
+​      A partir da versão 10.19b Develop do LBCGAS, implementamos a
+configuração para permitir que os descontos nas notas de entrada de
+combustíveis sejam detalhados no relatório de Recebimento de Produtos,
+combustíveis e serviços.
+
+Para ativar este recurso, acesse Utilitários > Configurações > Relatórios > Receb.
+de Prod.Combustível e marque a opção de “Incluir o desconto no preço de custo e
+apresentar o desconto detalhado no relatório”.
+
+OBS: Ao marcar a opção citada acima, será marcada de forma automática a
+configuração de “Ativar o controle do preço de custo através do custo negociado da
+entrada de notas (frete incluso)”, localizada nesse mesmo menu.
+
+
+
+
+Após ativação ao gerar o relatórios de recebimentos de Produtos, combustíveis
+e serviços, com o tipo Combustível e sub-tipo Analítico ou Analítico detalhado
+ICMS-OP e ICMS-ST, irá apresentar a coluna Desconto.
+

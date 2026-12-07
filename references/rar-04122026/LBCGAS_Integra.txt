@@ -1,0 +1,28 @@
+          LBCGAS – INTEGRAÇÃO DE COMPATIBILIDADE DA
+            IMPRESSORA DE ETIQUETAS KNUP KP-IM604
+
+
+       A partir da versão 10.39r do LBCGAS Nuvem, passou a ser
+disponibilizada a compatibilidade com a impressora KNUP KP-IM604 por meio
+do LBC-Drop. Essa atualização possibilita a impressão de etiquetas
+diretamente pelo sistema utilizando os padrões de linguagem TSPL, garantindo
+maior precisão e integração no processo de impressão.
+
+
+          Para o correto funcionamento da integração, é necessário:
+        Selecionar a opção de linguagem de comando: IMPRESSORA TSPL;
+        Informar o nome da impressora exatamente como está configurado no
+         sistema operacional.
+
+
+
+
+      O método tradicional de impressão, baseado na dimensão das etiquetas
+permanece disponível e continuará funcionando normalmente para modelos de
+impressoras mais antigos.
+                                          1
+
+
+1
+    Versão do documento: JUN/2026
+

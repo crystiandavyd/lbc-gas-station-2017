@@ -1,0 +1,139 @@
+ADQUIRENTES E TERMINAIS COM
+     NOVO LAYOUT LBC
+
+
+
+
+          VERSÃO: 1.0.3
+
+          Junho de 2025
+Sumário
+1. Introdução .......................................................................................... 4
+2. Terminais POS Homologados com novo layout ............................ 4
+3. Terminais em processo de homologação junto a adquirente ...... 6
+4. Próximas terminais e adquirentes a receberem o novo layout .... 6
+5. Observações Gerais ......................................................................... 7
+Controle de versão
+
+Versão   Responsável     Data                  Atualizações
+
+ 1.0.0   Yam Santana   20/06/2025   Criação do documento. Adquirentes
+                                    STONE e POS + com novo layout.
+
+ 1.0.1   Yam Santana   27/06/2025    Inclusão das adquirentes CIELO e
+                                        GETNET com o novo layout.
+
+ 1.0.2   Yam Santana   04/07/2025        Envio do novo layout para
+                                     homologação das adquirentes das
+                                      adquirentes Sicoob e Pagseguro
+
+ 1.0.3   Yam Santana   11/07/2025        Liberação da adquirente
+                                      PAGSEGURO com novo layout.
+                                    Envio do aplicativo LBC POS com o
+                                     novo layout para homologação da
+                                            adquirente PUNTO.
+   1. Introdução
+       Este documento tem como objetivo informar quais adquirentes e terminais
+já estão operando com o novo layout do LBC POS, além daqueles que estão em
+processo de homologação ou com atualização prevista para breve.
+
+
+
+   2. Terminais POS Homologados com novo layout
+      Terminal POS           Terminal POS     Adquirente LBCPDV     LBC POS
+
+
+
+
+                               SUNMI P2         Stone      v47.49     v1.3.0
+
+
+
+
+                           GERTEC GPOS720       POS +      v47.49     v3.0.0
+
+
+
+
+                           GERTEC GPOS700       POS +      v47.49     v3.2.0
+
+
+
+
+                           GERTEC GPOS760       POS +      v47.49     v1.1.0
+     LIO V3        Cielo    v47.49 v3.0.0
+
+
+
+
+     LIO L3        Cielo    v47.49 v3.0.0
+
+
+
+
+                   Cielo/
+    DX 8000                 v47.49 v3.0.0
+                   Getnet
+
+
+
+
+   SUNMI P3        Getnet   v47.49 v3.0.0
+
+
+
+
+   SUNMI P2        Getnet   v47.49 v3.0.0
+
+
+
+
+SMARTPOS N910      Getnet   v47.49 v3.0.0
+
+
+
+
+INGÊNICO APOS A8   Getnet   v47.49 v3.0.0
+                  MODERNINHA SMART (PAX
+                                              Pagseguro v47.49 v3.0.0
+                          A930)
+
+
+
+
+3. Terminais em processo de homologação junto a adquirente
+ Terminal POS      Terminal POS    Adquirente       LBCPDV LBC POS
+
+
+
+                   POSITIVO L400    Rede Card          -       -
+
+
+
+
+                     SUNMI P2        Sicoob            -       -
+
+
+
+
+                       N910           Punto            -       -
+
+
+
+
+4. Próximas terminais e adquirentes a receberem o novo layout
+ Terminal POS      Terminal POS    Adquirente       LBCPDV LBC POS
+
+
+                  SAFRAPAY SMART
+                                      Safra            -       -
+                      (A930)
+5. Observações Gerais
+
+•   As versões mencionadas referem-se ao aplicativo LBC POS e ao LBC
+    PDV.
+•   As datas de previsão podem sofrer ajustes conforme validações junto às
+    adquirentes.
+•   Versão do POS LBC com novo Layout da SAFRA será enviado para
+    homologação da adquirente dia 14/07/2025.
+

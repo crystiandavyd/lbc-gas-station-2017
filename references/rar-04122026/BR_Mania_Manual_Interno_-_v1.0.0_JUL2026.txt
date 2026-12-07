@@ -1,0 +1,482 @@
+   MANUAL INTERNO
+
+INTEGRAÇÃO BR MANIA
+
+
+
+
+       Versão 1.0.0
+       JULHO/2026
+CONTROLE DE VERSÃO
+
+Versão Responsável      Data         AtualizaçÃO
+
+1.0.0    Yam Santana    24/07/2026   Criação do documento.
+        Anderson José
+SUMÁRIO
+1. VISÃO GERAL.................................................................................................4
+2. OBJETIVO....................................................................................................... 4
+3. PROCEDIMENTO INICIAL.............................................................................. 4
+4. PRÉ-REQUISITOS.......................................................................................... 5
+5. CONFIGURAÇÃO............................................................................................5
+     5.1. Ativação.............................................................................................................. 5
+     5.2. Cadastro BR Mania............................................................................................ 6
+         5.2.1. SINCRONIZAÇÃO AUTOMÁTICA............................................................ 7
+         5.2.2. SINCRONIZAÇÃO MANUAL..................................................................... 8
+6. PROMOÇÕES BR MANIA...............................................................................9
+    6.1. Promoções Lâmina..................................................................................9
+       6.1.1. ATIVAÇÃO DAS PROMOÇÕES................................................... 10
+       6.1.2. UTILIZAÇÃO DA PROMOÇÃO LÂMINA...................................... 11
+    6.2. Motor de Promoções............................................................................. 12
+       6.2.1. SOLICITAÇÃO DE LIBERAÇÃO DO MOTOR.............................. 13
+       6.2.2. ACESSO AO PORTAL DE PROMOÇÕES................................... 13
+       6.2.3. ATIVAÇÃO DAS PROMOÇÕES DO MOTOR...............................14
+       6.2.4. UTILIZAÇÃO DO MOTOR DE PROMOÇÕES..............................18
+       6.2.5. REGRAS E LIMITAÇÕES............................................................. 20
+7. INFORMAÇÕES TRANSMITIDAS PARA A BR MANIA................................ 21
+8. FAQ................................................................................................................22
+1.​   VISÃO GERAL
+        A integração conecta as operações da loja ao ecossistema da BR por
+  meio dos módulos LBC, possibilitando melhor acompanhamento comercial pela
+  BR e a garantia de elegibilidade do estabelecimento para campanhas e rebates
+  disponibilizados pela BR.
+
+  Neste momento, a integração contempla os seguintes recursos:
+    ●​ Envio de vendas para a BR Mania;
+    ●​ Envio de estoque;
+    ●​ Estrutura mercadológica de produtos;
+    ●​ Promoções do tipo Lâmina;
+    ●​ Motor de Promoções BR Mania.
+
+  OBS! É importante destacar que a integração possui outros recursos ainda não
+  integrados, mas que encontram-se em fase de desenvolvimento/homologação.
+  Por exemplo:
+      ●​ Integração direta com o Programa Premmia;
+      ●​ Possibilidade de realizar resgates;
+      ●​ Integração com o aplicativo de pagamentos da BR Mania.
+
+2.​   OBJETIVO
+        Este manual apresenta orientações sobre os passos necessários para a
+  configuração e utilização da integração.
+
+3.​   PROCEDIMENTO INICIAL
+        Antes da ativação da integração, é necessário a realização do cadastro
+  da empresa na BR Mania. Esta solicitação deve ser feita por e-mail para
+  area.produto@lbcsistemas.com.br, com as seguintes informações:
+           ●​ IBM do estabelecimento;
+           ●​ CNPJ;
+           ●​ Nome Fantasia;
+           ●​ Razão Social;
+           ●​ UF.
+
+  Ao concluir o cadastro, serão retornado o Código SAP / ZBRN do
+  estabelecimento (identificador do mesmo na BR Mania) e o token da
+  integração.
+4.​    PRÉ-REQUISITOS
+        Para que a integração possa ser configurada conforme o esperado são
+  necessárias algumas informações e ações prévias:
+
+        ●​ Token da integração;
+        ●​ Server BI configurado (Módulo 5029 - INTEGRAÇÃO BI);
+        ●​ Salles Monitor (Módulo 5039 - SALLES MONITOR);
+        ●​ LBCGAS versão 10.45a Develop, ou superior;
+        ●​ LBCPDV versão 51.44 Develop, ou superior;
+        ●​ Arquivo INT_BRMANIA.ON na EMP e na raiz do PDV;
+        ●​ Arquivo VPNCBR.ON na raiz do PDV;
+        ●​ Arquivo BRMANIA_MOTOR_PROMOCOES_ATIVO.ON na raiz do PDV
+           para utilização do Motor de Promoções.
+
+      5.​   CONFIGURAÇÃO
+  ​      Após validados os requisitos, verifique os passos a seguir para a
+  configuração.
+
+            5.1.​   Ativação
+         No LBCGAS, em Utilitários > Configurações > Integrações > BR Mania,
+  ative a integração, informe o token e salve.
+     5.2.​   Cadastro BR Mania
+       Para a utilização da integração é imprescindível que todos os
+produtos comercializados pelo estabelecimento tenham sido previamente
+cadastrados e sincronizados com a BR. Na primeira execução, a
+sincronização pode levar de 5 a 15 minutos para baixar todos os produtos.
+
+A sincronização deve ser realizada periodicamente para garantir que todos os
+dados estejam atualizados. Para realizar esse processo, o usuário deve
+acessar o menu Cadastros > Cadastro BR Mania.
+
+A tela de Cadastro de gestão BRMania será apresentada para a conciliação
+dos cadastros, sendo a mesma dividida em duas tabelas: à esquerda temos o
+Cadastro BRMania, onde são listados todos os produtos disponíveis para suas
+lojas; à direita são exibidos os produtos do Cadastro do LBCGAS.
+
+
+
+
+Na tabela Cadastro BRMania, é possível filtrar os grupos de produtos que
+serão exibidos, pesquisar um item específico pela tecla ESPAÇO, além de
+definir a forma de Visualização dos registros. Além de filtrar pela condição
+Ativo/Inativo, os registros podem ser visualizados das seguintes formas:
+    ●​ Todos - Todos os produtos do Cadastro BRMania, exibição padrão;
+    ●​ Conciliados - Produtos BR Mania com sincronização concluída junto à
+        BR. São destacados com o ícone na tabela Cadastro LBCGas;
+    ●​ Não conciliados - Produtos BR Mania não conciliados;
+   ●​ Sincronizados - Produtos BR Mania selecionados na sincronização,
+      mas que ainda não foram processados junto à BR.
+
+Nessa tabela, encontramos as informações da Descrição utilizada pela BR
+Mania, o Tipo do cadastro, o Código e o Grupo.
+
+Além disso, temos a opção F2 (ícone em vermelho). Este atalho possibilita que
+o produto BR Mania seja cadastrado na base do LBCGAS a partir da lista.
+
+
+
+
+      A sincronização do cadastro de produtos pode ser realizada de duas
+formas, pela sincronização AUTOMÁTICA ou MANUAL.
+
+           5.2.1.​ SINCRONIZAÇÃO AUTOMÁTICA
+       A sincronização automática é um processo simples e ágil. O usuário
+pode utilizar o atalho F5 ou clicar no botão "(F5) Sincronizar cadastros",
+localizado na parte inferior da tela.
+
+Ao selecionar esta opção, o sistema realizará a vinculação dos produtos
+cadastrados no LBCGAS com os produtos da BR Mania com base no Código
+EAN (Código de barras), ou seja, quando o produto possuir o mesmo código
+EAN nas duas bases, esse será sincronizado automaticamente.
+
+
+
+
+Ao final do processo será exibida uma mensagem informando a quantidade de
+produtos vinculados de forma automática.
+Para finalizar a sincronização, basta pressionar F4 (Processar) ou clicar no
+botão localizado na parte inferior da tela. Em seguida exporte os dados para o
+PDV.
+
+      Após concluir a sincronização, no cadastro de Produtos, para os
+cadastros sincronizados, será exibida a logo da BR.
+
+
+
+
+           5.2.2.​ SINCRONIZAÇÃO MANUAL
+       Para realizar a sincronização manualmente o usuário deve clicar na
+linha do produto da BR Mania, na tabela “Cadastro LBCGas”, e informar o
+código ou a descrição do produto correspondente na base da LBC.
+
+
+
+
+Após selecionar o produto, o mesmo será exibido na tabela “Cadastro
+LBCGas”. Para finalizar a sincronização utilize o botão F4 (Processar).
+  Ao final do processo o sistema informará que o cadastro foi conciliado com
+  sucesso. Em seguida exporte os dados para que os produtos sejam
+  atualizados no PDV.
+
+
+
+
+  OBS! Devido a quantidade de cadastros existentes na BR Mania, o processo
+  pode demorar alguns segundos para ser concluído.
+
+6.​   PROMOÇÕES BR MANIA
+         Após ativada a integração e tendo sido realizada a sincronização dos
+  cadastros de produtos, o usuário poderá ativar as promoções que utilizará em
+  sua loja.
+
+  A BR Mania possui dois modelos de promoções - Promoções de Lâmina e o
+  Motor de Promoções. Ambas utilizam campanhas oficiais da BR Mania, sua
+  principal diferença está na forma de aplicação das mesmas.
+
+       6.1.​   Promoções Lâmina
+        As promoções de Lâmina funcionam de forma semelhante ao mix
+  promocional já utilizado em outras integrações. São campanhas
+  disponibilizadas pela BR Mania que podem ser ativadas no sistema e utilizadas
+  pelos operadores de caixa através do recurso de MIX de Produtos.
+
+  Os principais benefícios na utilização da Promoção Lâmina são:
+     ●​ Facilidade na ativação através do cadastro de MIX de Produtos;
+     ●​ Permite utilização das campanhas oficiais da BR Mania;
+     ●​ Processo semelhante ao já utilizado em outras integrações, reduzindo
+         necessidade de treinamentos;
+     ●​ Possibilidade de gerenciamento das promoções diretamente pela loja;
+     ●​ Alternativa para campanhas que não utilizam o Motor de Promoções.
+           6.1.1.​ ATIVAÇÃO DAS PROMOÇÕES
+       As promoções disponibilizadas pela BR Mania são sincronizadas
+automaticamente no sistema LBCGAS. Após a sincronização, as campanhas
+ficam disponíveis em Cadastros > MIX de Produtos.
+
+OBS! Devido ao volume de cadastros e promoções que precisam ser baixados
+da BR, a listagem de todos os MIX pode demorar alguns minutos.
+
+Na tela do MIX são listadas as promoções com a identificação do Tipo,
+Descrição, Quantidade de itens, Validade, Custo, Preço de venda, Margem,
+Preço promocional, Código da promoção.
+
+ATENÇÃO!
+  ●​ Os produtos destacados em vermelho, indicam que o item da promoção
+     não está cadastrado no LBCGAS (para cadastro, clique sobre o mesmo
+     e utilize o botão F2);
+  ●​ O preço Promo R$ é sugerido pela BR Mania, mas pode ser editado (dê
+     um duplo clique sobre o preço do item que compõe o MIX e altere-o).
+
+
+
+
+Para utilização da promoção no PDV, selecione o MIX desejado e utilize barra
+de espaço sobre o mesmo, ou clique no campo a esquerda da palavra MIX,
+para ativá-lo. O mesmo ficará destacado com o icone         após ter sido
+marcado.
+Para concluir, utilize o botão (F4) Salvar e realize a exportação dos dados para
+o PDV.
+
+            6.1.2.​ UTILIZAÇÃO DA PROMOÇÃO LÂMINA
+      Após a promoção ser ativada e exportada para o PDV, o operador
+poderá aplicá-la durante a venda, conforme demonstrado a seguir:
+
+   ●​ Passo 1: Na tela de vendas, no campo “Código”, informe a palavra MIX
+      ou digite Código da promoção (MIX/Embalagem), conforme catálogo
+      dos combos enviados pela BR Mania, para identificar a promoção que
+      será utilizada.
+
+OBS! A identificação da promoção pelo seu código é o processo denominado
+Bipagem do código de barras, que permite a identificação mais ágil do
+MIX/Embalagem vendido.
+
+   ●​ Passo 2: Após identificação do MIX, indique a quantidade de acordo os
+      itens que o compõem, usando os botões        e   . Por último, utilize o
+      botão F4 - Confirmar.
+   ●​ Passo 3: Ao confirmar o registro do MIX, o sistema adiciona
+      automaticamente os itens promocionais à venda, aplicando as regras
+      definidas pela BR Mania.
+
+
+
+
+     6.2.​   Motor de Promoções
+     O Motor de Promoções é a principal ferramenta promocional da BR
+Mania e foi desenvolvido para aumentar as vendas através da sugestão
+automática de ofertas durante o atendimento no caixa.
+
+Diferentemente das promoções do tipo Lâmina, onde o operador precisa
+selecionar manualmente uma campanha, o Motor de Promoções atua de
+forma automática, identificando produtos participantes de campanhas e
+sugerindo ofertas em tempo real durante a venda.
+
+       Toda a gestão das promoções é realizada pela BR Mania através de seu
+Portal de campanhas, enquanto o PDV atua apenas como executor das
+regras promocionais recebidas.
+ATENÇÃO! É preciso que os produtos que serão utilizados em promoções pelo
+Motor estejam cadastrados com o mesmo código de barras no LBCGAS e na
+BR.
+
+Os principais benefícios na utilização do Motor de Promoções são:
+      ●​ Aplicação automática das campanhas promocionais da BR Mania;
+      ●​ Maior facilidade operacional para os operadores de caixa;
+      ●​ Redução de erros na aplicação de promoções;
+      ●​ Aumento do ticket médio através de vendas sugeridas;
+      ●​ Atualização automática das campanhas;
+      ●​ Eliminação da necessidade de configurações manuais no sistema;
+
+       A utilização do Motor de Promoções depende de liberação prévia
+realizada pela BR Mania.
+
+           6.2.1.​ SOLICITAÇÃO DE LIBERAÇÃO DO MOTOR
+       Após a conclusão da implantação da loja deve ser solicitada à BR Mania
+a habilitação do Motor de Promoções, caso o estabelecimento deseje utilizá-lo.
+A BR disponibilizará ao responsável:
+   ●​ Usuário de acesso;
+   ●​ Senha de acesso;
+   ●​ Permissão para gerenciamento das campanhas.
+
+           6.2.2.​ ACESSO AO PORTAL DE PROMOÇÕES
+      O gerenciamento das promoções é realizado através do portal oficial
+disponibilizado pela BR Mania. Após receber as credenciais, o usuário deverá
+acessar o portal e realizar a alteração da senha inicial para em seguida poderá
+gerenciar as promoções disponíveis.
+           6.2.3.​ ATIVAÇÃO DAS PROMOÇÕES DO MOTOR
+        No portal, serão apresentadas todas as campanhas disponíveis para a
+loja, através do mesmo o consumidor poderá escolher quais promoções deseja
+disponibilizar em seu PDV, conforme demostrado abaixo:
+
+   ●​ Utilize o menu superior, clique em Distribuição > Mapas (Distribuição).
+
+
+
+
+   ●​ Na tela de Publicaçãos Mapa (PDV), identifique o número da loja que
+      deseja realizar a distribuição das promoções.
+   ●​ Do lado direito, clique em Ações > Definir.
+
+
+
+
+   ●​ Na tela de Definir Mapa (PDV), em Composição de Mapa > Aba
+      Promoções, selecione as promoções e arraste para o lado direito, sobre
+      a função exibida (para este exemplo utilizaremos a opção “Máximo
+      Desconto Combinado”).
+
+
+
+
+Quando a função “Máximo Desconto Combinado” estiver destacada em roxo,
+indicará que as promoções foram arrastadas corretamente.
+
+
+
+
+Após “soltar” as promoções arrastadas, as mesmas serão listadas logo abaixo
+da função “Máximo Desconto Combinado”.
+●​ Após selecionar todas as promoções, na parte superior da tela, em
+   Cabeçalho, clique em “Distribuir”.
+
+
+
+
+●​ A página será atualizada para a tela de Distribuição. Clique em
+   “Publicar” para ativar as promoções no Motor de Promoções da loja.
+ATENÇÃO! Após realização do processo apresentado acima, em alguns
+minutos as promoções já estarão disponíveis no PDV para utilização pelo
+Motor de Promoções, de forma automática, Sem a necessidade de nenhuma
+passo adicional, como realização de cadastros ou exportações de dados.
+
+   ●​ Para consultar as promoções ativadas para utilização no Motor de
+      Promoções, utilize novamente o menu superior, clique em Distribuição
+      > Mapas (Distribuição), filtre a loja e, em Ações, clique em “Resumo”.
+           6.2.4.​ UTILIZAÇÃO DO MOTOR DE PROMOÇÕES
+       Após a ativação da campanha, o Motor de Promoções passa a monitorar
+os itens lançados nas vendas para identificar oportunidades promocionais.
+
+Quando um produto participante de alguma das campanhas é registrado no
+PDV, o sistema consulta automaticamente as promoções disponíveis e
+apresenta sugestões ao operador. O objetivo é incentivar o aumento do
+ticket médio através da venda de quantidades adicionais de um mesmo
+produto.
+
+   ●​ Fluxo da operação
+De forma resumida, o processo de aplicação de descontos pelo Motor de
+promoções pode ser descrito da seguinte forma:
+    ●​ Exemplo
+Ao registrar o produto no PDV, o sistema identifica que existe uma campanha
+ativa para o item e, imediatamente, apresentas as sugestões de promoções
+disponíveis.
+
+
+
+
+Neste exemplo, ao lançar o item “heineken Lata 269 ML”, foram sugeridas duas
+promoções, ambas com validade para os meses de maio e junho de 2026:
+         ●​ Leve 6 unidades por R$ 4,99 cada;
+                          OU
+         ●​ Leve 3 unidades por R$ 5,29 cada;
+Caso o consumidor aceite participar de alguma das promoções sugeridas, o
+operador deve adicionar os demais itens da promoção à venda, para que, no
+fechamento do cupom, os descontos sejam aplicados.
+
+Os descontos serão aplicados após identificação da forma de pagamento, ao
+pressionar o último ENTER para finalização da venda (1).
+
+
+
+
+OBS! A cada lançamento o sistema reavalia automaticamente as campanhas
+disponíveis e apresenta novas oportunidades de descontos. Este
+comportamento dinâmico permite que o operador trabalhe ofertas de forma
+natural durante o atendimento, aumentando as chances de conversão.
+
+           6.2.5.​ REGRAS E LIMITAÇÕES
+​    A aplicação de descontos através das campanhas disponibilizadas pela
+BR Mania pelo Motor de promoções, possuem alguma particularidades que
+devem ser conhecidas.
+
+   ➔​ Alterações de preços
+
+Nas promoções controladas pelo Motor de Promoções não é possível:
+        ●​ Alteração do preço promocional;
+        ●​ Alteração do percentual de desconto;
+        ●​ Modificação das regras das campanhas/promoções.
+   ➔​ Descontos Adicionais
+
+Não é possível acumular descontos próprios da loja sobre uma promoção
+aplicada pelo Motor de Promoções.
+
+Caso a loja necessite criar campanhas próprias ou trabalhar com preços
+diferenciados, recomenda-se utilizar promoções do tipo Lâmina ou outros
+recursos promocionais do sistema.
+
+   ➔​ Boas Práticas
+
+Para garantir o correto funcionamento do Motor de Promoções, recomenda-se:
+      ●​ Manter a integração ativada;
+      ●​ Os produtos cadastrados devem estar com o mesmo código de
+         cadastro da BR;
+      ●​ Revisar periodicamente as campanhas ativas no portal da BR Mania;
+
+OBS! Lembre-se que as promoções possuem data de validade e que novas
+promoções necessitam de ativação no Porta da BR Mania.
+
+       ●​ Treinar os operadores para oferecer as promoções sugeridas no
+          PDV;
+       ●​ Monitorar os resultados das campanhas para maximizar o retorno
+          das ações promocionais.
+
+ATNÇÃO! O Motor de Promoções é atualmente o principal diferencial
+operacional da integração BR Mania, pois permite que as campanhas sejam
+executadas automaticamente no momento da venda, sem necessidade de
+intervenção manual ou parametrizações adicionais no sistema.
+
+ 7.​   INFORMAÇÕES TRANSMITIDAS PARA A BR MANIA
+      Com a integração ativada, passam a ser enviadas para a BR Mania as
+seguintes informações:
+          ●​ Vendas realizadas;
+          ●​ Compras realizadas;
+          ●​ Estoque da empresa.
+
+ATENÇÃO! Quando loja e pista compartilham o mesmo CNPJ e mesma base
+operacional, a transmissão contempla todas as movimentações daquele CNPJ.
+De acordo com a BR o objetivo principal é analisar os dados relacionados à
+operação BR Mania e suas campanhas promocionais.
+8.​   FAQ
+      ●​ A integração já está completa?
+  Não. Atualmente a integração está homologada e operacional para as
+  funcionalidades da Fase 1. Ainda estão em desenvolvimento: a integração
+  direta com o Premmia; o Resgate; a integração com aplicativo de pagamentos
+  da BR Mania.
+
+     ●​ Quem ativa as promoções?
+  As promoções são ativadas pelo próprio estabelecimento através do portal
+  disponibilizado pela BR Mania.
+
+     ●​ O Motor de Promoções precisa de cadastro no LBCGAS?
+  Não. Após ativada no portal da BR Mania, a promoção passa a funcionar
+  automaticamente no PDV.
+
+    ●​ Posso alterar o desconto de uma promoção do Motor?
+  Não. Os descontos são controlados exclusivamente pela BR Mania.
+
+      ●​ Posso dar descontos adicionais utilizando o Motor?
+  Não. O Motor utiliza descontos definidos pela BR Mania. Se necessário
+  trabalhar com promoções próprias, recomenda-se as promoções de Lâmina.
+
+     ●​ Pode acontecer do PDV não aplicar o desconto à venda mesmo que
+         exista promoção ativada no Motor de Promoções?
+  Sim. Caso um dos itens lançados esteja com o código diferente do código na
+  BR, o Motor não conseguirá identificar o item e não retornará desconto, mesmo
+  se a promoção tiver sido sugerida ao operador.
+
+     ●​ Produtos não homologados pela BR podem ser vendidos?
+  Sim. Eles devem ser classificados como produtos de Posição Livre.
+
+    ●​ O que acontece se um produto estiver classificado incorretamente?
+  A BR poderá rejeitar os dados enviados, exigindo correção da estrutura
+  mercadológica.
+
+    ●​ Quais informações são transmitidas para a BR?
+  São transmitidas informações das Vendas, Compras e de Estoque.
+
+     ●​ A BR terá acesso às vendas da pista?
+  Quando loja e pista estiverem sob o mesmo CNPJ e mesma base operacional,
+  todas as movimentações daquele CNPJ serão transmitidas. Segundo a BR, o
+  foco da utilização dos dados está relacionado à operação da BR Mania,
+  campanhas promocionais e análises comerciais da Rede.
+

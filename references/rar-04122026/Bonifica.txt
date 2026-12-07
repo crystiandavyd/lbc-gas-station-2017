@@ -1,0 +1,42 @@
+  LBCGAS - BONIFICAÇÃO DE VENDAS PERCENTUAL COM
+            RELATÓRIO DOS VALES EMITIDOS
+​     A partir das versões 10.17r Develop do LBCGAS e 47.68 Develop do
+LBCPDV, está disponível a possibilidade de cadastrar bonificações do tipo
+Percentual. Este tipo de bonificação também permitirá que os vales emitidos
+sejam consultados através de relatório específico. O objetivo é ampliar as
+possibilidades de utilização da funcionalidade de Bonificação de vendas.
+
+Em Cadastros > Bonificação de vendas > Regras de bonificação, em Tipo de
+bônus selecione “Percentual” (1).
+
+
+
+
+Observe que a regra será aplicada exclusivamente sobre o valor da “Compra”
+(2), ou seja, valor do cupom. As configurações gerais (3) da Bonificação de
+vendas serão definidas automaticamente para “Impressão opcional do vale
+brinde” e utilização somente para clientes identificados (CPF/CNPJ).
+No PDV, quando realizada venda que esteja de acordo com a regra definida,
+será exibida mensagem para o operador para que o Vale-brinde seja impresso.
+
+
+
+
+OBS: É preciso que tenha sido realizada a identificação do consumidor, através
+do CPF/CNPJ, e que o vale seja impresso para que suas informações constem
+no relatório. A bonificação não poderá ser utilizada no próprio cupom que a
+gerou.
+
+      Após o fechamento e importação do caixa, no LBCGAS, acesse o menu
+Relatórios > Bonificação de vendas - Tipo de bônus percentual (%) e
+informe o período para a geração do relatório.
+
+
+
+
+No relatório são apresentados os números dos cupons que originaram os
+vales, o status do cupom, os números dos vales emitidos, o CPF/CNPJ do
+consumidor, a data de emissão e de validade do vale, o valor do cupom, o
+percentual do bônus aplicado e o valor do bônus aplicado na venda. O relatório
+pode ser gerado em Excel, com as mesmas informações apresentadas no PDF.
+

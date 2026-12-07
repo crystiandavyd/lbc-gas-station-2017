@@ -1,0 +1,580 @@
+INTEGRAÇÃO GSTATION
+
+
+
+
+        V 1.0.2
+                                                     SUMÁRIO
+1. INTRODUÇÃO............................................................................................................ 3
+2. OBJETIVO...................................................................................................................3
+3. PRÉ REQUISITOS...................................................................................................... 3
+4. INSTALAÇÃO E CONFIGURAÇÃO........................................................................... 4
+     4.1. Ativação e configuração no LBC......................................................... 4
+        4.1.1. LBCGAS..........................................................................................4
+          4.1.2. LBCPDV.....................................................................................................6
+          4.1.3. LBCAUTOMACAO.....................................................................................7
+     4.2. Ativação e configuração do GStation..................................................7
+        4.2.1. CONFIGURAÇÕES INICIAIS......................................................... 7
+        4.2.2. SINCRONIZANDO OS DADOS CADASTRAIS............................ 10
+        4.2.3. CADASTRO DA ESTRUTURA DE PISTA.................................... 10
+        4.2.4. CONFIGURAÇÃO DO GSTATION EM OUTROS TERMINAIS.... 11
+        4.2.5. FILTRO POR ATENDENTE...........................................................11
+       4.2.6. VISÃO GERENCIAL................................................................................ 12
+5. UTILIZAÇÃO DO GSTATION................................................................................... 13
+     5.1. Tela principal........................................................................................14
+     5.2. Abertura de turno no GStation...........................................................15
+     5.3. Identificando bicos com pendências.................................................16
+     5.4. Venda de abastecimentos...................................................................17
+     5.5. Venda de produtos.............................................................................. 19
+     5.6. Reimpressão de cupons..................................................................... 20
+     5.7. Cancelamento de vendas................................................................... 20
+     5.8. Trocar forma de pagamento............................................................... 21
+     5.9. Cupom identificado (nota fiscal paulista)......................................... 23
+     5.10. Vale cliente (Nota à prazo)................................................................ 24
+     5.11. Múltiplas formas de pagamento.......................................................25
+     5.12. Reenviar nota pendente (negada/pendente de nota)..................... 26
+     5.13. Registro de aferição.......................................................................... 28
+     5.14. Sangria............................................................................................... 29
+     5.15. Troca do atendente logado...............................................................30
+6. IMPORTAÇÃO E SINCRONIZAÇÃO DAS VENDAS............................................... 32
+    6.1. Visualizando o resumo das vendas no LBCPDV..............................32
+    6.2. Sincronização das vendas e fechamento do caixa.......................... 33
+    6.3. Importação do caixa no LBCGAS...................................................... 35
+7. INFORMAÇÕES COMPLEMENTARES........................................................35
+1. INTRODUÇÃO
+      O GStation, anteriormente denominado como Prime Pay, também
+conhecido como LBC Android PDV, é um PDV Móvel disponível para terminais
+Android, que possibilita a venda de combustíveis e produtos, além da
+realização de outras operações, de forma independente do LBCPDV.
+
+
+
+
+A utilização do aplicativo está condicionada a existência de conexão com
+a internet, imprescindível para a comunicação do aplicativo com a API de
+abastecimentos (FCC).
+
+2. OBJETIVO
+      Este documento apresenta orientações sobre o processo de preparação,
+configuração e utilização do aplicativo integrado ao sistema LBC.
+
+3. PRÉ REQUISITOS
+      Para a instalação e configuração do aplicativo é preciso que o
+estabelecimento observe os requisitos mínimos necessários:
+   ● Possuir o módulo Prime Pay junto à LBC Sistemas;
+   ● Possuir as credenciais de login do aplicativo e da API do GStation;
+   ● Garantir a cobertura do sinal do Wifi em toda área em que o GStation
+      será utilizado;
+   ● Informar o CPF nos cadastros dos usuários no LBCGAS;
+   ● Cadastrar formas de pagamento genéricas para transações de débito,
+      crédito e carteira digital (essas devem ser utilizadas quando houver
+      transação referente à forma de pagamento não cadastrada);
+   ● Informar no cadastro das formas de pagamento, exceto às três citadas
+      acima, a Rede autorizadora e a bandeira, através do campo
+      “Identificação da forma de pagamento deste cartão na TEF e
+      LBCPOS”;
+   ● Revisar as informações fiscais dos produtos cadastrados;
+   ● Solicitar a atualização do sistema LBC para as versões mais recentes
+      disponíveis;
+   ● Ter recebido os terminais POS para utilização do aplicativo;
+   ● Realizar o download e a instalação do aplicativo nos terminais enviados
+      pela adquirente, informando-a caso não seja possível;
+   ● Disponibilizar    as   informações    e   arquivos   necessários   para   a
+      configuração do ambiente de NFCe para emissão de cupons no
+      aplicativo.
+
+4. INSTALAÇÃO E CONFIGURAÇÃO
+      A instalação e configuração do aplicativo GStation ocorre em duas
+etapas: ativação e configuração nos módulos LBC e configuração do aplicativo
+no terminal POS.
+
+   4.1. Ativação e configuração no LBC
+      Para    as     configurações   dos   módulos    LBCGAS,       LBCPDV     e
+LBCAUTOMACAO siga as orientações a seguir.
+
+      4.1.1.LBCGAS
+      Em Utilitários > Configurações > Integrações > Gilbarco Prime Pay
+deve ser realizada a ativação da integração e informados os dados de login da
+API fornecidos pela Gilbarco (1). Essas informações são de conhecimento do
+estabelecimento. Ainda neste menu, é possível verificar as configurações de
+importação de Sangrias realizadas no GStation, configuração das formas de
+pagamento padrão, configurações de fechamento de caixa e sincronismo das
+movimentações, conforme descrito a seguir.
+   ● (2) Importar sangrias realizadas no GStation - ative a configuração
+      caso for efetuar o registro de sangrias no GStation. Neste caso é
+      importante verificar o uso da coleta de sangrias automatizada, conforme
+      destacado na configuração e explicado abaixo:
+Para estabelecimentos que utilizam o registro das sangrias integradas com
+cofres inteligentes, não será permitido a ativação da importação de sangrias.
+Isto ocorre pois todo o valor inserido no cofre será registrado pelo sistema de
+forma automatizada.
+   ● (3) Configuração das formas de pagamento genéricas - é necessário
+      informar as formas de pagamento genéricas que o LBCPDV deve
+      assumir quando não for possível identificar nenhuma forma de
+      pagamento cadastrada para a adquirente/bandeira transacionada no
+      GStation.
+   ● (4) Bloquear o fechamento de caixa no LBCPDV quando existir
+      turno GStation não sincronizado - se necessário, habilite a
+      configuração para impedir o fechamento do caixa no LBCPDV caso
+      exista turno Prime Pay não sincronizado. Esta configuração é indicada
+      para que o operador não se esqueça de realizar o sincronismo dos
+      recebimentos registrados no GStation. Os turnos de Loja podem ser
+      ignorados na configuração, quando selecionados na lista.
+   ● (5) Sincronizar automaticamente os turnos exclusivos do GStation
+      ao iniciar o fechamento do caixa - ative a configuração para que o
+      processo de sincronismo dos turnos do GStation seja realizado de forma
+      automática, assim que for acionado o fechamento do caixa no PDV.
+   ● (6) Deletar turno exclusivo do GStation após sincronização do
+      mesmo no caixa - ative a configuração para que após realizar o
+      sincronismo dos turnos do GStation os mesmos sejam excluídos da tela
+      de seleção de turnos do PDV.
+
+ATENÇÃO: Após a exportação e sincronização dos dados no LBCPDV é
+preciso que sejam concluídas as configurações da integração nos módulos
+LBCPDV e LBCAUTOMACAO para que seja possível a baixa de novos
+abastecimentos.
+
+      4.1.2.LBCPDV
+      Neste momento, solicite ao suporte LBC que o computador servidor do
+LBCPDV seja habilitado na licença do Prime Pay, exporte os dados e reinicie
+todos os aplicativos do LBCPDV. Depois de ser reiniciado o Servidor de
+Módulos deverá ser exibido conforme imagem abaixo (após aberto será exibido
+no canto inferior próximo ao relógio).
+O Servidor de Módulos é indispensável para a integração e será o responsável
+pela importação das vendas registradas no GStation e pelo envio das
+informações cadastrais para a API do GStation.
+
+      4.1.3.LBCAUTOMACAO
+      Adicione o parâmetro /PRIMEAPI, ao que já está configurado no
+módulo, para que os novos abastecimentos sejam enviados para a API de
+abastecimentos e possam ser utilizados no GStation.
+Finalizadas as configurações, para os novos abastecimentos, o LBCPDV
+exibirá a informação abaixo sempre que for selecionado abastecimentos para
+emissão no PDV, indicando que existe comunicação com a API de
+abastecimentos do GStation.
+
+
+
+
+   4.2. Ativação e configuração do GStation
+      Realize o login para ter acesso as configurações do aplicativo. Algumas
+configurações já estarão prontas pois foram baixadas da API do GStation.
+No primeiro acesso ao aplicativo será apresentada a mensagem “Não existem
+configurações para o CNPJ informado”, a partir do momento que as
+configurações forem realizadas esta mensagem não será mais exibida.
+
+      4.2.1.CONFIGURAÇÕES INICIAIS
+      As configurações podem ser realizadas conforme informado a seguir:
+   ● Identificação da versão do aplicativo e configuração de senhas
+Em Menu > Sobre identifique a versão do GStation e informe ao suporte LBC
+para que sejam configuradas no aplicativo as senhas de Administrador,
+Supervisor e de Aferição.
+ATENÇÃO: No GStation informe as senhas sempre com letras MAIÚSCULAS.
+Importante registrar também que as senhas configuradas acima não devem ser
+confundidas com as senhas dos usuários/atendentes, as quais serão as
+mesmas configuradas no sistema LBC.
+
+   ● Acesso as principais configurações do aplicativo
+A partir da opção Menu > Supervisão > Configuração será possível o acesso
+às configurações que necessitam ser realizadas para utilização do aplicativo,
+por exemplo: em Configurações Locais POS definir do número do terminal; o
+modelo e aplicativo de pagamentos do POS; em Emissor fiscal definir a URL de
+comunicação com a Sefaz; e em Automação definir as configurações de
+conexão com a API de abastecimentos, entre outras.
+   ● Identificação do terminal e do aplicativo de pagamento
+Na opção Menu > Supervisão > Configuração > Configurações locais do
+POS, informe o número do POS, o tipo do POS, selecione o aplicativo de
+pagamentos (SDK de pagamento) e salve as configurações.
+
+ATENÇÃO: O Número do POS não deve possuir zeros à esquerda.
+
+   ● Configuração dos dados para emissão fiscal
+Na opção Menu > Supervisão > Configuração > Emissor fiscal, informe a URL
+de produção e a URL de contingência. Para o campo URL Emissor Fiscal -
+Produção, informar o endereço da API do e-Notas para NFCe (neste caso a
+URL de produção já aparece preenchida).
+Para o campo URL Contingência Emissor Fiscal - Produção, informe os
+mesmos dados da URL de produção.
+
+   ● Configurar leitura dos abastecimentos
+Na opção Menu > Supervisão > Configuração > Automação será preciso
+informar o Tipo da automação e selecionar o Protocolo de comunicação. A
+chave FCC (Private Key) da API de abastecimentos já estará preenchida.
+
+NOTA: O IP da automação e a Porta da automação, apesar de serem
+obrigatórios, não serão utilizados pela API, então podem ser preenchidos com
+o número do terminal POS, por exemplo. A opção de Conectar na automação
+não deve ser ativada, já que os abastecimentos são lidos da API.
+
+Nesta configuração poderá ser habilitada a configuração de Filtrar atendente,
+caso seja solicitado que somente sejam exibidos os abastecimentos do usuário
+selecionado no terminal GStation.
+       4.2.2.SINCRONIZANDO OS DADOS CADASTRAIS
+       Para a continuidade no processo de configuração do aplicativo é preciso
+que o GStation tenha recebido as informações exportadas pelo LBCGAS.
+Utilize a opção Menu > Sincronizar > Receber e verifique se será exibida a
+barra de sincronização na parte inferior do aplicativo.
+Verifique se existem funcionários, clientes e produtos sendo exibidos na opção
+Menu > Consultas. Se nenhuma informação for atualizada certifique-se de que
+o LBCPDV tenha sincronizado os dados e que o Servidor de Módulos esteja
+em execução, em seguida faça uma nova exportação de dados do LBCGAS e
+aguarde a atualização no GStation, ou repita o processo de receber os dados.
+
+       4.2.3.CADASTRO DA ESTRUTURA DE PISTA
+      Após a sincronização dos dados será preciso realizar o cadastro da
+estrutura do estabelecimento no aplicativo, conforme descrito a seguir:
+
+   ● Cadastro de tanques
+Na opção Menu > Pista > Tanques, utilize o botão de adicionar                para
+cadastrar os tanques. Informe o número LMC do tanque no sistema LBC, o
+combustível do tanque e a cor que será utilizada para identificá-lo no aplicativo.
+
+ATENÇÃO: Na identificação do número do            tanque não informar zeros à
+esquerda.
+   ● Cadastro dos bicos
+Na opção Menu > Pista > Bicos, utilize o botão de adicionar                  para
+cadastrar um novo bico. Informe no Código interno da automação o hexa do
+bico, em Código exibido informe o número do bico, o número do tanque ao
+qual o bico está ligado, o número da bomba, selecione a definição de casas
+decimais e habilite a opção Visível para que o bico seja exibido no terminal
+GStation que está sendo configurado.
+
+ATENÇÃO: Na identificação do bico, em Código exibido, não informar zeros à
+esquerda.
+      4.2.4.CONFIGURAÇÃO             DO     GSTATION        EM     OUTROS
+           TERMINAIS
+      Caso existam outros terminais para serem configurados, realize o
+processo a seguir para que a configuração seja realizada de forma mais rápida:
+
+   ● Realizar backup do terminal já configurado
+Acesse a opção Menu > Supervisão > Backup, informe a senha solicitada e
+aguarde o término do processo.
+
+   ● Configuração do novo terminal
+No terminal NÃO configurado, realize o login e acesse a opção Menu >
+Supervisão > Configuração > Configurações locais do POS e informe o
+número do POS, o tipo do POS, selecione o aplicativo de pagamentos (SDK
+de pagamento) e salve as configurações.
+
+   ● Copiando configurações de pista
+Em Menu > Pista > Copiar Configuração Pista, digite a senha solicitada,
+informe o número do terminal já configurado e aguarde até que o GStation
+faça a cópia das configurações. Após o processo, no terminal POS que está
+sendo configurado, verifique as configurações de Automação e os cadastros
+dos Tanques e dos Bicos.
+
+      4.2.5.FILTRO POR ATENDENTE
+      Para estabelecimentos em que cada funcionário ficará responsável por
+um terminal GStation específico, poderá ser ativada a configuração de Filtro
+por atendente, localizada em Menu > Supervisão > Configuração >
+Automação.
+Após ativada a configuração, ao selecionar o bico do abastecimento, o
+GStation exibirá somente os abastecimentos que foram realizados pelo usuário
+identificado no turno do terminal em que a operação está sendo realizada.
+      4.2.6.VISÃO GERENCIAL
+      Nas Configurações gerais do POS, em Menu > Supervisão            >
+Configurações, também existe a configuração para habilitar o terminal POS
+com acesso Gerencial. Com a configuração ativada será exibida a opção de
+Visão gerencial em Menu > Administração.
+No terminal em que a configuração for habilitada, será possível visualizar o
+resumo dos movimentos de Vendas, Transações (Sangrias) e Aferições dos
+demais terminais do estabelecimento.
+
+
+
+
+5. UTILIZAÇÃO DO GSTATION
+      Com as configurações e cadastros realizados o aplicativo pode ser
+utilizado para realização de vendas e demais operações. A seguir serão
+apresentadas as principais operações que podem ser realizadas no GStation.
+   5.1. Tela principal
+      Além da opção de acesso ao Menu, na tela principal do aplicativo podem
+ser identificadas as seguintes informações e funcionalidades:
+   ● (1) os dados do estabelecimento e (2) o número do POS configurado;
+   ● (3) o número do turno e seu responsável e (4) a data e hora de abertura
+      do turno no POS;
+   ● (5) o atalho para a lista dos itens selecionados e o valor total da venda e
+      (6) as abas para seleção do tipo de produto vendido;
+   ● (7) na vertical o número das bombas, na horizontal o número dos bicos
+      destacados com as cores dos tanques aos quais estão ligados;
+   ● (8) o botão para descartar os itens selecionados e (9) o botão para
+      avançar com a identificação da forma de pagamento e outros dados.
+   5.2. Abertura de turno no GStation
+       Após finalizadas as configurações e os cadastros, utilize a opção Menu >
+Administração > Turnos, utilize o botão de Adicionar           e informe o número
+do turno e o funcionário responsável. Salve os dados e depois retorne à tela
+principal do aplicativo.
+OBSERVAÇÃO: O número solicitado para a abertura do turno não possui
+relação com o cadastro de turnos existente no LBCGAS.
+
+
+
+
+ATENÇÃO:      Quando       houver   turno   aberto,   o   mesmo será encerrado
+automaticamente quando um novo turno for adicionado.
+   5.3. Identificando bicos com pendências
+      Na coluna vertical, onde são indicadas as bombas cadastradas, a cor
+que identifica as bombas é alterada se houver abastecimentos pendentes. A
+cor azul indica que os bicos da bomba estão livres e a cor vermelha indica
+que existe algum bico da bomba com abastecimento pendente para ser
+baixado.
+
+
+
+
+OBSERVAÇÃO: Pode ser necessário arrastar a visualização das bombas para
+a esquerda para visualização de alguns bicos, isto no caso de bomba com mais
+bicos do que a quantidade que pode ser exibida na tela.
+   5.4. Venda de abastecimentos
+      Após abertura do turno, na tela principal do aplicativo, selecione o bico e
+toque no botão de Adicionar      , confira o valor em Total da Venda e depois
+avance para o pagamento utilizando o botão Pagar         .
+
+
+
+
+Para adicionar outro abastecimento a venda atual, antes de confirmar, utilize o
+botão Sair      , selecione outro bico e adicione o abastecimento. Para abortar
+a venda utilize o botão Cancelar             para que as informações sejam
+descartadas.
+OBSERVAÇÃO:       É   possível que sejam adicionados produtos com o
+abastecimento selecionado, para isto alterne para a aba de produtos
+pista/conveniência e localize o item desejado.
+Selecione a forma de pagamento e o cupom será emitido, com ou sem a
+impressão do cupom. Outros dados que precisem sair no cupom, devem ser
+informados antes que seja selecionada a forma de pagamento.
+
+
+
+
+Se houver necessidade de reimpressão do cupom a mesma poderá ser
+realizada acessando a opção Menu > Consultas > Histórico de vendas,
+conforme será demonstrado a seguir.
+
+ATENÇÃO: A reimpressão do cupom também poderá ser realizada no LBCPDV
+(desde que a venda não esteja pendente e o cupom já tenha sido importado
+pelo LBCPDV), através da utilização dos atalhos de reimpressão de cupons.
+   5.5. Venda de produtos
+       Na tela principal do aplicativo, toque sobre a aba de Produtos
+pista/conveniência, realize a leitura do código de barras         ou pesquise pelo
+produto e toque sobre ele para adicioná-lo à venda (1).
+Para verificar os produtos adicionados na venda utilize o botão de Listar     (2).
+Se for preciso editar algum item da lista, toque sobre o mesmo para alterar sua
+quantidade (3) ou sobre a lixeira para removê-lo da lista (4) .
+
+
+
+
+Utilize o botão Pagar       para prosseguir com a emissão do cupom ou utilize
+o botão Cancelar        para que as informações sejam descartadas.
+   5.6. Reimpressão de cupons
+      No GStation também é possível realizar a reimpressão de cupom. A
+opção está disponível em Menu > Consultas > Histórico de vendas.
+
+
+
+
+Selecione a venda e toque no botão Imprimir cupom fiscal           para que
+ocorra a reimpressão do cupom.
+
+   5.7. Cancelamento de vendas
+      As vendas de produtos emitidas pelo GStation também podem ser
+canceladas no próprio aplicativo. A opção está disponível em Menu >
+Consultas > Histórico de vendas, selecione a venda e toque no botão de
+Cancelar     .
+ATENÇÃO: As vendas de combustíveis não podem ser canceladas para
+seleção de outro abastecimento. Entretanto, é permitido trocar a forma de
+pagamento utilizada no cupom, conforme descrito a seguir.
+
+   5.8. Trocar forma de pagamento
+      Quando necessário, poderá ser realizada a troca da forma de
+pagamento utilizada na emissão do cupom. Essa opção também pode ser
+utilizada quando for necessário informar algum dado específico no cupom que
+não tenha sido registrado na primeira emissão (CPF/CNPJ ou outras
+observações).
+A opção está disponível em Menu > Consultas > Histórico de vendas,
+
+selecione a venda e toque no botão Alterar forma de pagamento        . Em
+seguida o cupom atual será cancelado de forma automática e a tela para
+seleção da nova forma de pagamento será exibida para que um novo cupom
+seja emitido em substituição ao que foi selecionado.
+
+
+
+
+ATENÇÃO: Como essa opção envolve o cancelamento automático da venda
+anterior, deve ser observado o prazo de cancelamento definido pela UF para
+que o processo da Troca da forma de pagamento seja realizado.
+   5.9. Cupom identificado (nota fiscal paulista)
+      Na tela de pagamento é possível informar o CPF/CNPJ do consumidor
+para exibição no cupom.
+Também é possível informar dados complementares no campo Outras
+informações, se necessário.
+   5.10. Vale cliente (Nota à prazo)
+      Para o recebimento de vale cliente, toque em Notas a cobrar na tela de
+pagamento e selecione o cliente. O preenchimento dos demais campos é
+opcional. Utilize o botão Confirme   para avançar com a emissão do cupom.
+
+ATENÇÃO: No caso do cliente possuir tabela de preço especial vinculada ao
+cadastro, a mesma será aplicada automaticamente.
+   5.11. Múltiplas formas de pagamento
+         Na tela de pagamento é possível editar o valor que será recebido, para
+que seja utilizada mais de uma forma de pagamento.
+Edite o campo Valor, informando o valor parcial que deseja cobrar, selecione a
+forma de pagamento e verifique que o aplicativo atualizará o valor que deve ser
+recebido na forma de pagamento seguinte.
+Para verificar as formas de pagamento já adicionadas ao cupom utilize o botão
+Listar     para exibi-las na tela.
+   5.12. Reenviar nota pendente (negada/pendente de nota)
+      Quando for realizada emissão de cupom em que o aplicativo informar
+que a venda está pendente/negada é possível realizar nova tentativa de
+emissão do documento.
+O motivo da pendência poderá ser consultado em Menu > Supervisão > Log.
+
+
+
+
+OBSERVAÇÃO: Informações cadastrais devem ser corrigidas no LBCGAS,
+exportadas e sincronizadas no LBCPDV para atualização do cadastro no
+GStation. Lembrar de realizar o processo de RECEBER no aplicativo para
+atualizar os dados recebidos da API do GStation.
+Após correção da pendência a venda poderá ser reenviada através da opção
+Menu > Consultas > Histórico de vendas. Identifique a venda, selecione-a e
+toque no botão de Emitir cupom        .
+
+
+
+
+ATENÇÃO: No histórico de vendas, por padrão, são exibidas as vendas do dia.
+Para verificar outras datas adicione filtro de busca através do botão Listar   .
+   5.13. Registro de aferição
+      Para realizar o registro de aferição pelo GStation selecione o bico no
+qual a aferição foi realizada e dê um longo clique sobre o abastecimento.
+Verifique que o texto em azul será alterado (1), exibindo “Total da aferição” e o
+valor do abastecimento selecionado.
+
+
+
+
+Para adicionar outra aferição, antes de confirmar, utilize o botão Sair         ,
+selecione outro bico e adicione o abastecimento. Para abortar o registro da
+aferição utilize o botão Cancelar            para que as informações sejam
+descartadas.
+Confira o valor da aferição, depois Confirme            e informe a senha de
+Aferição para concluir o registro. A consulta das aferições registradas pode ser
+verificada em Menu > Consultas > Histórico de aferições.
+   5.14. Sangria
+       Para o registro de sangrias utilize a opção Menu > Administração >
+Sangria, informe o valor, salve e depois informe a senha do supervisor para
+concluir o registro.
+Para verificar as sangrias registradas acesse Menu > Consultas > Transações.
+
+
+
+
+O registro de sangrias também pode ser realizado em Menu > Consultas >
+Vendas por atendente, conforme descrito em Troca do atendente logado.
+   5.15. Troca do atendente logado
+       Após a abertura do turno, caso seja necessário trocar o operador logado
+ou encerrar seu atendimento, na tela principal do aplicativo, toque sobre o
+nome do atendente e selecione o novo usuário que utilizará o terminal. Será
+preciso informar a senha do novo atendente.
+
+
+
+
+A troca do atendente também pode ser realizada em Menu > Consultas >
+Vendas por atendente (utilize o filtro de busca através do botão Filtro   para
+pesquisa em outras datas), mas somente se houver sangria pendente para
+ser registrada.
+Toque sobre o atendente e em seguida no botão Sangria    , logo após o
+aplicativo questionará ao operador se o atendente deseja encerrar seu
+atendimento.
+6. IMPORTAÇÃO E SINCRONIZAÇÃO DAS VENDAS
+      As vendas realizadas pelo GStation são importadas pelo LBCPDV logo
+que são finalizadas no aplicativo, mas é preciso também a sincronização dos
+recebimentos no momento do fechamento do caixa.
+
+ATENÇÃO: Certifique-se de que o Servidor de Módulos esteja sendo
+executado.
+
+As vendas de produtos e operações de sangrias são importadas de forma
+imperceptível. Já a importação de aferições e das vendas de combustíveis
+podem ser acompanhadas pela tela de vendas do LBCPDV, os abastecimentos
+selecionados no GStation ficarão destacados na cor roxa e serão removidos
+da tela de vendas após sua transmissão pelo aplicativo.
+
+
+
+
+   6.1. Visualizando o resumo das vendas no LBCPDV
+      Após a importação do primeiro registro pelo LBCPDV, será listado um
+novo turno na tela de seleção de caixas (ou vários, dependendo da quantidade
+de terminais em utilização), identificado como Prime Pay e com o número do
+POS e o número do turno aberto no terminal que gerou o registro importado.
+Sua exibição ocorre para que seja realizada a consulta do resumo de vendas
+(F4) registradas no aplicativo, permitindo o acompanhamento das vendas pelo
+responsável do caixa.
+
+ATENÇÃO: O resumo gerado apresentará as vendas registradas a partir da
+última sincronização realizada (processo exemplificado a seguir).
+
+   6.2. Sincronização das vendas e fechamento do caixa
+      Para que os recebimentos das vendas registradas no GStation sejam
+integrados ao sistema e importados para o LBCGAS, é preciso que ocorra a
+sincronização das vendas no caixa do LBCPDV. Este processo será realizado
+SEMPRE no fechamento do caixa (CTRL+F11).
+
+ATENÇÃO: A sincronização das vendas no momento do fechamento do caixa
+não deve ser ignorada. Caso o turno do LBCPDV seja fechado sem o
+sincronismo o caixa será finalizado com falta, ou seja, apresentará um volume
+de vendas maior do que os recebimentos registrados. Consequentemente, no
+caixa que houver o sincronismo será identificada sobra de recebimentos.
+   ● Verifique se as informações apresentadas estão de acordo com as
+      vendas realizadas no GStation (1). Caso seja identificado que algumas
+      das informações estejam divergentes verifique se existem vendas
+      pendentes ou não transmitidas no aplicativo.
+   ● Clique no turno que deseja sincronizar (1) e clique na opção Espaço -
+      Selecionar (2);
+   ● Clique no botão F3 - Sincronizar (3). A sincronização irá transferir os
+      recebimentos das vendas do turno aberto no PDV como Prime Pay
+      para o caixa que está sendo utilizado no LBCPDV.
+   ● Clique no botão F4 – Concluir (4) para avançar com o fechamento do
+      caixa.
+
+ATENÇÃO: Após a sincronização das vendas o turno do Prime Pay continuará
+sendo exibido na tela principal do LBCPDV, porém sem vendas. Na medida
+que o aplicativo for utilizado as novas vendas serão registradas no turno já
+existente. Caso o estabelecimento queira realizar a troca de turno também no
+GStation o turno exibido na tela do PDV poderá ser excluído após a
+sincronização para que um novo seja criado assim que o aplicativo for
+novamente utilizado.
+   6.3. Importação do caixa no LBCGAS
+      A importação do caixa não sofreu nenhuma alteração, o processo
+continua sendo realizado da mesma forma. O que deve ser destacado é o fato
+de que nos Documentos fiscais emitidos pelo LBCPDV, serão exibidas duas
+séries de NFCe/SAT, uma relacionada aos documentos emitidos pelo LBCPDV
+e outra para os documentos emitidos pelo GStation.
+
+7. INFORMAÇÕES COMPLEMENTARES
+   ● A integração com o GStation não exige a troca de turno no aplicativo, o
+      conceito utilizado é de que o turno sempre ficará aberto (turno único) e
+      que o processo de sincronização no LBCPDV que irá fazer a separação
+      das movimentações. Entretanto, não há impedimentos para que a troca
+      do turno seja realizada no GStation;
+   ● Abastecimentos realizados COM conexão de internet e enviados para a
+      API de abastecimentos não serão baixados se houver queda de
+      conexão com a internet, será preciso o restabelecimento da conexão;
+   ● Abastecimentos realizados quando NÃO houver conexão com a internet
+      poderão ser baixados pelo LBCPDV, todavia não serão enviados para
+      o GStation mesmo que a conexão seja restabelecida;
+   ● Abastecimentos que estejam como recebidos não ficaram selecionados
+      na cor roxa, mas serão importados se a venda for feita no GStation;
+   ● Alterações de estrutura não devem ser realizadas no GStation sem que
+      tenham sido alteradas fisicamente e no sistema LBC. Da mesma forma,
+      alterações de estrutura no LBCGAS devem ser atualizadas no GStation;
+   ● Vendas    canceladas    no LBCPDV somente podem ser emitidas
+      novamente no LBCPDV;
+   ● Os cupons emitidos pelo GStation podem ser reimpressos pelo LBCPDV
+      tanto pelo CTRL+R quanto pelo CTRL+ALT+R;
+

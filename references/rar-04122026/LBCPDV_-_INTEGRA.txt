@@ -1,0 +1,95 @@
+MANUAL INTERNO
+ INTEGRAÇÃO
+  CLUBPETRO
+
+
+
+
+     VERSÃO: 1.0
+
+   Setembro de 2023
+                                                  SUMÁRIO
+
+
+1. Apresentação.................................................................................................4
+
+         1.1 Objetivo..............................................................................................4
+
+2. Pré-requisitos.................................................................................................4
+
+3. Ativação..........................................................................................................5
+
+4. Identificação do desconto no LBCPDV……………………………………….6
+
+5. Detalhamento de descontos concedidos (LBCGAS)……………………….8
+                      Controle de versão
+Versão Responsável        Data       Alterações
+1.0    Vitor Marum Cruz   18/09/2023 Criação do documento
+                           1. APRESENTAÇÃO
+
+
+      A partir da versão 43.82 do LBCPDV está disponível a integração com o
+clube de desconto Clubpetro. Através da integração, os descontos concedidos
+aos associados, serão aplicados ao abastecimento no LBCPDV.
+
+
+
+      1.1 OBJETIVO
+       Este manual tem o objetivo de apresentar os pré-requisitos para ativação
+da integração e ser funcionamento no LBCPDV.
+
+
+
+                            2. PRÉ-REQUISITOS
+
+
+
+      •   LBCPDV versão 43.94 ou superior
+      •   LBCAutconnector (utilizar sempre versão mais atual)
+      •   LBCGAS versão 9.87d ou superior
+      •   Arquivo “INTEGRACAO_CLUBPETRO.ON” (arquivo deve ser criado
+          no diretório raiz do LBCAutomação)
+      • Solicitar liberação da integração à Clubpetro informando o CNPJ
+          do cliente junto ao suporte Clubpetro através do número
+          (31)7175-6261.
+      •   Arquivo “LBCAUTCONNECTOR.LOG” (arquivo opcional utilizado
+          apenas para analise de comunicação com a API)
+                                 3. ATIVAÇÃO
+     Após a atualização do LBCPDV, extraia o pacote de instalação do
+LBCAutconnector no diretório raiz do LBCAutomação e crie o arquivo
+“INTEGRACAO_CLUBPETRO.ON”.
+
+       Antes de utilizar a utilização, é necessário solicitar à Clubpetro a liberação
+do cliente, informando ao setor de integração o CNPJ do posto. A liberação é
+realizada através do suporte técnico através do número (31)7175-6261.
+         4. IDENTIFICAÇÃO DO DESCONTO NO LBCPDV
+       Ao realizar um abastecimento, o aplicativo da Clubpetro leitura deste na
+placa de automação e permite que o operador possa conceder o desconto para
+o cliente. (Por padrão da Clubpetro, o operador tem 30 min para realizar essa
+operação após o abastecimento ter sido finalizado).
+
+                     Abastecimento com valor original
+
+
+
+
+      Em alguns segundos o LBCPDV irá destacar o abastecimento na cor
+laranja, com o valor recalculado conforme o desconto concedido no aplicativo
+Clubpetro.
+
+        Para que essa integração funcione corretamente, o abastecimento não
+deve ter sido selecionado por nenhum PDV pois uma vez que o mesmo for
+utilizado não será mais possível recalcular seu valor.
+      Abastecimento com valor recalculado e destacado na cor laranja
+
+
+
+
+       Caso a configuração de imprimir o valor do desconto no cupom fiscal
+esteja ativada no LBCGAS (Utilitários > Configurações > Modulo PDV/DFe >
+Geral), o valor será destacado no DANFE.
+5. Detalhamento de descontos concedidos (LBCGAS)
+        Os descontos realizados através da integração Clubpetro, serão
+identificados no fechamento de caixa na tela “Descontos e acréscimos”,
+conforme mostra o exemplo abaixo:
+

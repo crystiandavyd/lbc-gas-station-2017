@@ -1,0 +1,82 @@
+     MANUAL EXTERNO
+
+
+  CONTROLE DE CONSUMO DE
+CLIENTES CADASTRADOS POR
+ PLACA ATRAVÉS DE SENHA
+
+
+
+
+          VERSÃO: 1.0.0
+
+          Agosto de 2022
+                            SUMÁRIO
+
+
+
+1. INTRODUÇÃO
+2. PRÉ-REQUISITOS
+3. CONFIGURAÇÃO
+4. PROCESSO DE UTILIZAÇÃO
+     Controle de versão
+Versão         Responsável   Data atualização   Alterações
+1.0.0          Yam Santana   25/08/2022         Criação do documento
+1.1.0          Yam Snatana   30/09/2022         Versão oficial
+                               1. Introdução
+        Este documento descreve os procedimentos necessários para configurar
+e utilizar a função de controle de consumo de clientes cadastrados por placa
+através de senha.
+
+       O objetivo dessa funcionalidade é oferecer maior segurança em relação
+ao consumo dos seus clientes cadastrados, solicitando uma senha sempre que
+o cliente for identificado no LBCPDV.
+
+
+
+                             2. Pré-requisitos
+      Para realizar esse processo é preciso que o estabelecimento contenha
+os seguintes requisitos.
+
+         •   Versão do LBCGAS superior à v.9.73 s Develop;
+
+         •   Versão do LBCPDV superior à v.41.47 Develop;
+
+         •   Pin pad para coleta da senha do cliente;(OPCIONAL)
+                              3. Configuração
+      Para começar a utlizar a função é necessario que seja configurado uma
+senha para cada placa informada no cadastro do cliente.
+
+       Disponivel em Cadastros > Clientes > aba 2. Comercial > Placas
+relacionadas > Senha para consumo no PDV.
+
+
+
+
+OBS.: Caso o cadastros dos clientes estejam em rede, basta configurar a
+senha da placa em apenas uma EMP que essa informação será replicada
+automaticamente nas demais.
+                       4. Processo de utilização.
+      No LBCPDV vamos identificar o cliente (F10) e informar uma placa que
+possua senha cadastrada.
+
+
+
+
+       Após a identificação será exibida uma tela para digitação da senha.
+(Caso o usuário deseje visualizar a descrição completa da placa, basta
+posicionar mouse em cima da Descrição)
+
+
+
+
+       Essa senha poderá ser digitada através do Pin pad ou diretamente do
+teclado no PDV. Somente após a digitação da senha correta que será possível
+prosseguir com o consumo do cliente.
+
+
+
+IMPORTANTE: Só será solicitado a senha no PDV para as placas que
+possuírem essa informação cadastrada. Caso não seja configurado uma senha
+para a placa, ao identificar o cliente no PDV não será solicitado senha.
+

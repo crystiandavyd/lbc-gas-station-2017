@@ -1,0 +1,150 @@
+             Ajustes no Código de identificação de Clientes
+       A partir da versão 9.99p Develop do LBCGAS, foram implementadas
+modificações relacionadas ao Código de identificação dos Clientes e sua
+replicação em REDE. O objetivo é otimizar a verificação do Código do cliente,
+tornando-a mais abrangente e garantindo a unicidade do mesmo, além de
+evidenciar situações de conflitos que possam existir, tanto para cadastros
+novos quanto para cadastros já existentes.
+
+Atenção para a interpretação das expressões abaixo, utilizadas neste
+documento:
+   ● Cadastro na Rede - entende-se como os cadastros de modo geral, em
+      todas as empresas, podendo ser Local, Inativo ou em Rede.
+   ● Cadastro em Rede - entende-se como os cadastros já unificados, ou
+      seja, definidos como disponíveis “Em todas as empresas”.
+
+Referente às modificações realizadas, segue o resumo das alterações:
+
+ 1.   Todo Código de cliente, independente de sua origem, será checado
+      na REDE da empresa para garantir sua unicidade.
+
+      Esta validação ocorrerá para a inclusão e para alteração de cadastros,
+      em operações manuais (cadastro no LBCGAS ou a partir do LBCPDV)
+      ou automatizadas (importação de CSV).
+
+      1.1.     Na criação de um novo cadastro não será permitido salvá-lo
+               caso o código utilizado esteja sendo utilizado na REDE. Para
+               que o novo cadastro seja salvo é preciso que:
+             1.1.1.  O código informado não esteja sendo utilizado em REDE
+                     por outro cadastro.
+             1.1.2.  O código informado não esteja sendo utilizado LOCAL por
+                     outro cadastro, em qualquer empresa da REDE.
+             1.1.3.  O código informado não esteja vinculado a cadastro
+                     INATIVO em qualquer empresa da REDE.
+
+               Caso seja identificado algum dos conflitos acima, deve ser
+               verificado se o cadastro existente pertence ao mesmo cliente
+               e, caso positivo, solicitado ao responsável da empresa, onde o
+               mesmo encontra-se, que o registro seja disponibilizado em
+               REDE.
+
+               Caso os cadastros sejam de clientes diferentes, pode ser
+               editado o código do novo cadastro para que o mesmo seja salvo.
+     1.2.     Na edição de cadastros, não será permitido salvar a alteração
+              se o Código de identificação do cliente já estiver em uso por
+              outro, nas seguintes situações:
+            1.2.1.   O cadastro LOCAL está sendo alterado para REDE, porém
+                     o Código do cliente já está em uso na REDE.
+            1.2.2.   O cadastro em REDE está sendo editado, em qualquer
+                     campo, mas o Código do cliente está sendo utilizado na
+                     REDE em cadastro LOCAL.
+            1.2.3.   O cadastro em REDE está sendo editado, em qualquer
+                     campo, mas o Código do cliente está sendo utilizado em
+                     REDE por outro cadastro de nome diferente.
+
+              Somente na situação descrita no item 1.2.3, o usuário poderá
+              ajustar o campo Nome do cliente, quando entender que ambos os
+              cadastros pertencem ao mesmo cliente, para que suas alterações
+              sejam salvas e o cadastro unificado em toda a REDE.
+
+              Tanto nas situações descritas nos itens 1.2.1 e 1.2.2, quanto na
+              situação descrita no item 1.2.3 (sendo os cadastros de clientes
+              diferentes), deverá ser analisado junto a LBC a melhor solução
+              para cada caso.
+
+2.   O Código do cliente não poderá ser editado após ter sua gravação
+     concluída.
+
+     O Código do cliente será apresentado no cadastro apenas como leitura.
+     Sua edição não será permitida para que se mantenha a confiabilidade
+     das informações dos cadastros, antigos e novos.
+
+3.   O cadastro de novos clientes passa a utilizar como padrão o CPF e
+     o CNPJ como Código de identificação do cliente.
+
+     3.1.     O CPF informado no cadastro será o Código do cliente, desde
+              que não esteja como código para nenhum outro cadastro na
+              REDE da empresa.
+
+              Exemplo: CPF 123.456.789-09 > Código 0012345678909
+
+     3.2.     O CNPJ informado no cadastro será o Código do cliente,
+              eliminando-se os dígitos verificadores, desde que não esteja
+              como código para nenhum outro cadastro na REDE da empresa.
+
+              Exemplo: CNPJ 00.442.351/0001-52 > Código 0004423510001
+4.   O Código do cliente poderá ser informado manualmente pelo
+     usuário ao clicar no campo Código durante a inclusão de cadastro.
+
+     O campo Código não será mais acessado durante a navegação pelo
+     cadastro utilizando-se das teclas TAB ou ENTER. Para que o campo
+     seja editado será preciso ao usuário clicar no campo.
+
+     4.1.     É permitido ao usuário, antes de salvar o cadastro, alterar o
+              código atribuído pelo sistema, de modo a utilizar código
+              específico que possa necessitar.
+
+              Exemplo: cadastros com número de cartões personalizados para
+              clientes ou outras identificações específicas do estabelecimento.
+
+5.   Geração de código aleatório quando não informado o CPF/CNPJ ou
+     o Código de identificação manual.
+
+     5.1.     Não tendo sido possível identificar o código através do CPF/CNPJ
+              ou pela digitação no campo específico, será gerado de forma
+              aleatória o Código de identificação do cliente.
+
+              O Código de identificação gerado de forma aleatória também terá
+              sua disponibilidade verificada na REDE.
+
+6.   Os cadastros de clientes gerados a partir do LBCPDV serão sempre
+     cadastros LOCAIS.
+
+     Independentemente da configuração definida como padrão, em
+     Cadastro Unificado > Configurações, os clientes cadastrados no PDV a
+     partir da tela de Identificação do cliente (F10) ou pela Emissão de notas
+     substitutivas (CTRL+N), serão salvos como registro LOCAL.
+
+     6.1.     Os cadastros criados a partir do LBCPDV também utilizam como
+              padrão o CPF/CNPJ do cliente.
+            6.1.1.  O Código de identificação do cliente cadastrado a partir do
+                    LBCPDV terá sua disponibilidade verificada na REDE.
+
+              Na possibilidade do Código de identificação do cliente coincidir
+              com outro cadastro na REDE, será atribuído Código aleatório
+              para identificação do cadastro.
+7.   A importação de planilha CSV para inclusão de novos cadastros
+     não obriga que seja informado o Código de identificação do cliente.
+
+     A importação do CSV para novos cadastros também utilizará como base
+     o CPF/CNPJ como Código do cliente, desde que a coluna Código não
+     tenha sido preenchida.
+
+     7.1.   Na hipótese de não ter sido informado tanto o código quanto o
+            CPF/CNPJ, o cadastro não será realizado. Neste caso não será
+            atribuído Código aleatório.
+
+     7.2.   Também não será importado o cadastro quando não tiver sido
+            informado o Código, e o CPF/CNPJ do CSV já estiver em uso na
+            REDE.
+
+8.   A importação de planilha CSV para atualização no cadastro de
+     Clientes irá replicar na REDE as alterações realizadas.
+
+     Quando na importação do CSV, para atualização de cadastro, for
+     identificado cadastro em REDE, as alterações realizadas para o mesmo
+     serão replicadas para as demais empresas.
+
+     8.1.   A replicação em REDE irá considerar as definições da
+            configuração de Cadastro Unificado > Atualização dos campos.
+

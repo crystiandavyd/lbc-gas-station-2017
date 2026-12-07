@@ -1,0 +1,24 @@
+    LBCPDV – CANCELAMENTO DE VENDA DE SERVIÇO
+        ANTERIOR AO ÚLTIMO CUPOM EMITIDO
+
+      A partir da versão 45.53 do LBCPDV, foi incluída a opção que permite ao
+operador de caixa cancelar um venda de serviço (sem caráter financeiro), que
+tenha sido registrado antes do último cupom fiscal emitido.
+
+       Para realizar o cancelamento, criamos uma opção que lista os últimos
+serviços registrados no caixa, que pode ser acessada na tela “Outros lançamento
+do caixa” (F7).
+         * O número ou letra do atalho pode variar de acordo com outras configurações habilitadas.
+
+
+
+
+       Para realizar o cancelamento, selecione um dos serviços da lista e
+pressione a tecla F4 ou clique no botão cancelar.
+
+
+
+
+      Será solicitado a senha do responsável e o motivo do cancelamento
+para confirmar a operação como é feito nos cancelamentos do LBCPDV.
+

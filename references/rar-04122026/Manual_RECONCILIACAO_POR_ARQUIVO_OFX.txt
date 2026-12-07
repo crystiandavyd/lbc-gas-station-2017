@@ -1,0 +1,420 @@
+          MANUAL
+
+
+RECONCILIAÇÃO POR ARQUIVO
+           OFX
+
+
+
+
+           VERSÃO: 2.0.0
+
+          Fevereiro de 2023
+                                SUMÁRIO
+
+
+
+1. INTRODUÇÃO
+2. PRÉ-REQUISITOS
+3. CONFIGURAÇÃO
+4. PROCESSO DE UTILIZAÇÃO
+
+  4.1. VINCULAÇÃO
+
+     4.1.1. AGRUPAR LANÇAMENTOS
+
+     4.1.2. LISTA DE EXCEÇÕES
+
+  4.2. DESVINCULAÇÃO
+
+  4.3. INFORMAR NOVO SALDO
+
+  4.4. CRIAR LANÇAMENTO
+
+  4.5. ALTERAR
+
+  4.6. EXCLUIR LANÇAMENTO
+
+  4.7. ATUALIZAR INFORMAÇÕES
+
+  4.8. LOCALIZAR
+
+  4.9. FECHAR DESCARTANDO ALTERAÇÕES
+
+  4.10.   FINALIZAR RECONCILIANDO LANÇAMENTOS
+
+5. INFORMAÇÕES ADICIONAIS
+            Controle de versão
+Versão   Responsável   Data atualização   Alterações
+1.0.0    Yam Santana   07/12/2022         Criação do documento
+2.0.0    Yam Santana   15/02/2023         Agrupar lançamentos/Lista de exceções
+                                  1. Introdução
+        Este documento descreve os procedimentos necessários para configurar
+e utilizar a função de reconciliação por arquivo OFX.
+
+       O formato OFX é um tipo de arquivo usado para armazenar informações
+financeiras. A Sigla OFX significa Open Financial Exchange, ou Intercâmbio
+Financeiro Aberto. O arquivo no formato OFX contém somente informações
+sobre as movimentações bancárias (as mesmas que você encontra ao imprimir
+seu extrato). Por isso, ele é considerado seguro, já que não exibe senhas ou
+outras informações sigilosas.
+
+       O objetivo dessa função é otimizar a rotina de reconciliação, pois o arquivo
+OFX serve para realizar a Conciliação bancária realizando a comparação entre
+o saldo do controle interno da empresa e o extrato bancário. Serve para conferir
+se há harmonia entre os dois, permitindo identificar possíveis fraudes ou
+problemas na conta bancária. O processo é especialmente importante em
+empresas que recebem muitos pagamentos a partir de cartões de crédito e
+débito e boletos.
+
+
+
+                                2. Pré-requisitos
+      Para realizar esse processo é preciso que o estabelecimento contenha os
+seguintes requisitos.
+
+          ● Versão do LBCGAS superior a v.9.79a Develop;
+
+          ● Arquivo OFX da conta bancária a ser reconciliada;
+
+          ● Conta bancária com a reconciliação em dia sem lançamentos
+            antigos pendentes;
+                                3. Configuração
+      Para começar a utilizar a função é necessário que seja configurado a
+conta bancária e os usuários que terão permissão para realizar o processo.
+
+      A configuração da conta bancário está localizada na aba Cadastros >
+Contas > Realizar CONCILIAÇÃO BANCÁRIA por arquivo OFX.
+
+
+
+
+       IMPORTANTE: As informações de Agência e Conta Corrente precisam estar
+cadastradas corretamente para que seja possível o sistema localizar o arquivo OFX.
+
+      A configuração do usuário será no Perfil de acesso localizado na aba
+Cadastros > Usuários > Perfil de acesso > Financeiro > Movimentação bancária
+> Realizar processo de CONCILIAÇÃO BANCÁRIA por arquivo OFX.
+                              4. Processo de utilização.
+      Para iniciar a reconciliação por arquivo OFX é importante que o saldo da
+conta esteja correto e todos os lançamentos anteriores estejam reconciliados.
+Para que o processo não tenha nenhuma falha os lançamentos no LBCGas
+devem ser um espelho do extrato bancário.
+
+     Para iniciar vamos na aba Financeiro > Movimentação bancária >
+Reconciliação > Reconciliação por arquivo OFX. Após clicar no botão de
+Reconciliação por arquivo OFX será aberto a tela abaixo onde devemos informar:
+
+                                                     ● Data Base: Informar a data
+                                                       limite para reconciliação.
+                                                     ● Saldo R$: Informar o saldo da
+                                                       conta na data base.
+                                                     ● Origem: Informar o caminho
+                                                       onde os arquivos OFXs estão
+                                                       localizados. (Para os cliente em
+                                                       NUVEM será criado uma pasta
+                                                       no disco C)
+                                                     ● Arquivos localizados: Lista dos
+                                                       arquivos OFXs encontrados no
+                                                       caminho de Origem, o nome do
+                                                       arquivo é exibido de acordo com
+                                                       o período definido em que foi
+                                                       gerado.
+
+
+
+
+        Importante: Os principais bancos oferecem a possibilidade de gerar este arquivo através
+do Internet Banking. Acessando o Extrato da Conta Corrente é possível definir o período
+desejado e salvar as informações no formato OFX. Caso tenha dúvidas solicite ao técnico LBC
+o arquivo “Como exportar o arquivo OFX do meu banco.pdf”.
+       Após selecionar o arquivo desejado basta clicar em Importar que o
+sistema irá carregar os lançamentos que estão no OFX e os lançamentos LBC
+que ainda estão pendentes na tela de Movimentação bancária em uma nova tela
+para realizarmos a reconciliação.
+
+        Nessa nova tela será exibido no lado esquerdo as informações do arquivo
+OFX em EXTRATO BANCÁRIO e as informações da LBC serão exibidas do lado
+direito em EXTRATO LBC.
+
+
+
+
+      A tabela EXTRATO BANCÁRIO apresenta as seguintes informações:
+
+             ● Data: campo contém a data da transação.
+             ● Documento: campo contém o número da transação; (Alguns
+               bancos informam o código de controle interno e não o número
+               do documento.)
+             ● Histórico: campo contém a descrição da transação;
+             ● Tipo: campo contém o tipo (Crédito ou Débito) da transação;
+             ● Valor OFX: campo contém o Valor da transação;
+             ● Valor LBC: campo preenchido de acordo com o valor das
+               transações da LBC que forem vinculadas.
+      A tabela EXTRATO LBC apresenta as seguintes informações:
+
+             ● Data: campo contém a data de lançamento. A mesma data que
+               aparece na movimentação bancária.
+             ● Documento: campo contém o número do documento.
+             ● Histórico: campo contém a descrição do lançamento.
+             ● Tipo: campo contém o tipo (Crédito / Débito) do lançamento.
+             ● Valor LBC: campo contém o valor do lançamento.
+
+      Após a importação do arquivo OFX podemos ter lançamentos que estão
+na coloração verde, na tabela Extrato Bancário, isto significa que houve uma
+correspondência entre a transação que veio no OFX com o lançamento da LBC,
+sendo assim o sistema realiza o vínculo de maneira automática. Ao clicarmos
+sobre um lançamento que já está vinculado o sistema realiza um filtro e te mostra
+apenas a correspondência do sistema da LBC na tabela Extrato LBC.
+
+       Como podemos ver no exemplo abaixo: Ao clicar sobre o primeiro
+lançamento no dia 01/08/2022 na tabela EXTRATO BANCÁRIO podemos ver
+sua correspondência na tabela EXTRATO LBC, uma transação de débito no
+valor de R$ 23.500,00 no dia 01/08/2022.
+
+
+
+
+       Caso clicarmos em um lançamento na tabela EXTRATO BANCÁRIO que
+ainda está pendente de vinculação, ou seja, ele está sem a coloração verde e
+com a coluna Valor LBC diferente da coluna Valor OFX, na tabela EXTRATO
+LBC será exibido todos os lançamentos que ainda estão pendentes de
+vinculação da LBC.
+                         4.1. Processo de Vinculação
+      Para realizarmos uma vinculação entre um lançamento do arquivo OFX
+com um lançamento da LBC, devemos clicar sobre um lançamento que ainda
+está pendente na tabela EXTRATO BANCÁRIO e selecionar na tabela
+EXTRATO LBC o lançamento correspondente a essa transação.
+
+       Como exemplo: Clicamos na tabela extrato bancário sobre o lançamento
+do dia 01/08/2022, com o nº 10227 do tipo Débito e com o valor de R$ 275,84 e
+clicamos sobre o lançamento correspondente na tabela Extrato LBC.
+
+
+
+
+    Para realizar o vínculo entre os dois lançamentos basta apertar a tecla de
+ESPAÇO.
+
+
+
+
+      Após o vínculo realizado podemos ver que o lançamento da tabela extrato
+bancário passará a ser exibido na coloração verde e a coluna Valor LBC foi
+preenchida com o valor do lançamento selecionado na tabela extrato lbc.
+
+
+
+
+      Importante: Caso seja necessário é possível selecionar mais de um
+lançamento na tabela Extrato LBC para vinculá-lo com a transação do extrato
+bancário. Esse processo só será possível até a coluna Valor LBC ficar igual a
+coluna Valor OFX.
+                        4.1.1 Agrupar lançamentos
+      Em certas situações pode ocorrer de vários lançamentos do arquivo OFX
+corresponder apenas a um lote lançado no sistema da LBC. Nesses casos será
+necessário utilizar a função de AGRUPAR LANÇAMENTOS.
+
+      Como exemplo: No arquivo OFX temos várias transações referentes a
+pagamentos de salário, porém, na LBC temos apenas uma despesa
+representando todo esse valor. Nesse caso será necessário agrupar todos os
+lançamentos do arquivo OFX para conseguir vincular corretamente com o
+sistema da LBC.
+
+      Para agrupar os lançamentos basta apertar a tecla “S” em cima das
+transações desejadas.
+
+
+
+
+      Depois de selecionar todas as transações basta clicar no botão
+AGRUPAR que o sistema irá criar apenas uma única transação consolidando
+todos os valores.
+       Após agrupar os lançamentos é possível seguir com o processo de
+vinculação (4.1 - Vinculação) normalmente.
+
+    Importante: Só será possível agrupar os lançamentos que sejam do
+mesmo dia e do mesmo tipo (Crédito ou Débito).
+                            4.1.2 Lista de exceções
+      Em alguns bancos é comum o arquivo OFX trazer informações de saldo
+como se fossem lançamentos de crédito. Como por exemplo o banco Itaú que
+apresenta o saldo de aplicações automáticas.
+
+       Para que esse tipo de transação não apareça na listagem basta usar a
+ferramenta localizada no canto superior direto da tela, na qual irá acrescentar
+essa transação na “Lista de descrições que não irão aparecer no histórico OFX”.
+
+
+
+
+       Ao clicar no botão o sistema dará a opção de incluir a transação que está
+seleciona a lista ou visualizar os históricos que já foram apresentados
+anteriormente.
+        Todas as transações que
+forem acrescentadas nessa lista
+deixaram de aparecer quando o
+usuário for realizar o processo de
+reconciliação. Conforme no exemplo
+acima, toda vez que o usuário for
+realizar o processo de reconciliação
+e     tiver   o   SDO     CAT/APL
+AUTOMATICAS, esse lançamento
+não aparecerá na tabela do extrato
+bancário.
+
+
+
+
+       Caso o usuário deseje que esse tipo de transação volte a aparecer, basta
+abrir a listagem e deletar o histórico desejado, com isso, para que apareça essa
+transação será novamente necessário reimportar o arquivo OFX.
+                      4.2. Processo de Desvinculação
+      Para realizarmos uma desvinculação entre um lançamento do arquivo
+OFX com um lançamento da LBC, devemos clicar sobre um lançamento que
+ainda está vinculado na tabela EXTRATO BANCÁRIO e na tabela EXTRATO
+LBC desmarcar o lançamento correspondente a essa transação.
+
+       Como exemplo: Clicamos na tabela extrato bancário sobre o lançamento
+do dia 01/08/2022, com o nº 10227 do tipo Débito e com o valor de R$ 275,84.
+
+
+
+
+      Agora vamos clicar sobre o lançamento correspondente da tabela extrato
+LBC e apertar a tecla ESPAÇO para remover o vínculo.
+
+
+
+
+       Após a desvinculação podemos ver que a transação na tabela extrato
+bancário não está sendo exibida na coloração verde e a coluna Valor LBC está
+vazia e o lançamento na tabela Extrato LBC voltou a ser exibido com os demais
+lançamentos pendentes de vinculação.
+                            4.3. Informar novo saldo
+      Ao clicar no botão “Informar novo saldo” ou utilizar o botão F2 será exibido
+uma tela para que seja possível informar uma nova Data base e um novo Saldo,
+com isso atualizando as informações que serão exibidas.
+
+
+
+
+     Com essa função é possível pegar um arquivo OFX que foi gerado com
+um período muito extenso e vir tratando dia a dia como exemplo.
+                           4.4. Criar lançamento
+       Para realizar o processo de criação de um lançamento devemos
+selecionar um lançamento pendente na tabela EXTRATO BANCÁRIO e clicar no
+botão de “+” ou utilizar o botão INSERT, localizado ao lado da linha do
+lançamento.
+
+
+
+
+     Após clicar no botão “+” abrirá a tela de criação de lançamento onde
+devemos preencher com as seguintes informações:
+
+         ● Tipo: campo preenchido de maneira automática de acordo com a
+           transação selecionada. (Crédito ou Débito)
+         ● Data: campo preenchido com a data da transação que veio do
+           arquivo OFX.
+         ● Identificação: campo para identificar a Despesa ou Receita.
+         ● Número Documento: campo preenchido com número do
+           documento que veio do arquivo OFX.
+         ● Descrição: campo preenchido com a descrição da transação que
+           veio do arquivo OFX.
+         ● Valor R$: campo preenchido com o valor da transação que veio do
+           arquivo OFX.
+      Ao finalizar a criação do lançamento ele será exibido na tabela Extrato
+LBC vinculado ao lançamento do arquivo OFX.
+                                    4.5. Alterar
+        O botão de Alterar só fica ativo caso selecionarmos um lançamento que
+foi criado diretamente da tela de reconciliação, além do botão de alterar também
+deverá ser possível utilizar o comando CRTL + ENTER, com isso será aberta a
+tela de criação para que seja possível mudar as informações.
+                           4.6. Excluir lançamento
+      O botão Excluir lançamento só fica ativo caso selecionarmos um
+lançamento que foi criado diretamente da tela de reconciliação, além do botão
+de Excluir lançamento também deverá ser possível utilizar o botão DELETE.
+
+
+
+
+      Após clicarmos no botão será exibida uma mensagem perguntando se
+realmente desejamos excluir o lançamento, caso clicarmos em SIM o
+lançamento na tabela EXTRATO LBC será deletado e o lançamento na tabela
+EXTRATO BANCÁRIO voltará a ficar pendente.
+                           4.7. Atualizar informações
+      Ao clicarmos neste botão ou utilizar o atalho F5, será atualizado a lista de
+lançamentos na tabela EXTRATO LBC, da mesma maneira que ocorre na
+Reconciliação.
+
+      O motivo de usarmos esse botão é a necessidade de efetuar/criar algum
+lançamento ou realizar uma alteração na origem.
+
+      Além de atualizar as informações exibidas na tabela EXTRATO LBC, o
+sistema reprocessará os lançamentos do arquivo OFX e da LBC verificando se
+tem algum novo vínculo.
+                                   4.8 Localizar
+      Essa função tem como objetivo facilitar a busca dos lançamentos dentro
+da tabela EXTRATO LBC. Ao clicar no botão Localizar ou utilizando o atalho
+CRTL + L, será exibida a tela abaixo:
+
+
+
+
+      Essa função utiliza apenas um critério para realizar a busca.
+                    4.9. Fechar descartando alterações
+       Ao clicarmos neste botão exibirá uma mensagem de confirmação se o
+desejamos fechar a tela descartando todas as alterações que foram feitas. Caso
+clique em Sim a tela de reconciliação por OFX será fechada descartando tudo o
+que foi feito e voltará para tela de RECONCILIAÇÃO.
+             4.10. Finalizar RECONCILIANDO lançamentos
+     Ao clicarmos neste botão ou utilizar o atalho F4 será exibida uma
+mensagem de confirmação perguntando se desejamos finalizar a reconciliação.
+      Após clicar em Sim o sistema finalizará o processo marcando os
+lançamentos na tela de Reconciliação.
+
+
+
+
+      Agora, para finalizarmos, seguimos o mesmo processo que já existe de
+reconciliação. Ou seja, para concluirmos não pode existir diferença entre o saldo
+informado e o saldo reconciliado, somente assim será possível clicar no botão
+“Reconciliar” na parte inferior da tela.
+                       5. Informações Adicionais
+● Para fazer a vinculação de maneira automática o sistema utiliza duas chaves
+  de identificação. A primeira chave consiste em DATA + NÚMERO
+  DOCUMENTO + TIPO + VALOR, caso não encontre uma correspondência
+  com a primeira chave o sistema utiliza uma segunda chave que consiste em
+  DATA + TIPO + VALOR;
+● Caso acontecer de dois ou mais lançamentos terem a mesma chave
+  secundária, o sistema não realiza a conciliação de maneira automática. Os
+  lançamentos correspondentes são exibidos no topo da tabela Extrato LBC
+  para o usuário realizar a vinculação correta.
+● Sempre que clicarmos em um lançamento pendente na tabela extrato
+  bancário, automaticamente o sistema irá organizar os lançamentos da tabela
+  extrato lbc por DATA + TIPO.
+● Para o correto funcionamento para vinculação das transações de cartão, o
+  usuário deve se atentar às taxas informadas no cadastro da forma de
+  pagamento. Caso a taxa esteja cadastrada incorretamente, não será
+  possível realizar a vinculação pelo arquivo OFX pois os valores ficarão
+  divergentes.
+● Para realizar a vinculação de maneira manual entre um lançamento do
+  arquivo OFX com um lançamento da LBC é importante que ambos os
+  lançamentos estejam com a mesma data. Caso o usuário tente vincular
+  um lançamento com datas diferentes ele será impedido. Para corrigir
+  essa situação basta alterar a data do lançamento em sua origem, como por
+  exemplo: Entrada de notas, Contas a pagar (despesas), Contas a receber
+  (outras receitas). Após corrigir a data utilize o botão “Atualizar informações”
+  para a informação ser corrigida na reconciliação por arquivo OFX.
+● É possível navegar entre as telas do sistema enquanto se está fazendo o
+  processo de reconciliação por arquivo OFX. Portanto, caso o usuário tenha
+  esquecido de lançar alguma nota como exemplo, basta minimizar a tela de
+  reconciliação e ir à tela de entrada de notas para realizar o lançamento. É
+  muito importante que os devidos lançamentos sejam feitos em sua
+  origem, pois em caso de uma nota não ser lançada poderá atrapalhar o
+  estoque dos produtos.
+
+● É possível somar os lançamentos da tabela extrato lbc através da tecla de
+  atalho “S”. Basta clicar sobre os lançamentos desejados e ir apertando o “s”
+  para somá-los.
+

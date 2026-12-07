@@ -1,0 +1,25 @@
+     LBCGAS - BLOQUEAR IDENTIFICAÇÃO DO ITEM PELA
+           DESCRIÇÃO NA ENTRADA DE NOTAS
+      A partir da versão 10.13r Develop do LBCGAS, está disponível a
+possibilidade de localizar o item da Entrada de notas especificamente pelo seu
+Código de venda. O objetivo é impedir identificações pela descrição do item, de
+modo a reduzir erros de lançamentos.
+
+Para utilização, acesse o menu Utilitários > Configurações > Movimentações >
+Entrada de notas e marque a opção “Permitir lançamento de itens no corpo
+da nota APENAS pelo seu código”.
+
+
+
+
+Após ativada, na tela de identificação do item na Entrada de notas, não será
+permitido ao usuário informar letras ou caracteres especiais. O usuário deve
+informar o código do item para seu lançamento.
+
+
+
+
+OBS: Caso o código informado não seja encontrado será exibida a tela padrão
+para pesquisa do item, nesta será permitida digitação de letras mesmo que a
+configuração esteja ativada.
+

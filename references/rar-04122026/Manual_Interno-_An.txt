@@ -1,0 +1,487 @@
+ MANUAL INTERNO
+
+     ANÁLISE
+DE PREÇOS AGENDA
+
+
+
+
+     VERSÃO: 1.0.0
+
+     Agosto de 2022
+                                                      SUMÁRIO
+
+
+
+1.     INTRODUÇÃO ...................................................................................................... 4
+     1.1     Objetivo .......................................................................................................... 4
+2.     PRÉ-REQUISITOS ................................................................................................ 4
+3.     IMPLANTAÇÃO .................................................................................................... 4
+     3.1     Atualizar versão LBCGAS e LBCPDV............................................................. 4
+4.     CONFIGURAÇÕES ............................................................................................... 5
+     4.1     Habilitar Perfil de Acesso ................................................................................ 5
+     4.2     Configuração > Habilitar programação de preços no LBCPDV ....................... 6
+5.     PROCESSO DE UTILIZAÇÃO LBCGAS .............................................................. 7
+     5.1     Registro de análises de preços ....................................................................... 7
+     5.2     Registro de uma Agenda de preços .............................................................. 11
+       5.2.1       Agendamento por TURNO (Abertura) + Dia determinado .............................. 12
+       5.2.2       Agendamento por TURNO (Abertura) + Dia da semana ................................ 12
+       5.2.3       Agendamento por TURNO (Fechamento) + Dia determinado ........................ 13
+       5.2.4       Agendamento por TURNO (Fechamento) + Dia da semana .......................... 14
+       5.2.5       Agendamento por DATA e HORA + Dia determinado ................................... 14
+       5.2.6       Agendamento por DATA e HORA + Dia da semana ..................................... 15
+6.     CANCELAR ANÁLISE OU AGENDAMENTO ..................................................... 16
+       6.1         Cancelar ou alterar uma Análise ............................................................ 16
+       6.2         Cancelar ou alterar um Agendamento ................................................... 17
+7.     PROCESSO DE UTILIZAÇÃO LBCPDV............................................................. 17
+Controle de versão
+
+  Versão     Responsável   Data atualização               Alterações
+   1.0.0     Bruna Alves     24/08/2022       Criação do documento
+                               1. INTRODUÇÃO
+
+        Este documento descreve os procedimentos necessários para configurar
+e utilizar a funcionalidade Análise de Preços Agenda de combustíveis.
+
+
+       1.1 Objetivo
+
+      Sabemos que o mercado de combustíveis é muito instável e os preços
+mudam constantemente. O objetivo desta funcionalidade é possibilitar aos
+usuários a praticidade de análises e agendamentos de alterações de preços dos
+combustíveis de toda rede, aplicando com segurança as programações
+necessárias no período desejado.
+
+
+
+
+                            2. PRÉ-REQUISITOS
+
+   Para realizar os procedimentos de análise, agendamentos e programação
+das alterações dos preços, é preciso que o estabelecimento contenha e atenda
+os seguintes requisitos.
+
+   •   Versão do LBCGAS superior à v.9.73 Develop;
+   •   Versão do LBCPDV superior à v.41.50 Develop;
+   •   Versão do LBC Automação superior à v. 35.65 Develop;
+   •   Windows 64 bits;
+
+
+                              3. IMPLANTAÇÃO
+
+       Essa funcionalidade está liberada a todos os clientes que desejarem
+realizar a utilização, sem a necessidade de implantação ou liberação de
+módulos.
+
+       3.1 Atualizar versão LBCGAS e LBCPDV
+
+      Para concluir a liberação desta funcionalidade aos clientes, o técnico LBC
+deverá efetuar a atualização de versão do módulo LBCGAS, LBCPDV e LBC
+Automação de todos os postos ativos na rede.
+                             4. CONFIGURAÇÕES
+
+      4.1 Habilitar Perfil de Acesso
+
+        Para começar a utilizar a funcionalidade é preciso realizar a liberação do
+perfil de acesso do usuário, que fará as análises e agendamentos dos preços de
+combustíveis.
+        Disponível em Cadastros > Usuários > Perfil de acesso > Menu rede >
+Habilite o usuário para ter acesso “TOTAL” ao menu “Alteração de preço de
+combustível”.
+
+
+
+
+       No Submenu “Análise de preços de combustíveis”, deve ser definido quais
+os tipos de operações poderão ser realizados pelo usuário.
+       4.2 Configuração > Habilitar programação de preços no LBCPDV
+
+       Para habilitar a programação de preços no módulo PDV, realize a
+configuração disponível em Utilitários> Configurações> Módulo PDV>
+Programação de preços > Marque a opção “Habilitar programação de
+alteração de preços”.
+
+       Após habilitar a programação é possível definir APENAS alguns usuários
+para realizar as seguintes ações:
+
+   •   Permitir REGISTRO da alteração do horário definido apenas...;
+   •   Permitir CANCLAMENTO da alteração do horário definido apenas....
+
+   Atenção: Marcando estas opções, o estabelecimento deve selecionar os
+   usuários permitidos para cada ação. Caso não queira limitar essas ações a
+   apenas alguns usuários, basta deixar as opções desmarcadas.
+
+
+
+
+      Finalize as configurações, salve as definições realizadas e em seguida
+exporte os dados para o LBCPDV. Disponível em Utilitários > Exportação de
+dados para o PDV > Exportar.
+                5. PROCESSO DE UTILIZAÇÃO LBCGAS
+
+      5.1 Registro de análises de preços
+
+      Para criar um agendamento de preços, é preciso realizar primeiramente
+uma análise para ser vinculada ao agendamento. Disponível em Rede > Análise
+de preços – Agenda
+
+
+
+
+       Ao abrir a tela de “listagem de análises de preços cadastradas”, tecle “F2”
+ou clique no botão “(F2) Nova análise”.
+
+
+
+
+      1. Selecione as empresas que deverão ser relacionadas na análise,
+         clique sobre o botão “Avançar” e em seguida selecione os
+         combustíveis que serão analisados e clique sobre a botão “Iniciar
+         análise de preços”.
+
+          Atenção: Será exibido na lista, apenas as empresas que o usuário
+          possui acesso ao cadastro de combustíveis.
+             O campo de link entre os combustíveis das empresas, será a
+         “Sigla” referenciada no cadastro de combustíveis, sendo assim é
+         interessante que as siglas dos combustíveis estejam padronizadas em
+         todas as empresas da rede.
+
+
+
+
+       Na tela de “Análise de preços de combustíveis em REDE” será possível
+visualizar as empresas selecionadas, os preços de venda e margem atuais dos
+combustíveis selecionados para análise, incluindo os preços diferenciados.
+
+
+
+
+       Nesta tela é possível realizar a análise de preços dos combustíveis de
+toda rede. Teclando “ENTER” sobre a célula do combustível desejado é possível
+alterar o valor de “Venda” ou a “Margem” de cada combustível.
+      Temos alguns recursos que podem agilizar e facilitar esta análise de
+preços. São elas:
+
+         o Teclando “F5”: O sistema irá copiar o valor da célula selecionada;
+
+         o Teclando “F6”: O sistema irá colar o valor copiado na célula
+           selecionada;
+
+         o Teclando “F7”: O sistema irá colar o valor copiado em toda a coluna
+           selecionada;
+
+         o Ao teclar “F2” ou clicar na opção “Retornar valores originais” o
+           sistema descartará todas as alterações já realizadas na tela de
+           análise;
+
+       Ao teclar “F8” ou clicar na opção “Acrescentar/Decrementar” o sistema
+exibirá uma nova tela, com possíveis definições a serem realizadas em lote na
+tela de análise.
+
+
+
+
+      1. O usuário poderá selecionar o “Tipo” de operação entre “Acrescentar”
+         ou “Decrementar”;
+
+      2. Na opção “Atualizar preço de”, o usuário deve selecionar dentre as
+         opções “Combustível”, “Diferenciado” ou “Todos” em qual preço a
+         alteração será aplicada;
+
+      3. O campo “Atualizar por”, deve ser selecionado se a atualização do
+         preço será feita por “Porcentagem” ou “Valor R$”. No campo seguinte
+         deve ser informado o “Valor” da atualização;
+      4. A opção “Tipo de Cálculo” o usuário deve informar se o sistema
+         deverá fazer de forma automática o “Arredondamento” ou
+         “Truncamento”;
+
+                ▪   Se o usuário selecionar a opção “Truncamento” ele deve
+                    selecionar qual será o último dígito da “Terceira casa
+                    decimal”.
+
+      Atenção: Esta tela se refere apenas as aplicações de alterações na tela
+      de análise, tendo como objetivo otimizar e facilitar nas alterações de preço
+      dos postos da rede na análise iniciada.
+
+      Após realizar todas as definições o usuário deverá clicar no botão
+“Aplicar”.
+
+       Para salvar a análise o usuário deve teclar “F4” ou clicar no botão
+“Salvar”, o sistema irá exibir uma nova tela, informe a “Descrição” da análise
+criada, selecione se a análise estará “Ativa” ou “Inativa” e clique no botão
+“Salvar”.
+
+
+
+
+      Veja abaixo a nova análise cadastrada.
+      5.2 Registro de uma Agenda de preços
+
+      Com a “Análise de preços” cadastrada agora é possivel realizar o
+cadastro do “Agendamento” de preços. Tecle “F5” ou clique sobre o botão
+“Agendamento” para incluir um novo agendamento.
+
+
+
+
+     O sistema irá exibir uma nova tela, o usuário deverá selecionar o seu
+nome e em seguida teclar “INSERT”.
+
+
+
+
+         1. Análise de preço de combustível: Selecione a análise
+            cadastrada que será processada no agendamento;
+   2. Na tela “Detalhes do agendamento” é possível criar Três tipos
+      de processamentos do agendamento, são eles:
+
+          ▪   Agendamento por DATA e HORA;
+          ▪   Agendamento por TURNO ABERTURA;
+          ▪   Agendamento por TURNO FECHAMENTO.
+
+   3. Podendo também definir os tipos de “Recorrência” para
+      processamento dos agendamentos criados, dentre as opções:
+
+          ▪   Recorrência: DIA DETERMINADO;
+          ▪   Recorrência: DIA DA SEMANA.
+
+
+5.2.1 Agendamento por TURNO (Abertura) + Dia determinado
+
+      Deve ser utilizado para agendamentos que precisa ser processado,
+ao realizar a abertura do turno selecionado em uma data determinada.
+
+                                    1 Informe a “Análise” cadastrada;
+
+                                    2 Selecione a       opção    “Turno
+                                      (Abertura)”;
+
+                                    3 Informe qual o “Turno” deve ser
+                                      aberto    para     realizar   o
+                                      processamento da alteração;
+
+                                    4 Selecione  a       opção     “Dia
+                                      determinado”;
+
+                                    5 Informe a “Data” que deve ser
+                                      realizada o processamento da
+                                      alteração.
+
+                                       a) Clique em “Salvar”, para
+                                          cadastrar o agendamento.
+
+
+5.2.2 Agendamento por TURNO (Abertura) + Dia da semana
+
+   Deve ser utilizado para agendamentos que precisa ser processado, ao
+realizar a abertura do turno selecionado em dois ou mais dias da semana.
+                                   1 Informe a “Análise” cadastrada;
+
+                                   2 Selecione a       opção     “Turno
+                                     (Abertura)”;
+
+                                   3 Informe qual o “Turno” deve ser
+                                     aberto    para     realizar   o
+                                     processamento da alteração;
+
+                                   4 Selecione    a   opção “Dia    da
+                                     semana”;
+
+                                   5 Informe a “Data início” e “Data
+                                     fim” (período), que deve ser
+                                     realizada o processamento da
+                                     alteração.
+
+6 Marque os “Dias da semana” dentro do período, que deve ser
+  realizada o processamento da alteração.
+  a) Clique em “Salvar”, para cadastrar o agendamento.
+
+5.2.3 Agendamento por TURNO (Fechamento) + Dia determinado
+
+       Deve ser utilizado para agendamentos que precisa ser processado,
+ao realizar o fechamento do turno selecionado em uma data determinada.
+
+                                   1 Informe a “Análise” cadastrada;
+
+                                   2 Selecione a opção           “Turno
+                                     (Fechamento)”;
+
+                                   3 Informe qual o “Turno” deve ser
+                                     fechado    para    realizar   o
+                                     processamento da alteração;
+
+                                   4 Selecione  a        opção     “Dia
+                                     determinado”;
+
+                                   5 Informe a “Data” que deve ser
+                                     realizada o processamento da
+                                     alteração.
+
+                                      a) Clique em “Salvar”, para
+                                         cadastrar o agendamento.
+  5.2.4 Agendamento por TURNO (Fechamento) + Dia da semana
+
+     Deve ser utilizado para agendamentos que precisa ser processado, ao
+  realizar o fechamento do turno selecionado em dois ou mais dias da
+  semana.
+
+                                     1 Informe a “Análise” cadastrada;
+
+                                     2 Selecione a      opção    “Turno
+                                       (Abertura)”;
+
+                                     3 Informe qual o “Turno” deve ser
+                                       aberto    para     realizar   o
+                                       processamento da alteração;
+
+                                     4 Selecione   a   opção “Dia    da
+                                       semana”;
+
+                                     5 Informe a “Data início” e “Data
+                                       fim” (período), que deve ser
+                                       realizada o processamento da
+                                       alteração.
+
+6 Marque os “Dias da semana” dentro do período, que deve ser realizada
+  o processamento da alteração.
+  a) Clique em “Salvar”, para cadastrar o agendamento.
+
+  Atenção:
+
+      o Os agendamentos com os tipos de processamento “Turno
+        (abertura)” e “Turno (fechamento)”, antes de serem processados
+        no PDV deverão ser autorizados.
+
+      o Não será possível realizar mais de um agendamento, onde as
+        definições sejam conflitantes com um agendamento já existente.
+        Ex.: Data ou dias selecionados com um mesmo turno.
+
+
+  5.2.5 Agendamento por DATA e HORA + Dia determinado
+
+       Deve ser utilizado para agendamentos que precisa ser processado,
+  em uma determinada data e horário informados.
+                                  1 Informe a “Análise” cadastrada;
+
+                                  2 Selecione a opção “Data e hora”;
+
+                                  3 Selecione  a       opção     “Dia
+                                    determinado”;
+
+                                  4 Informe a “Data” e a “Hora” que
+                                    deve     ser     realizada    o
+                                    processamento da alteração.
+
+                                     a) Clique em “Salvar”, para
+                                        cadastrar o agendamento.
+
+
+   o Ex.: Neste agendamento, definimos que no dia 24/08/2022 as
+     14:00hs, deve ser realizada a alteração de preços na bomba.
+
+5.2.6 Agendamento por DATA e HORA + Dia da semana
+
+     Deve ser utilizado para agendamentos que precisa ser processado,
+em um determinado período e horário informados.
+
+                                  1 Informe a “Análise” cadastrada;
+
+                                  2 Selecione a opção “Data e hora”;
+
+                                  3 Selecione  a       opção     “Dia
+                                    determinado”;
+
+                                  4 Informe a “Data início”, a “Data
+                                    fim” (período) e a “Hora” que
+                                    deve     ser     realizada     o
+                                    processamento da alteração.
+
+                                5 Marque os “Dias da semana”
+                                   dentro do período, que deve ser
+                                   realizada o processamento da
+                                   alteração.
+                                   a) Clique em “Salvar”, para
+                                       cadastrar o agendamento.
+   o Ex.: Neste agendamento, definimos que dentro do período
+     24/08/2022 e 30/08/2022 às 18:00hs, deve ser realizada a
+     alteração de preços na bomba.
+      Atenção:
+
+          o    Não será possível realizar mais de um agendamento, onde as
+              definições sejam conflitantes com um agendamento já existente.
+              Ex.: Data, dias selecionados e Hora.
+
+          o A exportação do cadastro dos agendamentos é feita de maneira
+            automática.
+
+
+
+
+              6. CANCELAR ANÁLISE OU AGENDAMENTO
+
+      6.1 Cancelar ou alterar uma Análise
+
+
+       Para visualizar os detalhes de uma análise basta o usuário teclar “ENTER”
+ou clicar sobre a análise desejada. Temos dois tipos de status para a lista de
+análises. São eles:
+
+          o Verde: Análise vinculada a um agendamento.
+          o Vermelha: Análise “Inativa”.
+
+       Para deletar uma análise já cadastrada, o usuário deverá selecionar a
+análise desejada e clicar na tecla “DELETE”.
+            Obs.: Ao vincular uma análise a um determinado agendamento,
+      não será permitido deletar e nem alterar esta análise.
+
+
+      6.2 Cancelar ou alterar um Agendamento
+
+
+        Para visualizar os detalhes de um agendamento basta o usuário teclar
+“ENTER” ou clicar sobre a análise desejada. Temos quatro tipos de status para
+a lista de agendamentos. São eles:
+
+         o Cinza: Agendamento exportado para o PDV e em vingência.
+         o Vermelha: Agendamento “Cancelado” que seria todo aquele
+           agendamento teve início de vigência, mas foi cancelado antes da
+           sua execução integral.
+         o Vermelha: Agendamento “Excluído”.
+
+
+      Para deletar um agendamento já cadastrado, o usuário deverá selecionar
+a agenda desejada e clicar na tecla “DELETE”.
+            Obs.: Temos algumas regras de conceito para que possa ser
+      possível deletar uma agenda. São elas:
+                ▪   O agendamento não poderá ser deletado se ele for
+                    executar no PDV, em menos de 30 minutos.
+
+                ▪   Não será possível deletar um agendamento que já foi
+                    executado no PDV integralmente.
+
+
+               7. PROCESSO DE UTILIZAÇÃO LBCPDV
+
+      Os agendamentos com o tipo de processamento “Data e Hora”, serão
+processados nas bombas automaticamente, conforme as datas e horas definidas
+no cadastro da agenda.
+
+       Ao realizar a “Abertura” ou “Fechamento” de um turno no LBCPDV, se
+estiver programando um agendamento para ele, o sistema irá exibir a seguinte
+mensagem:
+1 Tecle “Sim”, para realizar a alteração e em seguida o sistema irá efetuar
+  a abertura ou fechamento do caixa.
+
+2 Ao teclar “Sim”, o sistema irá exibir a tela de alteração dos preços de
+  combustíveis, onde o usuário poderá realizar as seguintes ações:
+
+      a. “Espaço”: Selecionar os bicos que sofrerão a atualização;
+      b. “F2”: Cancelar Atualização;
+      c. “F4”: Registrar Atualização.
+
+
+
+
+   Resultado: Após registrar a atualização o sistema fará a alteração de
+   preço nos bicos selecionados.
+

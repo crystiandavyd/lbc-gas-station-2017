@@ -1,0 +1,31 @@
+ LBCGAS - IDENTIFICAÇÃO DO PREÇO ESPECIAL POR RFID
+              NO FECHAMENTO DE CAIXA
+        A partir das versões do 35.96 do LBCAutomacao, 47.64 Develop do
+LBCPDV e 10.17f Develop do LBCGAS, está disponível a identificação, no
+Fechamento de caixa do LBCGAS, dos descontos e acréscimos aplicados a
+partir da utilização do cartão de RFID.
+
+Após a importação do caixa, na aba Descontos e Acréscimos, o lançamento
+será apresentado com a descrição “PREÇO ESPECIAL PARA RFID” acrescido
+do nome da tabela de Preço especial vinculada ao cartão utilizado. Por
+exemplo:
+
+   ●​ Tabela: *CARTÃO FROTA.
+   ●​ Identificação no caixa: PREÇO ESPECIAL PARA RFID - *CARTÃO
+      FROTA.
+
+
+
+
+OBS: No “Somatório (+)” dos descontos e acréscimos os lançamentos também
+são apresentados identificados com a nova descrição, agrupados de acordo
+com a tabela de preço especial utilizada.
+        A identificação dos descontos e acréscimos neste formato também foi
+incluída no relatório de Descontos e acréscimos nos caixas, em Excel, tanto no
+relatório LOCAL quanto no relatório da REDE.
+
+
+
+
+​
+

@@ -1,0 +1,123 @@
+      GUIA INTERNO
+
+NFSe - PADRÃO NACIONAL
+
+
+
+
+         Versão 1.0.0
+         ABRIL/2026
+ 1.​     O QUE MUDOU?
+   ●​ A partir de Janeiro de 2026, ocorreram mudanças no modelo de emissão
+      da Nota Fiscal de Serviço Eletrônica (NFSe).
+   ●​ Os municípios estão migrando do modelo municipal para o Padrão
+      Nacional da NFSe, coordenado pela Receita Federal.
+   ●​ Esta mudança não se limita ao layout da nota. Ela altera regras,
+      validações e, principalmente, a lógica de codificação dos serviços.
+
+ 2.​     O QUE É A NFSE PADRÃO NACIONAL?
+
+      A NFSe Nacional é um modelo unificado que substitui os diversos
+padrões municipais por um padrão único, válido em todo o território nacional.
+Abaixo, segue comparativo de algumas das alterações aplicadas:
+  Antes, cada município:                       Com o Padrão Nacional:
+       definia seus próprios           as tabelas passam a ser centralizadas e
+        códigos de serviço                          padronizadas
+  utilizava classificações e      a interpretação do serviço deixa de ser municipal
+        tabelas próprias                        e passa a ser nacional
+       aplicava validações
+                                         as validações seguem regras únicas
+            diferentes
+
+ 3.​     SITUAÇÃO DOS MUNICÍPIOS
+
+      A adesão ao Padrão Nacional ocorre de forma gradual. Para verificar os
+municípios que já aderiram ao Padrão Nacional da NFSe, a Receita Federal
+disponibiliza um portal oficial que pode ser acessado pelo link Monitoramento
+da Adesão dos Municípios à NFS-e.
+
+
+
+
+                    Fonte: Portal de Monitoramento, visão em 09/04/2026.
+ 4.​   O QUE MUDOU NA TRIBUTAÇÃO E TIPO DO SERVIÇO?
+
+      Com a NFSe Nacional, os códigos municipais deixam de ser válidos.
+Eles são substituídos por tabelas nacionais oficiais, entre elas:
+      ●​ ListaServNac.pdf, disponível neste link.
+Relação oficial de serviços padronizados da NFSe Nacional.
+      ●​ ListaCodNBS.pdf, disponível neste link.
+Tabela de códigos NBS aplicáveis ao novo modelo.
+
+Estes documentos definem os códigos válidos e devem ser considerados em
+cadastros, integrações, validações e processos relacionados à NFSe.
+
+ATENÇÃO! Os códigos antigos não são convertidos automaticamente. É
+necessária reclassificação.
+
+ 5.​   EXEMPLO PRÁTICO DE MUDANÇA DE CÓDIGO
+​
+Antes – modelo Municipal:
+Em muitos municípios, o serviço de limpeza era classificado de forma genérica,
+por exemplo:
+   ●​ Código municipal: 7.02
+   ●​ Descrição: Serviços de limpeza, conservação e manutenção em geral
+
+Este único código municipal era utilizado para diferentes tipos de serviço, sem
+distinção clara da atividade executada.
+
+Agora – NFSe Padrão Nacional:
+No padrão nacional, este mesmo serviço precisa ser classificado de forma mais
+específica, utilizando duas tabelas oficiais:
+   ●​ Código tipo do serviço (ListaServNac): 1.05 – Serviços de limpeza e
+      conservação de imóveis
+   ●​ Código de tributação no município (NBS): 8121.01.00 – Serviços de
+      limpeza em prédios e em domicílios
+
+O que isso muda na prática:
+   O antigo código 7.02, genérico e municipal, deixa de existir no novo modelo,
+   agora o prestador é obrigado a:
+      ●​ identificar corretamente o tipo de serviço prestado na ListaServNac;
+      ●​ vincular esse serviço a um código NBS compatível.
+
+   ATENÇÃO! Ao utilizar o código antigo, a NFSe pode ser rejeitada ou
+   enquadrada incorretamente, impactando diretamente a tributação do ISS.
+ 6.​   CONFIGURAÇÕES NECESSÁRIAS
+       O LBCGAS está adequado às emissão da NFSe Padrão Nacional a
+partir da versão 10.29j. Porém, existem configurações e cadastros que
+precisam ser ajustados, para que a emissão da nota ocorra com sucesso.
+
+ATENÇÃO! É necessário que esteja instalada a dependência NFSe Nacional,
+disponível neste link.
+
+       6.1.​   NFSe - Configurações
+       Com o sistema atualizado, antes da primeira emissão da NFSe no
+Padrão Nacional, acesse o menu Utilitários > Configuraçoes > Nota fiscal
+eletrônica > NFSe - Configurações e clique sobre o botão “Atualizar arquivos”.
+
+Este processo deve ser realizado para garantir que os arquivos necessários
+para emissão estejam com a versão mais recente disponível, evitando assim
+que ocorram erros por conta da utilização de arquivos desatualizados.
+
+
+
+
+       6.2.​   Inscrição Municipal
+       Se necessário, pode ser solicitada a Inscrição Municipal da prefeitura,
+para isto, crie o arquivo NFSe.INI dentro da EMP, com o seguinte conteúdo:
+                                  [NFSe]
+                                 IM=9999999
+Onde “IM” refere-se ao número da Inscrição Municipal do estabelecimento.
+     6.3.​   Informar os novos códigos no sistema
+       Os códigos do Padrão Nacional devem ser informados diretamente na
+tela de Cadastro de serviços, nos campos abaixo:
+    ●​ Código de tributação no município - Tabela de códigos NBS
+    ●​ Código tipo do serviço - Lista oficial de serviços padronizados
+       (ListaServNac).
+
+
+
+
+OBS! Utilize o “+” para cadastrar um novo código. Posteriormente, ao utilizar a
+tecla F1 nesses campos, será apresentada a tabela para consulta dos códigos.
+

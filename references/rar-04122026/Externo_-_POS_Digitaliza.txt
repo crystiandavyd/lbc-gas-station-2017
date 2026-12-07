@@ -1,0 +1,52 @@
+POS LBC: DIGITALIZAÇÃO DE ASSINATURA E ENVIO DO CF-E
+                     POR EMAIL
+      A partir das versões 10.17f Develop do LBCGAS e 49.11 do LBCPDV
+está disponível a possibilidade de digitalização da assinatura no POS LBC,
+para consumos à prazo, assim como o envio do cupom assinado por e-mail.
+
+Para utilização destes recursos é preciso que o POS LBC esteja em execução
+para às seguintes adquirentes e terminais:
+           ●​ TSG810, GPOS760, GPOS720 e GPOS700;
+           ●​ Cielo: LIO V3, LIO L3 e DX8000;
+           ●​ Getnet: DX8000, A8, P2, P3 e N910;
+           ●​ PagSeguro: Moderninha Smart (PAX A930);
+           ●​ SafraPay: Smart (A930);
+           ●​ Stone: P2;
+           ●​ Rede: L400;
+           ●​ Sipag: DX8000 e X990.
+
+Para ativação, no LBCGAS realize as configurações a seguir:
+   ●​ Marque a opção de “Habilitar assinatura digital do cliente no POS
+      para o recebimento de vale-cliente”, em Utilitários > Configurações >
+      Módulo PDV > POS LBC - Geral.
+
+
+
+
+   ●​ Marque a opção de “Envio automático emissões PDV” se desejar que
+      o cupom assinado seja enviado por e-mail, em Cadastros > Clientes >
+      aba 7. Contatos, no cadastro para o qual deve ser feito o envio.
+OBS! Após exportar e sincronizar os dados no PDV será preciso reiniciar o
+módulo POS Servidor - LBCPDV.
+
+
+
+
+      No POS, ao realizar recebimento de consumos à prazo, na confirmação
+do pagamento, será exibida a tela solicitando a assinatura do consumidor.
+Em seguida será exibida a tela de Confissão de dívida para assinatura.
+
+
+
+
+Salve a assinatura coletada, revise-a e conclua o pagamento.
+
+
+
+
+      Além da possibilidade de envio do cupom assinado por e-mail, sua
+impressão continua disponível, seja no próprio POS (se configurada a emissão
+automática de cupons) ou no PDV.1
+1
+    Versão do documento: OUT/2025
+

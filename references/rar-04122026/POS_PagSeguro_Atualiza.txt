@@ -1,0 +1,55 @@
+    LBCPOS - ATUALIZAÇÃO DA URL DE VINCULAÇÃO DOS
+                 TERMINAIS PAGSEGURO
+      A URL para abertura de chamados junto a PagSeguro foi alterada para o
+endereço https://developer.pagbank.com.br/docs/integracao-smartpos.
+
+Os procedimentos para vinculação do terminal não foram modificados, mas
+foram incluídos novos campos para preenchimento. A seguir são repassados
+os passos para abertura do chamado.
+
+    ●​ A página web será apresentada no menu de Suporte, onde vamos
+       marcar a opção “Vinculação dos terminais”.
+
+
+
+
+    ●​ Após selecionar a opção preencha as opções do formulário que será
+       apresentado.
+          1.​ Nome
+​      ​      Nesse campo devemos preencher com o nome do solicitante.
+          2.​ Email
+              Nesse campo vamos informar qual o email que receberá o retorno
+              sobre o chamado.
+          3.​ Nome Fantasia
+              Informar o nome do estabelecimento para o qual o aplicativo será
+              vinculado.
+          4.​ Informe o Reseller ou o nome do App
+              Nesse campo vamosinformar o nome do aplicativo ou o reseller
+              que deseja que seja vinculado o seu terminal. Pode ser
+              preenchido tanto como LBC SISTEMAS ou LBCPOS.
+5.​ Upload new files
+    Insira seu arquivo com o SNs a serem vinculados. O arquivo pode
+    ser em formato de texto ou Excel (.txt, .xlsx) e deve conter os
+    números de série (NS) ou Serial Numbers (SN) dos terminais que
+    serão vinculados. Esses números de série podem ser localizados
+    na parte traseira da máquina POS.
+
+
+
+
+   Abaixo segue um exemplo de como podem ser os arquivos.
+   Após inserir o arquivo o formulário irá exibi-lo conforme abaixo.
+
+
+
+
+6.​ Política de privacidade
+    Para prosseguir é preciso aceitar as políticas de privacidade do
+    site.
+7.​ Submit
+    Após inserir o arquivo com os números de série, clique em
+    “Submit” para finalizar abertura do chamado. O SLA de
+    atendimento é de até 48 horas e uma vez que o processo seja
+    concluído, será preciso reiniciar o terminal para que o aplicativo
+    esteja disponível e pronto para uso.
+

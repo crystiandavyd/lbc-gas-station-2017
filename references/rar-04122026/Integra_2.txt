@@ -1,0 +1,34 @@
+                           INTEGRAÇÃO SIEG
+
+    Upload de documentos fiscais eletrônicos emitidos pelo
+                         LBCPDV
+
+
+       A partir das versões 9.75u Develop do LBCGAS e 41.93 Develop do
+LBCPDV está disponível a integração SIEG - Soluções fiscais e estratégicas. O
+objetivo é permitir o envio automático dos XMLs dos documentos emitidos pelo
+LBCPDV para o SIEG.
+
+Após liberação do módulo e atualização da licença de uso a integração poderá
+ser ativada ao acessar o menu Utilitários > Configurações > Integração > SIEG.
+
+
+
+
+Ative a integração, informe o login e a senha disponibilizados pelo SIEG, salve
+a configuração e realize a exportação dos dados para o LBCPDV.
+       No LBCPDV, após a sincronização dos dados, a integração será ativada
+e seu status poderá ser verificado no Server dos PDVs.
+
+
+
+
+No campo destacado em azul o sistema irá informar o último upload dos
+documentos enviados para o SIEG. O envio de documentos recentes será
+verificado de 10 em 10 minutos, para documentos mais antigos o LBCPDV irá
+verificar de 6 em 6 horas os documentos pendentes de envio nos últimos 7
+dias.
+
+       Possíveis erros no envio de algum documento poderão ser verificados
+no log DFeUploads MM-AAAA.LOG, gravado no diretório padrão do sistema.
+

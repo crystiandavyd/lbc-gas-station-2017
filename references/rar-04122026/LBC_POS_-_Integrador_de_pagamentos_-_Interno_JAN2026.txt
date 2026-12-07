@@ -1,0 +1,53 @@
+           LBC POS - INTEGRADOR DE PAGAMENTOS
+       A partir das versões 10.25u Develop do LBCGAS e 49.48 Develop do
+LBCPDV, está disponível o recurso Integrador de pagamentos no POS LBC.
+Esta funcionalidade permite o recebimento no POS de produtos e combustíveis
+vendidos no PDV, possibilitando a integração dos pagamentos eletrônicos
+realizados nos terminais móveis com seus documentos fiscais correspondentes
+(NFe/NFCe).
+
+ATENÇÃO! Diferentemente da funcionalidade de Pagamento por cupom
+fiscal, nesse novo processo, a venda é iniciada no PDV e somente é concluída
+(emissão do cupom) após a realização do pagamento pelo POS.
+
+   ➔​Configuração - LBCGAS
+      Para utilização será preciso que o estabelecimento defina duas formas
+de pagamento para acionamento do processo, uma para crédito e outra para
+débito. Em seguida, acesse o menu Utilitários > Configurações > Módulo PDV
+> POS LBC - Geral > POS LBC - Integrador de pagamentos e selecione as
+formas de pagamento que devem ser utilizadas na operação.
+
+
+
+
+Salve a configuração, exporte os dados para o LBCPDV e reinicie o módulo
+POS Servidor após a sincronização dos dados.
+   ➔​Gerar Numero do pedido - LBCPDV
+No PDV, ao realizar a venda de produto ou combustível, no momento de
+identificar o pagamento, selecione a forma de pagamento configurada no
+LBCGAS, conforme a operação realizada. Ao avançar, o PDV irá gerar o
+Número do pedido que deve ser utilizado no POS para recebimento da venda.
+
+
+
+
+   ➔​Pagamento - LBC POS
+Após ter sido gerado o número do pedido, no POS, utilize a opção Pagamento
+integrado para informar o código gerado pelo PDV e realizar o pagamento.
+      ➔​Emissão do cupom - LBCPDV
+Com a realização do pagamento pelo POS, o PDV identificará
+automaticamente o recebimento da venda, exibindo a informação para o
+usuário, e em seguida prosseguirá com a emissão do cupom.
+
+
+
+
+ATENÇÃO! Este recurso deve ser utilizado para estabelecimentos do estado
+do Mato Grosso, para adequação a Portaria N°262/2023 SEFAZ-MT.1
+
+
+
+
+1
+    Versão do documento: JAN/2026
+

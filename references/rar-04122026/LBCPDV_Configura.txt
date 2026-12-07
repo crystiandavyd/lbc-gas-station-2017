@@ -1,0 +1,17 @@
+LBCPDV - CONFIGURAÇÃO PARA ABERTURA DE GAVETA
+  EXCLUSIVAMENTE PELO RESPONÁVEL PELO CAIX A
+      A partir da versão 9.93q do LBCGAS e 45.41 do LBCPDV, incluímos uma
+nova configuração para solicitar a senha do responsável pelo caixa na abertura
+manual da gaveta (Ctrl+Alt+G).
+
+     Para ativar a configuração, acesse Utilitários > Configurações > Módulo
+PDV > Geral e habilite a opção conforme destacado na imagem abaixo.
+
+
+
+
+       É possível definir acesso irrestrito para que outros usuários utilizem uma
+senha para abrir a gaveta, independentemente de serem os responsáveis pelo
+caixa. Essa customização pode ser realizada através das configurações do perfil
+de acesso, conforme imagem abaixo.
+

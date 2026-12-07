@@ -1,0 +1,113 @@
+    GUIA DO USUÁRIO
+
+INTEGRAÇÃO BR MANIA
+
+
+
+
+        Versão 1.0.2
+        JULHO/2026
+      Neste documento, será demonstrada a utilização da integração BR
+Mania no PDV, tanto a venda via MIX quanto pelo Motor de Promoções.
+
+Para sua correta utilização, a integração deve estar ativada e configurada no
+LBCGAS. Para mais informações consulte os manuais da integração.
+
+ 1.​   MOTOR DE PROMOÇÕES
+      Para utilização de promoções do Motor de Promoções é necessário
+acessar o Portal da BR Mania e fazer a distribuição das mesmas.
+
+   ●​ Utilize o menu superior, clique em Distribuição > Mapas (Distribuição).
+
+
+
+
+   ●​ Na tela de Publicaçãos Mapa (PDV), identifique o número da loja que
+      deseja realizar a distribuição das promoções.
+●​ Do lado esquerdo, clique em Ações > Definir.
+
+
+
+
+●​ Na tela de Definir Mapa (PDV), em Composição de Mapa > Aba
+   Promoções, selecione as promoções e arraste para o lado direito, sobre
+   a função exibida (para este exemplo utilizaremos a opção “Máximo
+   Desconto Combinado”).
+  ●​ Após selecionar todas as promoções, na parte superior da tela, em
+     Cabeçalho, clique em “Distribuir”.
+
+
+
+
+  ●​ A página será atualizada para a tela de Distribuição. Clique em
+     “Publicar” para ativar as promoções no Motor de Promoções da loja.
+
+
+
+
+ATENÇÃO! Após realização do processo apresentado acima, em alguns
+minutos as promoções já estarão disponíveis no PDV para utilização.
+●​ Para consultar as promoções ativadas para utilização no Motor de
+   Promoções, utilize novamente o menu superior, clique em Distribuição >
+   Mapas (Distribuição), filtre a loja e, em Ações, clique em “Resumo”.
+      1.1.​    APLICAÇÃO NO PDV
+        No PDV, quando selecionado para venda item que possua promoção
+relacionada, logo que o item for enviado para o lado direito da tela, o sistema
+notificará ao operador das promoções disponíveis para o item (a notificação
+será ocultada automaticamente).
+
+
+
+
+*Na imagem, foi sugerida a promoção Heineken Lata Leve 3 a R$ 5,29 cada.
+
+Caso o consumidor aceite participar de alguma das promoções sugeridas, o
+operador deve adicionar os demais itens da promoção à venda, para que, no
+fechamento do cupom, os descontos sejam aplicados.
+
+Os descontos serão aplicados após identificação da forma de pagamento, ao
+pressionar o último ENTER para finalização da venda (1).
+
+
+
+
+*Lançando 3 unidades do item o sistema recalculou o preço da venda (Antes R$ 6,90 / Agora
+R$ 5,29) de acordo com a o preço promocional informado pela BR via Motor de Promoções.
+ 2.​   PROMOÇÕES DE LÂMINA - MIX DE PRODUTOS
+      Para utilização das promoções do tipo Lâmina, a venda no PDV ocorrerá
+via MIX. Realize os seguintes passos para ativação.
+
+Em Cadastros > Mix de produtos, selecione o MIX desejado e utilize barra de
+espaço sobre o mesmo, ou clique no campo a esquerda da palavra MIX, para
+ativá-lo. O mesmo ficará destacado com o icone após ter sido marcado.
+
+Caso seja necessário ajustar o preço de venda do MIX, na coluna “Promo R$”,
+dê um duplo clique sobre o preço do item que compõe o MIX e altere-o.
+Após ter selecionado o MIX, utilize o botão (F4) - Salvar e exporte os dados
+para o PDV.
+
+
+
+
+OBS! As informações do MIX exibidas na lista são disponibilizadas pela BR
+Mania. Os produtos em vermelho são de itens não cadastrados no LBCGAS e
+precisam ser verificados.
+     2.1.​   MIX NO PDV
+      Após a sincronização dos dados no PDV, na tela de vendas, no campo
+“Código”, informe a palavra MIX ou digite Código do MIX/Embalagem,
+conforme catálogo dos combos enviados pela BR.
+
+Após selecionar o MIX, indique a quantidade de acordo os itens que compõem
+o MIX, usando os botões      e    . Por último, utilize o botão F4 - Confirmar.
+
+
+
+
+OBS! As quantidades dos itens devem ser selecionadas conforme definição de
+regra do MIX, por exemplo, na imagem acima, o MIX selecionado, permite 1
+item Lacta e 1 item Stick. Ou seja, será permitido selecionar uma unidade
+de um dos itens listados para cada grupo de produtos apresentado.
+
+Após confirmar, os itens do MIX serão lançados automaticamente no PDV para
+baixa do cupom, ambos com aplicação dos preços promocionais.
+

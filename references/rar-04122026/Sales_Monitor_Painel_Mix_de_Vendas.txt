@@ -1,0 +1,33 @@
+Sales Monitor – Painel para Visualização de Mix de Vendas
+     Está disponível no Sales Monitor o novo painel de visualização do Mix de
+Vendas.
+
+      Esse recurso permite comparar a performance de dois combustíveis entre
+os postos da rede, viabilizando uma análise mais eficiente e estratégica da
+composição das vendas por produto.
+
+      O objetivo do painel é oferecer uma ferramenta visual e dinâmica que
+apoie a tomada de decisões comerciais, facilitando a identificação de
+desequilíbrios, oportunidades de crescimento e tendências de consumo entre os
+combustíveis comercializados.
+
+     Disponível em: https://sales-monitor.lbc.app.br/, no menu lateral > Mix de
+Vendas.
+
+
+
+
+O painel permite:
+
+   •  Selecionar dois combustíveis para comparação direta;
+   • Filtrar o período de análise: Hoje, Ontem, Últimos 7 dias ou Últimos 30
+      dias;
+   • Buscar um posto específico;
+   • Exibir ou ocultar postos sem dados de venda para os combustíveis
+      selecionados;
+   • Personalizar as cores da comparação visual;
+   • Alternar a ordenação da tabela clicando nos cabeçalhos das colunas.
+   • Visualização em ambiente mobile.
+   Essa funcionalidade amplia a visibilidade da operação e apoia o
+acompanhamento de metas e estratégias de vendas nos postos da rede.
+

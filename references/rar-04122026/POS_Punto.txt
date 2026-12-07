@@ -1,0 +1,23 @@
+                                    LBC POS PUNTO
+       A partir da versão 49.14 Develop do LBCPDV está disponível a
+integração do LBC POS com a adquirente Punto, nos terminais N910. Além de
+aceitar pagamentos das principais bandeiras e do PIX, destaca-se a realização
+de transações Frota (TicketLog, Goodcard. etc.) para o pagamento de
+abastecimentos.
+
+
+
+
+A configuração do aplicativo é realizada no formato padrão, não há
+configurações exclusivas da integração.
+
+A utilização do aplicativo ocorre da mesma forma que nas demais adiquirentes.
+
+OBS! Atualmente a Punto não possui Loja de aplicativos, sendo necessário que
+os mesmos disponibilizem a atualização com a integração para os terminais do
+estabelecimento.1
+
+
+1
+    Versão do documento: NOV/2025
+

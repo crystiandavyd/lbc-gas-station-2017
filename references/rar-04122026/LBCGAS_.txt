@@ -1,0 +1,25 @@
+LBCGAS – SPED FISCAL – Escrituração das informações C197
+nos registros E110 e E116.
+  A partir da versão v10.01h Develop do LBCGAS, está disponível a escrituração
+do C197 nos registros E110 e E116.
+
+  O objetivo dessa implementação e ajustar a escrituração do arquivo de SPED
+Fiscal para escriturar o registro C197 com a apuração dos valores de ajuste de
+crédito e débito no registro E110 e E116.
+
+   •   O que é o registro E110: Este registro tem por objetivo informar os valores
+       relativos à apuração do ICMS referentes às operações próprias.
+
+   •   O que é o registro E116: Este registro tem o objetivo de discriminar os
+       pagamentos realizados ou a realizar, referentes à apuração do ICMS –
+       Operações Próprias do período.
+
+ Atualmente o registro C197 é preenchido manualmente em Movimentações >
+Entrada de notas > Aba de itens.
+
+
+
+
+  De acordo com o código de ajuste e tipo de operação informados no
+lançamento ele será escriturado no arquivo do SPED Fiscal.
+

@@ -1,0 +1,225 @@
+       MANUAL EXTERNO
+
+    LINHA DE PRODUÇÃO
+
+​
+​
+​
+​
+​
+​
+​
+​
+​
+
+
+
+
+           Versão 1.0.1
+            Julho/2025
+                                              SUMÁRIO
+1. INTRODUÇÃO.................................................................................................4
+2. PRÉ-REQUISITOS.......................................................................................... 4
+3. CONFIGURAÇÕES......................................................................................... 4
+4. PERFIL DE ACESSO...................................................................................... 6
+5. PROCESSO DE PRODUÇÃO.........................................................................7
+6. SAÍDA E ENTRADA DE MERCADORIAS....................................................12
+7. ORDEM DE PRODUÇÃO..............................................................................13
+                            CONTROLE DE VERSÃO
+
+Versão    Responsável         Data                      Atualizações
+
+1.0.0    Vitor Marum Cruz   17/07/2024   Criação do documento.
+
+1.0.1    Vitor Marum Cruz   15/07/2025   Novo parâmetro de configuração para definir
+                                         destinatário padrão no processo de produção.
+   1.​ INTRODUÇÃO
+​     Este manual foi desenvolvido com o objetivo de auxiliar na configuração
+e operação do processo de Linha de produção do sistema LBCGAS.
+
+​     A Linha de Produção foi desenvolvida para gerenciar a movimentação
+do estoque de insumos e produtos acabados por meio do processo de
+produção. Com a automatização das entradas e saídas de mercadorias o
+usuário ganha mais agilidade para criar ordens de produção, conforme a
+demanda do seu estabelecimento.
+
+   2.​ PRÉ-REQUISITOS
+​      Para a utilização da Linha de produção, devemos observar alguns
+pré-requisitos.
+
+          ●​ Módulo LBCGAS na última versão disponível (versão mínima
+             9.97e).
+          ●​ Cadastro de tipos de saída e entrada de mercadoria utilizados
+             para movimentação dos produtos.
+          ●​ Definição do perfil de acesso dos usuários.
+
+   3.​ CONFIGURAÇÕES
+​      Para utilizar a Linha de produção, acesse “Utilitários > Configurações >
+Movimentações > Linha de produção” e marque a opção “Habilitar controle de
+linha de produção”.
+​      Em “Tipo de saída utilizado para movimentação de insumos”, selecione
+o tipo cadastrado destinado às operações de baixa de insumos, este tipo não
+deve gerar contas a receber, seguindo a sugestão abaixo.
+
+
+
+
+      No campo “Tipo de entrada utilizado para movimentação de produtos
+acabados” selecione o tipo cadastrado utilizado para essa movimentação,
+lembrando que não deve ser utilizada a configuração de gerar contas a pagar
+conforme a sugestão de cadastro abaixo.
+
+
+
+
+      No campo “Cliente padrão”, é possível definir um destinatário padrão
+para as movimentações de entrada no processo de produção.
+
+
+
+
+DICA: Na configuração da Linha de produção, serão exibidos apenas tipos de
+movimentação que não geram financeiro pois a produção era realizar apenas a
+movimentação de estoques.
+   4.​ PERFIL DE ACESSO
+​      Por padrão, todo usuário do sistema pode utilizar os processos da Linha
+de produção. Para personalizar o acesso ao Processo de produção e Ordem
+de produção, acesse a opção “Cadastros > Usuários”. Selecione um usuário e
+clique em “Perfil de acesso”.
+
+               Definições de acesso ao Processo de produção
+
+
+
+
+               Definições de acesso para a Ordem de produção
+   5.​ PROCESSO DE PRODUÇÃO
+​      O Processo de produção é o conjunto de parâmetros necessários para
+transformar insumos em produtos acabados. Para criá-lo, acesse
+“Movimentações > Linha de produção > Processo de produção”.
+
+​     Na tela principal, será exibida a lista de produção com o histórico de
+todos os registros criados. Aqui os processos serão detalhados através das
+seguintes informações:
+
+
+
+
+   ●​ Número: Número do registro do processo de produção.
+   ●​ Data: Data de criação.
+   ●​ Ordem de produção: Ordem de produção que originou o processo de
+      produção.
+   ●​ Descrição: Descrição do processo de produção.
+   ●​ Responsável: Responsável pela criação.
+​     Para criar um novo Processo de produção, clique no botão “Novo”.
+
+
+
+
+​      No Processo de Produção, preencha o campo "Descrição" com uma
+descrição clara do processo de produção. Indique o usuário responsável pelo
+registro em "Responsável". Para "Data de Produção", use "Enter" para inserir a
+data atual ou digite a data manualmente. No campo "Cliente", informe o
+destinatário do produto acabado.
+
+​       Na sessão “Insumos” iremos informar os itens de quantidades que serão
+utilizados na produção do produto acabado. Para incluir um item, pressione
+“Insert”, selecione o tipo, informe o produto e informe a quantidade utilizada na
+produção.
+​     Na sessão “Produto acabado” vincule o produto que será o resultado da
+produção. Para isso, pressione “Insert”, informe o produto e informe a
+quantidade que será obtida com a quantidade de insumos informados.
+
+
+
+
+​     Após inserir todos os dados do Processo de produção, clique em
+"Salvar". Se esse processo estiver sendo registrado pela primeira vez com
+essa combinação de insumos e produto acabado, o sistema exibirá uma
+mensagem oferecendo a opção de criar uma "Ficha Técnica" a partir desse
+processo.
+
+
+
+
+​      A Ficha técnica é o conjunto das informações de insumo e produto
+acabado e suas respectivas quantidades, que pode ser utilizada como base
+para produções futuras ou uma Ordem de produção como veremos
+posteriormente.
+​     Após salvar uma ficha técnica, você pode acessar a lista de fichas
+cadastradas clicando no botão correspondente na tela de criação do processo
+de produção.
+
+
+
+
+Para imprimir uma ficha técnica, clique no ícone de impressora na tela principal
+do Processo de produção, selecione o tipo “Ficha técnica”, selecione a ficha
+pela descrição e clique em “Processar”
+​      Para imprimir um Processo de produção, clique no ícone de impressora
+na tela principal, selecione o tipo “Processo de produção”.
+
+
+
+
+Dica: Caso o usuário tenha criado um Processo de produção e posteriormente
+decidir transformá-lo em Ficha técnica, selecione-o e clique no botão “Criar
+ficha técnica a partir de um processo de produção”.
+   6.​ SAÍDA E ENTRADA DE MERCADORIAS
+​     Cada Processo de produção gerará uma movimentação de saída e
+entrada de mercadorias, utilizando as configurações da Linha de produção.
+
+
+
+
+​      Como estão vinculadas ao Processo de produção, se ele for excluído, o
+sistema permitirá que as saídas e entradas de mercadorias também sejam
+excluídas.
+   7.​ ORDEM DE PRODUÇÃO
+​      Através da Ordem de produção, podemos executar um Processo de
+Produção de acordo com a quantidade de produto acabado que se deseja
+produzir. Para sua utilização, é necessário utilizar fichas técnicas criadas
+anteriormente.
+
+​      Acessando “Movimentações > Linha de produção > Ordem de produção”
+será exibido a tela principal onde iremos visualizar a listagem de ordens
+criadas, detalhadas por número de ordem, data de criação, descrição e
+responsável.
+
+
+
+
+​       Cada Ordem de produção gera um Processo de produção e
+consequentemente as movimentações de saída de insumos e entrada do
+produto acabado. Para criar um lançamento clique no botão “Nova” ou utilize a
+tecla “Insert”.
+​      Assim como no Processo de produção, preencha o campo "Descrição"
+com a melhor descrição para a Ordem. No campo "Responsável", indique o
+usuário. Para "Data de Produção", pressione "Enter" para inserir a data atual
+ou informe manualmente o dia em que a produção ocorreu. No campo
+"Cliente", inclua o destinatário da movimentação de entrada de mercadoria.
+
+
+
+
+​     Na sessão “Ficha técnica”, pressione “Enter” para selecionar a ficha que
+será produzida e no campo “ Quantidade a produzir” informe o valor que servirá
+como multiplicador das quantidades de insumos e produtos acabados.
+
+
+
+
+DICA: Utilize o campo observações para incluir instruções e detalhes da Ordem
+de produção que serão impressos e encaminhados ao setor responsável.
+​     Ao finalizar o registro da Ordem de Produção, é possível verificar o
+processo de produção criado através dela.
+
+                             Ordem de produção 1
+
+
+
+
+                           Processo de produção 2
+​      É possível imprimir uma Ordem de produção a partir da tela principal
+clicando no ícone de impressora no canto superior direito da tela.
+

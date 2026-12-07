@@ -1,0 +1,134 @@
+      MANUAL
+
+
+INTEGRAÇÃO SOUTAG
+
+
+
+
+       VERSÃO: 1.0.0
+
+      Setembro de 2023
+                            SUMÁRIO
+
+
+
+1. INTRODUÇÃO
+2. PRÉ-REQUISITOS
+3. CONFIGURAÇÃO
+4. PROCESSO DE UTILIZAÇÃO
+
+5. RELATÓRIO
+
+6. INFORMAÇÕES ADICIONAIS
+            Controle de versão
+Versão   Responsável   Data atualização   Alterações
+1.0.0    Yam Santana   04/09/2023         Criação do documento
+                               1. Introdução
+        Este documento descreve os procedimentos necessários para configurar
+e utilizar a integração com a Soutag.
+
+      A Soutag é um app disponível para usuários dos sistemas operacionais
+Android e iOS. Com essa solução, os clientes têm um atendimento mais ágil e a
+espera nas filas dos caixas é reduzida.
+
+                             2. Pré-requisitos
+      Para realizar esse processo é preciso que o estabelecimento contenha os
+seguintes requisitos.
+
+         ● Versão do LBCGAS superior a v.9.83l Develop;
+
+         ● Versão do LBCAUTOMAÇÃO superior a v.35.79 Develop;
+
+         ● Versão do LBCPDV superior a v.43.68 Develop
+
+         ● Token de identificação das bombas;
+
+         ● Instalar serviço GasMobile.
+                              3. Configuração
+       Para começar a utilizar a integração é necessário entrar em contato com
+o pessoal da Infohouse através do telefone (31) 3181-0079 ou e-mail
+weliton@infohousebh.com, solicitando o cadastro do posto na plataforma do
+Gasmobile, além da realização da instalação e configuração do serviço
+GasMobile no PDV.
+
+         Após realizado o passo acima, vamos habilitar a configuração na aba
+Utilitários > Configurações > Integrações > Soutag.
+
+      Após habilitar a configuração é preciso preencher dois campos:
+
+      1. Endereço do servidor (GasMobile service): Nessa campo vamos
+informar o IP da máquina onde o serviço do GasMobile está instalado seguido
+da porta TCP liberada no firewall. (Exemplo: 192.168.0.103:12346)
+
+        2. Chave API (apiKey): Nesse campos iremos preencher com a chave da
+API que gerada ao cadastrar o posto na plataforma da GasMobile. (Devemos
+solicitar esse cadastro através do e-mail email@email.com.br)
+
+
+
+
+      Após seguir os passos acima é necessário realizar a exportação de dados
+para o PDV.
+                        4. Processo de utilização.
+      A utilização da integração Soutag funciona através do aplicativo “HGF”,
+cujo app está disponível em todas as plataformas das adquirentes de cartões,
+com isso o app roda diretamente no SmartPOS do Cliente (Posto), sendo
+necessário baixar o app da Soutag, ativar o Terminal junto a Equipe de Suporte
+da HGF.
+
+       Além do Serviço Gasmobile, é instalado um serviço (Aplicação) da HGF
+no PDV, que via API consome os dados da Gasmobile que comunica via wifi com
+a máquina de cartão que o Posto usa para operacionalizar suas vendas via
+cartão, onde necessariamente, tem que existir uma conexão local tcp/ip entre
+SmartPos x PDV.
+
+      Todo esse processo citado acima é auxiliado pela Infohouse.
+
+       Com o aplicativo habilitado e operando no terminal o frentista tem a
+possibilidade de realizar o PRESET de acordo com o volume ou o valor que o
+cliente desejar.
+
+      Após finalizado o abastecimento, ele será exibido na tela de vendas do
+LBCPDV na coloração laranja e poderá ser finalizado como os demais
+abastecimentos.
+       Quando houver o símbolo “+” no final, significa que este abastecimento
+está com um cliente identificado.
+                               5. Relatório
+      No LBCGAS na aba de Relatórios temos a opção de gerar o
+“Abastecimentos via Soutag”. Esse relatório é gerado no formato de PDF e é
+possível realizar filtros de “Cliente“ e “Período”.
+
+
+
+
+  O objetivo do relatório é visualizar os abastecimentos que vieram da
+SOUTAG e fornece uma visão geral, oferecendo assim uma possibilidade de
+monitorar o desempenho da integração.
+                          6. Informações adicionais
+•   Caso um abastecimento Soutag esteja com cliente identificado a emissão de
+    cupom acontecerá de forma exclusiva, não é permitido incluir outros itens.
+    Também não é possível modificar o cliente, placa ou KM.
+•    Para abastecimentos que foram integrados sem cliente, estes podem ser
+    baixados junto com os demais itens, ficando a critério do operador.
+•   Não é permitido alterar o STATUS do abastecimento para recebido utilizando
+    “R”.
+•   Quando for realizado o pagamento via LBCPOS, será alterado para as cores
+    padrões do POS.
+•   A SOUTAG é responsável pelo cadastro de clientes, que é realizado de forma
+    manual em sua plataforma. O código do cliente nos é enviado no campo
+    idCliente. A busca do cliente é realizada com base neste código. Quando o
+    código não for válido, não realizaremos a identificação do cliente, para evitar
+    a associação de um cliente indesejado ao abastecimento.
+•   Após realizar o abastecimento via preset, a SOUTAG retornar o bico para o
+    preço original, que é o mesmo que enviamos na exportação. Inicialmente não
+    temos o controle sobre qual o preço a SOUTAG irá praticar em seus preset,
+    visualizamos o preço após ler o abastecimento na placa.
+•   Exportação do cadastro de vendedores, ocorrerá sempre que LBCPDV
+    recebe uma atualização de dados do LBCGAS.
+•   Exportação do cadastro de bicos com preço, será enviado em dois
+    momentos: Quando aberto o servidor de módulos, e quando alterado o preço
+    na bomba, ou estrutura do bico. (Importante destacar que o preço enviado é
+    o que está sendo praticado na bomba(PPL_COMUM))
+•   É possivel consultar a última exportação no servidor de módulos.
+

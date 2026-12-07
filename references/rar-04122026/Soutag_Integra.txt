@@ -1,0 +1,45 @@
+  SOUTAG - INTEGRAÇÃO DA MODALIDADE WALLET COM A
+         FORMA DE PAGAMENTO VALE CLIENTE
+       A partir das versões 10.15p Develop do LBCGAS e 47.54 do LBCPDV,
+os pagamentos realizados no aplicativo SOUTAG na modalidade Wallet
+(Carteira SOUTAG), serão automaticamente vinculados a forma de pagamento
+Vale Cliente no PDV.
+
+Para utilização é necessário que nas configurações da integração, em
+Utilitários > Configurações > Integrações > Soutag, seja configurado o cliente
+padrão para pagamentos via Carteira SOUTAG.
+    ●​ O cliente deve ser Padrão Correntista e estar habilitado para exportação
+         para o PDV.
+            ○​ O cliente identificado será faturado pelo estabelecimento para
+                acerto junto à SOUTAG.
+
+
+
+
+        Os abastecimentos realizados via SOUTAG e que tenham sido pagos
+pela Carteira SOUTAG (Wallet) serão exibidos no PDV com o símbolo “+”. Ao
+utilizar o “+” sobre o abastecimento, devem ser apresentados o cliente
+configurado no LBCGAS e a forma de pagamento Vale Cliente.
+Ao selecionar o abastecimento para baixa, a identificação do cliente será
+automática. Assim como a forma de pagamento, que também será preenchida
+de forma automática ao utilizar o F11 para fechamento do cupom.
+
+OBS! Os abastecimentos pagos via Carteira SOUTAG são baixados
+automaticamente se ativada a emissão automática da integração.
+
+     ❖​BLOQUEIO NA IDENTIFICAÇÃO DO CLIENTE PELO F10
+      A partir da versão 49.48 Develop do LBCPDV, foi implementado o
+bloqueio para que o cliente configurado, para identificação nos abastecimentos
+da Carteira Soutag (Wallet), não possa ser identificado manualmente no
+PDV, pelo F10. O objetivo é garantir que todo o consumo vinculado ao cliente
+tenha sido oriundo de pagamentos realizados pela carteira.
+
+Quando o cliente em questão for selecionado no PDV, será exibida a
+mensagem abaixo, informando ao operador do bloqueio na identificação.1
+
+
+
+
+1
+    Versão do documento: DEZ/2025
+

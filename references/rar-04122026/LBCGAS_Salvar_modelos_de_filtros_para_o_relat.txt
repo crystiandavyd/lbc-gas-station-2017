@@ -1,0 +1,30 @@
+     LBCGAS – SALVAR MODELOS DE FILTROS PARA O
+       RELATÓRIO DE APURAÇÃO DE RESULTADOS
+
+        A partir da versão 9.93i, foi adicionada a opção de salvar modelos de
+filtros no relatório Apuração de resultados.
+
+
+
+
+     A função dos botões permite ao usuário, selecionar filtros dos campos de
+Despesas (Impostos sobre venda, Investimentos), e itens a serem
+desconsiderados para a apuração de resultados (Combustíveis, Produtos
+Despesas e Receitas). A seguir iremos demostrar como utilizar cada uma das
+opções
+     Clicando em Salvar, será solicitado que seja definida um nome para o
+modelo seleção do filtro atual.
+
+
+
+
+       Além de definir um nome para o modelo, é possivel torna-lo público para
+outros usuários.
+         Para carregar o filtro de um modelo salvo anteriormente, clique no botão
+Abrir.
+
+
+
+
+         Na listagem exibida, selecione o modelo de filtros que deseja utilizar.
+

@@ -1,0 +1,14 @@
+ LBCGAS: ESCRITURAR NOTAS SEM DIREITO A CRÉDITO NO
+                  SPED PIS/COFINS
+       A partir da versão 10.17d Develop do LBCGAS, está disponível a
+possibilidade de escriturar notas que não possuem direito a crédito no Sped
+PIS/COFINS. O objetivo é escriturar as notas de entradas de mercadorias que
+tenham sido emitidas com o CST 70 - Operação de aquisição sem direito a
+crédito.
+
+Para ativação, acesse o menu de geração do Sped PIS/COFINS - EFD
+Contribuições, utilize o botão Configurações (localizado na parte inferior da
+tela) e marque a opção “Registro C100 - Escriturar SPED PIS/COFINS com
+notas que não possuem direito a crédito (CST 70 PIS/COFINS)”, retorne à
+tela anterior e realize a geração do arquivo EFD.
+

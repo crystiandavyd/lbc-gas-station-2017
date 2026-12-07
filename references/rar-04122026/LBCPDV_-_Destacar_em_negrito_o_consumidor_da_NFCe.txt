@@ -1,0 +1,18 @@
+          LBCPDV: DESTACAR EM NEGRITO O CONSUMIDOR
+                IDENTIFICADO NO CUPOM DA NFCe
+      A partir da versão 49.64 Develop do LBCPDV está disponível o
+destaque em negrito do consumidor identificado no cupom de NFCe (mod. 65).
+O objetivo é facilitar a visualização do consumidor identificado no cupom.
+
+
+
+
+OBS! O destaque em negrito não depende de ativação de configuração, é
+necessário apenas a atualização da versão.1
+
+
+
+
+1
+    Versão do documento: JAN/2026
+

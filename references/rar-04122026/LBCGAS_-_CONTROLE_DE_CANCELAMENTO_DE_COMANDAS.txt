@@ -1,0 +1,46 @@
+        CONTROLE DE CANCELAMENTO DE COMANDAS
+
+
+       A partir da versão 9.89c do LBCGAS, foi disponibilizado um o recurso para
+controle de cancelamento de comandas do PDV otimizando a emissão de NFe
+para esse tipo de movimentação. Nesta documentação iremos descrever os
+passos para utilizar a funcionalidade.
+
+      Pelo fechamento de caixa, acesse a opção Cancelamento/Comandas.
+Para otimizar a localização dos registros, incluímos no canto superior direito a
+opção de filtrar cancelamentos de acordo com o tipo selecionado no PDV.
+
+
+
+
+       Ao selecionar determinada comanda, são exibidos o motivo do
+cancelamento e os itens relacionados a ela. Para criar a movimentação de saída
+que dará origem a NFe de cancelamento da comanda, pressione a letra S para
+selecionar as comandas desejadas.
+        À medida que as comandas são selecionadas, o totalizador no canto
+inferior direito da tela irá indicar o valor total da movimentação. Após realizar a
+seleção, clique no botão “Criar saída de mercadoria” para prosseguir.
+      Na tela do assistente de saída de mercadoria das mesas e comandas,
+iremos selecionar os dados para criar a movimentação de saída.
+
+       No campo “Tipo de saída”, selecione uma saída de mercadoria do
+cadastro. Na listagem serão exibidas apenas as saídas que possuem a definição
+de “não processar estoques” e “não gerar contas a receber”. No campo
+cliente, selecione na listagem de cadastro o destinatário da NFe.
+
+       Informe a “data de saída” da mercadoria e em seguida selecione de
+deseja ou não “Registrar a venda dos produtos no caixa”. Esta última opção
+irá lançar os itens das comandas selecionadas, na aba de Venda de Produtos,
+gerando assim a falta no caixa.
+
+      Ao clicar no botão “Registrar”, o sistema irá confirmar a criação da saída
+de mercadoria retornando a numeração da mesma. A partir dela acesse a tela
+de emissão de NFe e realize a emissão da nota.
+
+
+
+
+       Conforme a seleção da opção de registra a venda de produtos no
+fechamento de caixa, os itens das comandas selecionadas serão registrados no
+final do procedimento.
+

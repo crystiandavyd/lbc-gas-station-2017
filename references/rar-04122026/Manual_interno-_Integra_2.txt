@@ -1,0 +1,220 @@
+  MANUAL INTERNO
+
+     INTEGRAÇÃO
+COM COFRE ELETRÔNICO
+      PROSEGUR
+                                                      SUMÁRIO
+
+
+
+1.     INTRODUÇÃO ...................................................................................................... 4
+     1.1     Objetivo .......................................................................................................... 4
+2.     PRÉ-REQUISITOS ................................................................................................ 4
+3.     IMPLANTAÇÃO .................................................................................................... 4
+     3.1     Habilitar a integração na API .......................................................................... 5
+     3.2     Atualizar versão LBCGAS e LBCPDV............................................................. 5
+4.     CONFIGURAÇÕES ............................................................................................... 5
+     4.1.    Manutenção de sangrias no PDV ................................................................... 7
+5.     PROCESSO DE UTILIZAÇÃO .............................................................................. 8
+     5.1     Registro de sangria......................................................................................... 8
+     5.2     Registro de sangria em contingência ............................................................ 10
+Controle de versão
+
+  Versão     Responsável   Data atualização               Alterações
+   1.0.0     Bruna Alves     24/08/2022       Criação do documento
+
+
+
+
+                            VERSÃO: 1.0.0
+
+                            Agosto de 2022
+                                1. INTRODUÇÃO
+
+        Este documento descreve os procedimentos necessários para configurar
+e utilizar a função de sangria automática integrada aos cofres Prosegur.
+
+
+       1.1 Objetivo
+
+       O objetivo dessa funcionalidade é possibilitar ao cliente registrar as
+sangrias no PDV, onde o sistema realizará a busca dos valores depositados no
+cofre eletrônico de forma automática proporcionando segurança nos registros.
+
+
+
+
+                              2. PRÉ-REQUISITOS
+
+      Para realizar os procedimentos de sangria automática integrada, é preciso
+que o estabelecimento contenha e atenda os seguintes requisitos.
+
+   •   O estabelecimento deverá possuir cofre eletrônico Prosegur;
+   •   Liberação do módulo junto a LBC Sistemas.
+   •   Versão do LBCGAS superior à v.9.73 Develop;
+   •   Versão do LBCPDV superior à v.41.51 Develop;
+
+          o Informações técnicas: Fluxo de solicitação externa:
+
+
+                ▪     O setor comercial LBC, deverá entrar em contato com a
+                      Prosegur repassando o CNPJ(s) do(s) cliente(s) e solicitar o
+                      ID(s) do(s) cofre(s) do cliente.
+
+                ▪     Após receber a identificação dos cofres o comercial deve
+                      solicitar a liberação do módulo junto ao ADM e encaminhar
+                      a solicitação de implantação;
+
+
+
+                               3. IMPLANTAÇÃO
+
+      Para concluir o processo de implantação deste módulo o técnico LBC
+deverá seguir os seguintes passos:
+      3.1 Habilitar a integração na API
+
+             O Técnico implantador deverá solicitar a ativação do cliente na
+      API e informar a Prosegur que o cliente está apto para utilizar a
+      integração;
+
+                ▪   A Prosegur enviará dados de testes com informações de
+                    depósitos realizados pelo cliente. O implantador deve
+                    validar as informações e retornar a Prosegur se houve
+                    sucesso.
+
+                ▪   Depois de estar validado a Prosegur enviará para a sua
+                    central na Espanha, habilitando em definitivo o envio de
+                    dados para nossa API.
+
+      3.2 Atualizar versão LBCGAS e LBCPDV
+
+             O técnico LBC, responsável pela implantação do módulo junto ao
+      cliente, deverá efetuar a atualização de versão do módulo LBCGAS e
+      LBCPDV de todos os postos ativos para integração.
+
+
+                           4. CONFIGURAÇÕES
+
+      Para começar a utilizar a função é necessário que as configurações de
+Coleta de valores estejam concluídas. Disponível em Utilitários> Configurações>
+Financeiro> Coleta de valores – Aba configurações Gerais.
+     Após realizar as configurações é necessário clicar na Aba “Registro
+Automático de Sangria”. Siga os passos abaixo:
+
+        O acesso as configurações, só é permitido através do usuário de
+   “manutenção”, sendo necessário intervenção do suporte LBC.
+
+
+
+
+     1. Marque a opção: “Ativar registro automático de sangrias”.
+
+     2. Informe a identificação do cofre (ID do equipamento) o número de
+        série
+     do cofre, esse dado será fornecido pela empresa de valores Prosegur.
+
+     3. Selecione o tipo de integração que será utilizado para comunicação:
+        Prosegur.
+
+     4. Para comunicar com o cofre da empresa de valores é necessário
+        informar Identificação do cliente e senha para conexão.
+
+         o A identificação e senha será fornecido pela LBC Sistemas.
+
+     5. Salve as configurações e exporte os dados para o LBCPDV.
+
+         o Informações técnicas: Neste momento o sistema irá comunicar
+           com a API LBC, para salvar as configurações credenciadas.
+   4.1.   Manutenção de sangrias no PDV
+
+       Introdução: Após realizar o processo de configuração de
+integração com cofre, ao realizar a primeira sangria no LBCPDV, o
+sistema buscará no cofre todos os depósitos realizados na data atual
+menos três dias.
+
+      Caso esses valores já tenham sido coletados, será possível realizar
+uma manutenção para eliminar esses registros, evitando duplicidade de
+informação.
+
+       Para realizar este processo basta acionar o sistema de sangria pela
+primeira vez será exibido também o botão “F3 Manutenção”.
+
+
+
+
+      1. Ao clicar nesta opção o sistema solicitará o usuário e senha do
+         responsável pela manutenção, em seguida exibirá uma nova
+         tela para que possam ser selecionados os depósitos que serão
+         excluídos na manutenção.
+             2. Clicando no botão “F4 – Excluir”, o sistema aplicará a exclusão
+                dos depósitos selecionados, deixando pendente apenas os
+                registros que desejar incluir no registro da sangria.
+
+                ▪   Atenção: Caso deseje desistir basta retornar a tela anterior
+                    descartando a manutenção.
+                ▪   Informações técnicas: Essa manutenção só poderá ser
+                    realizada nas seguintes situações:
+                       • Configuração inicial de comunicação com cofre
+                           eletrônico.
+                       • Reimplantação do sistema LBCPDV.
+
+
+                     5. PROCESSO DE UTILIZAÇÃO
+
+      5.1 Registro de sangria
+
+       Para registrar sangria no PDV o usuário deverá acionar a tecla “F7 Outros
+Lançamentos” e selecionar a opção “Sangria”. A opção fica disponível dentro
+da tela de vendas e na tela principal do PDV.
+
+
+
+
+      1. Ao selecionar a opção “1 Sangria”, o sistema vai acionar a
+         comunicação com o cofre através do número de série.
+2. Após estabelecer a comunicação com o cofre, o sistema fará a leitura
+   dos registros realizados no cofre nos últimos 3 dias.
+
+
+
+
+3. Caso não existam sangrias pendentes, ou não seja possível comunicar
+   com o cofre, será exibida a seguinte mensagem e não será permitido
+   realizar o lançamento da sangria manualmente no PDV, porém será
+   possível acessar a tela de sangrias já registradas para consultá-las.
+   o Lista de sangrias registradas:
+
+
+
+
+5.2 Registro de sangria em contingência
+
+       Essa opção permitir que o operador registre no LBCPDV sangrias
+em modo de contingência, recurso que pode ser utilizado em casos de
+falha de comunicação com o cofre inteligente por falta de conexão,
+necessidade de realizar o depósito da sangria direto na boca de lobo
+(quando as cédulas não estão sendo aceitas pelo cofre) e outros.
+       Configuração: Para utilizar esta funcionalidade no LBCPDV é
+preciso habilitar o recurso nas configurações do LBCGAS, disponível em
+LBCGAS > Utilitários > Configurações > Financeiro > Coleta de valores >
+Aba “Registro automático de sangrias” > Marque a opção “Permitir
+lançamento de sangria em contingência” > Salve.
+
+        Perfil de acesso: Defina os usuários que terão a permissão de
+“habilitar o lançamento de sangria em contingência no LBCPDV” no perfil
+de acesso do usuário > Salve as definições do perfil de acesso e exporte
+os dados para o LBCPDV.
+
+      Registro: Para registrar uma sangria em contingência o operador
+deverá seguir os seguintes passos:
+
+1. Tecle “F7 Outros lançamentos” > Selecione a opção “1 Sangria” >
+   Aguarde a comunicação com o cofre > Clique sobre o botão “Habilitar
+   CONTINGÊNCIA”.
+
+
+
+
+2. Após clicar no botão “Habilitar CONTINGÊNCIA”, informe o usuário e
+   senha responsável e efetue os registros das sangrias desejadas.
+

@@ -1,0 +1,29 @@
+    LBCPDV – ATUALIZAÇÃO DO LAYOUT COMPROVANTE
+              ADICIONAL DE NOTA A PRAZO
+
+
+       A partir da versão 43.01 do LBCPDV, realizamos uma atualização no
+layout do comprovante adicional da nota a prazo, permitindo assim aumentar e
+customizar o espaço do campo de assinatura do cliente.
+
+        Além do ajuste, foi removida a duplicidade de ocorrência do endereço do
+cliente, permitindo agora que o usuário possa selecionar o local de impressão
+dos dados adicionais. Por padrão os dados do cliente (Nome, CPF/CNPJ,
+endereço, placa) são impressos no cabeçalho do comprovante adicional,
+utilizando a configuração abaixo, os dados serão impressos após o campo de
+assinatura.
+
+
+
+
+Exemplo de impressão padrão.
+Exemplo com a configuração de impressão após o campo de assinatura.
+
+
+
+
+      É possível aumentar ainda mais o tamanho do campo utilizando a opção
+“acrescentar espaçamento no campo de assinatura” localizada na sessão
+Modulo de vendas – Clientes cadastrados do CONFIG. A partir do tamanho
+padrão (valor zero) é possível informar quantas linhas a mais deseja incluir.
+

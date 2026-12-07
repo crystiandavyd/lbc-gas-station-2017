@@ -1,0 +1,165 @@
+MANUAL DO USUÁRIO
+
+   BIOMETRIA
+
+
+
+
+       Versão 1.1.0
+     SETEMBRO/2026
+SUMÁRIO
+1. INTRODUÇÃO.................................................................................................4
+2. PRÉ-REQUISITOS.......................................................................................... 4
+3. CONFIGURAÇÃO........................................................................................... 4
+    3.1. LBCGAS.................................................................................................. 4
+    3.2. LBCPDV.................................................................................................. 5
+4. UTILIZAÇÃO................................................................................................... 6
+    4.1. LBCPDV.................................................................................................. 6
+       4.1.1. COLETA DE BIOMETRIA............................................................... 6
+       4.1.2. IDENTIFICAÇÃO DO CONSUMIDOR............................................ 7
+    4.2. LBCGAS.................................................................................................. 8
+       4.2.1. ANÁLISE DAS BIOMETRIAS COLETADAS................................... 8
+       4.2.2. VISUALIZAÇÃO DAS IDENTIFICAÇÕES BIOMÉTRICAS.............8
+       4.2.3. VINCULAÇÃO DO CPF/CNPJ E MATRICULA À BIOMETRIA.......9
+CONTROLE DE VERSÃO
+
+Versão   Responsável      Data                    Alterações
+
+ 1.0.0   Anderson José 05/02/2026 Criação do documento.
+
+                                    LBCGAS 10.45z > Possibilidade de coleta
+                                    da biometria no LBCGAS (Instalação
+                                    Local).
+ 1.1.0   Anderson José 30/09/2026
+                                    LBCGAS 10.51 e LBCPDV 51.96 >
+                                    Informar CPF e Matricula do associado
+                                    relacionado a biometria.
+    1.​    INTRODUÇÃO
+      O módulo Biometria possibilita a validação do consumidor, identificado
+no PDV, através da sua impressão digital. Permite também a coleta de novas
+impressões digitais e o gerenciamento dos cadastros com identificação
+biométrica cadastrada.
+
+        Este documento descreve os procedimentos necessários para configurar
+e utilizar o módulo Biometria.
+
+    2.​    PRÉ-REQUISITOS
+          Para utilização deste recurso é preciso verificar os requisitos abaixo:
+       ●​ Licença 5005 - Biometria;
+       ●​ Leitor biométrico compatível com o sistema LBC;
+       ●​ Versão mais recente do LBCGAS;
+       ●​ Versão 49.70 Develop do LBCPDV, ou superior1.
+
+    3.​    CONFIGURAÇÃO
+      Para utilização de leitores biométricos será preciso a realização de
+configurações no LBCGAS e no LBCPDV.
+
+          3.1.​    LBCGAS
+       No LBCGAS, em Utilitários > Configurações > Cadastros > Biometria,
+ative a opção de Habilitar coleta de identificações biométricas no PDV e
+configure uma senha para a coleta de novas biometrias a partir do LBCPDV.
+
+
+
+
+ATENÇÃO! A configuração de Coleta de biometria LBCGAS é destinada,
+exclusivamente, para instalações LOCAIS do LBCGAS, a partir da versão
+10.45z Develop. Selecione o modelo do leitor, conectado ao computador, para
+a coleta de biometrias pelo LBCGAS. Com exceção dos leitores SecuGem
+HU20-A e Hamster DX HFDU06R, selecione a opção “Padrão”.
+1
+    O leitor SecuGen HU20-A está disponível a partir da versão 49.59.
+Para os clientes com validação pela biometria no PDV, é preciso ter ativada a
+opção Consumos deste cliente devem ser validados com identificação
+biométrica, em Cadastros > Clientes > Aba 1. Dados cadastrais.
+
+
+
+
+     3.2.​   LBCPDV
+      No PDV, após ter sido sincronizados os dados, acesse o menu Utilitários
+> Configurações e selecione o modelo do leitor biométrico utilizado.
+
+
+
+
+OBS! Com exceção dos leitores SecuGem HU20-A e Hamster DX HFDU06R,
+deve ser selecionada a opção “Padrão”.
+    4.​   UTILIZAÇÃO
+
+          4.1.​ LBCPDV
+              4.1.1.​ COLETA DE BIOMETRIA
+       A coleta de biometrias é realizada a partir do PDV, em Opções
+adicionais (ALT+F11) > Biometria - Coleta de impressão digital do
+cliente/associado.
+
+
+
+
+Informe a senha configurada no LBCGAS, identifique o operador responsável
+pelo cadastro e o cliente que terá sua biometria coletada, informe o nome do
+associado da nova biometria, seu CPF/CNPJ e matricula2. Tecle F10 para
+acionamento do leitor e, ao final do processo, tecle F4 para registrar.
+
+
+
+
+Após o cadastro será preciso aprovar a biometria coletada no LBCGAS (4.2.1
+ANÁLISE DAS BIOMETRIAS COLETADAS), para que a mesma possa ser
+utilizada para identificação do consumidor na pista.
+
+2
+    Disponível a partir da versão 51.96 Develop do LBCPDV.
+         4.1.2.​   IDENTIFICAÇÃO DO CONSUMIDOR
+        Após aprovada a identificação biométrica no LBCGAS, e, tendo sido
+ativada a configuração de Consumos deste cliente devem ser validados
+com a identificação biométrica, o PDV solicitará a validação do consumidorr
+identificado no F10 a partir das biometrias associadas ao seu cadastro, logo
+que acionado o F4 - Registrar, para registro do mesmo.
+
+
+
+
+O PDV comunicará com o leitor biométrico para reconhecimento da biometria.
+     4.2.​ LBCGAS
+         4.2.1.​ ANÁLISE DAS BIOMETRIAS COLETADAS
+      As biometrias coletadas pelo PDV devem ser aprovadas no LBCGAS
+para utilização na pista. Acesse o menu Utilitários > Impressões digitais
+coletadas no PDV para verificar as impressões digitais pendentes de análise,
+observando a validade de 7 dias para sua listagem na tela.
+
+Aplique um duplo clique sobre a ação que deseja realizar, aprovando ou
+excluindo a informação da biometria. O acesso a esta tela pode ser limitado via
+Perfil de acesso > Utilitários.
+
+
+
+
+OBS! As identificações biométricas coletadas no PDV serão importadas para o
+LBCGAS para análise pela importação de caixa ou pela VPN LBC, neste último
+caso, ficará disponível na lista logo após sua coleta.
+
+          4.2.2.​   VISUALIZAÇÃO DAS IDENTIFICAÇÕES
+                    BIOMÉTRICAS
+​     As identificações biométricas aprovadas para utilização serão exibidas
+no cadastro do Cliente > Aba 6.Identificação biométrica.
+         4.2.3.​   VINCULAÇÃO DO CPF/CNPJ E MATRICULA À
+                   BIOMETRIA
+      A partir das versões 10.51 Develop do LBCGAS e 51.96 Develop do
+LBCPDV, poderá ser informado no cadasto da biometria o CPF/CNPJ e a
+Matricula do associado.
+
+O objetivo é possibilitar a identificação do associado responsável pela
+autorização do consumo pela Biometria.
+
+
+
+
+Estes novos campos também estão disponíveis no PDV, para preenchimento
+no ato da coleta da biometria, conforme apresentado no item COLETA DE
+BIOMETRIA.
+
+Quando informadas, estas identificações serão apresentadas nos Dados
+adicionais do cupom fiscal de NFe/NFCe e no relatório de Débitos Detalhados
+por Placa em Excel.
+

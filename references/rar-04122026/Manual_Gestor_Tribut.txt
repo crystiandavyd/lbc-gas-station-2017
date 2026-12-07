@@ -1,0 +1,180 @@
+          MANUAL
+
+
+INTEGRAÇÃO GESTÃO TRIBUTÁRIO
+
+
+
+
+           VERSÃO: 1.0.0
+
+           Agosto de 2024
+                        SUMÁRIO
+
+
+
+1. INTRODUÇÃO
+2. PRÉ-REQUISITOS
+3. CONFIGURAÇÃO
+4. PROCESSO DE UTILIZAÇÃO
+
+5. OBSERVAÇÕES
+                            Controle de versão
+Versão   Responsável   Data atualização   Alterações
+
+1.0.0    Yam Santana   22/08/2024         Criação do documento
+                                 1. Introdução
+       Esta documentação detalha os passos necessários para ativar e
+configurar essa integração, além de orientar sobre o gerenciamento de acessos
+e a utilização do menu específico para consultas e sincronizações com a
+empresa iMendes.
+
+       O objetivo é proporcionar uma ferramenta eficiente e segura para a gestão
+tributária, minimizando erros e otimizando o tempo gasto em processos fiscais.
+
+                               2. Pré-requisitos
+      Para realizar esse processo é preciso que o estabelecimento contenha os
+seguintes requisitos.
+
+          ● Licença de uso 5945 – Gestor Tributário;
+          ● Versão do LBCGAS superior a v.10.09c Develop.
+                               3. Configuração
+No LBCGAS, ativamos a integração com o Gestor tributário através do menu
+Utilitários > Configurações > Integrações > Gestor Tributário.
+
+
+
+
+      Após confirmar que a integração está ativa, é necessário definir um CFOP
+de Entrada e Saída para realizar as consultas de acordo com o tipo de
+movimentação. A partir da classificação tributária do produto, o CFOP retornado
+será correspondente ao tipo de operação.
+        Além disso, é possível definir a quantidade de produtos a serem
+consultados por requisição. Caso nenhum valor seja especificado, o sistema
+utilizará o padrão de 300 produtos por requisição.
+
+
+
+
+Obs.: Essa configuração só pode ser acessada com a senha de manutenção do
+suporte técnico. Se houver a necessidade de alteração, por favor, entre em
+contato com o suporte.
+       Para o correto funcionamento da integração, é necessário configurar o
+regime tributário. Essa configuração está disponível em Utilitários >
+Configurações > Sistemas > Regime Tributário, onde você deve selecionar
+entre Lucro Real ou Lucro Presumido.
+       Também é preciso definir o regime tributário na configuração da Nota
+Fiscal Eletrônica. Esta opção está disponível em Utilitários > Configurações >
+Nota Fiscal Eletrônica > NFe - Configuração, onde deve-se selecionar entre
+as opções: Simples Nacional, Simples Nacional (Excesso de Sublimite de
+Receita Bruta) ou Regime Normal.
+     Por fim, é possível gerenciar o acesso dos usuários ao Gestor Tributário
+em Cadastros > Usuários > Perfil de Acesso > Fiscal > Gestor Tributário.
+
+      Nesta tela, você pode restringir o acesso dos usuários, bloqueando a
+possibilidade de consultar produtos, consultar itens não finalizados e sincronizar
+com o cadastro de produtos.
+                            4. Processo de utilização
+       Após ativar o módulo, o usuário tem duas opções para realizar a consulta:
+ a primeira é durante o processo de cadastro de um novo produto, e a segunda é
+ por meio da tela de Gestor Tributário.
+
+I.      Consultando os dados tributários de um novo cadastro de
+        produto
+
+      Na aba Cadastros > Produtos, agora na lateral esquerda da tela temos
+ um novo botão com a função “Consultar tributos”.
+
+           Para que seja feita a busca dos dados tributários é necessário que o
+     usuário informe a descrição e o código de vendas (EAN).
+       Após o envio da consulta, se o produto for encontrado no cadastro do
+gestor tributário, serão retornados todos os dados tributários, incluindo: CST.E,
+CST.S, CFOP.E, CFOP.S, NCM, ANP, CEST, Alíquota ICMS, Base de Cálculo
+ICMS, Alíquota ICMS ST, Base de Cálculo ICMS ST, Alíquota IPI, CST.E PIS,
+CST.S PIS, Alíquota PIS, CST.E COFINS, CST.S COFINS, Alíquota COFINS,
+Alíquota ICMS Efetivo, Base de Cálculo ICMS Efetivo, Código de Benefício
+Fiscal, Isento.
+        Quando não for possível o retorno imediato dos dados do produto, o
+usuário deve refazer a consulta posteriormente na tela do Gestor Tributário
+utilizando a opção “Consultar produtos não finalizados”.
+
+
+
+
+Obs.: Para os produtos não encontrados na base de dados, com o status “Não
+finalizado”, o usuário deve consultá-los novamente na tela do Gestor Tributário.
+Esse acompanhamento é necessário, pois os dados tributários são enviados à
+medida que o time de análise de tributos da iMendes revisa o cadastro.
+II.   Gestor tributário
+
+      Na aba Fiscal > Gestor Tributário, é possível visualizar todos os
+      produtos cadastrados. Nesta tela, podemos ver:
+
+      •   Coluna Seleção: Permite selecionar itens da listagem para serem
+          consultados.
+      •   Descrição: Descrição do produto conforme consta no cadastro.
+      •   Código de Venda: Código de venda do produto conforme no cadastro.
+      •   Última Consulta: Data e hora do retorno da consulta.
+      •   Última Sincronização: Data e hora da última sincronização dos dados
+          com LBCGAS.
+      •   Status: Situação do produto após a consulta:
+              o Finalizado: Quando os dados da consulta foram retornados
+                pelo gestor tributário.
+              o Sincronizado: Após sincronizar os dados com o cadastro no
+                LBCGAS.
+              o Pendente: Produto ainda não consultado na base de dados do
+                gestor tributário.
+              o Não Finalizado: Consulta ainda não obteve resposta.
+              o Devolvido: Produto não finalizado devido a descrição
+                incompleta.
+Na parte inferior da tela, temos os seguintes botões:
+
+•   Consultar Produtos Selecionados: Realiza a consulta com base nos
+    dados do produto e no perfil de consulta da empresa. Para selecionar
+    os produtos desejados, basta clicar com a barra de espaço ou usar os
+    comandos "CTRL + T" para marcar todos ou "CTRL + D" para
+    desmarcar todos.
+      •   Consultar Produtos Não Finalizados: Refaz a consulta dos produtos
+          que estão com o status de "Não Finalizados".
+
+
+
+
+      Obs.: Com a opção "Consultar Produtos Não Finalizados", não é
+necessário selecionar os produtos, pois o sistema realizará uma nova consulta
+automaticamente para todos os itens que estiverem com esse status.
+•   Sincronizar Dados com Cadastro de Produtos: Este botão acessa
+    a tela de conciliação dos dados retornados pelo gestor tributário com
+    o cadastro de produtos, onde serão exibidos todos os produtos com o
+    status de "Finalizado".
+      Na tela de conciliação, será exibida a lista de produtos retornados,
+juntamente com os respectivos campos fiscais do cadastro de produtos no
+LBCGAS. Os dados apresentados são referentes o retorno do gestor tributário.
+
+      Campos destacados em verde indicam que os dados retornados
+correspondem às informações cadastradas no produto. Já os campos em
+vermelho sinalizam divergências entre o valor retornado e o original.
+
+     Ao posicionar o mouse sobre o campo, é possível visualizar uma
+comparação mostrando a informação original no cadastro do produto.
+       Após conferir os dados, clique no botão “Sincronizar Produtos
+Selecionados”. Em seguida, será exibida uma lista com os campos fiscais
+disponíveis para atualização. Selecione pelo menos um campo e clique em
+“Processar” para que o LBCGAS atualize os dados tributários dos produtos
+selecionados.
+
+
+
+
+                              5. Observações
+   •   Todos os dados tributários exibidos na sincronização foram fornecidos
+       pela iMendes. Se o usuário tiver alguma dúvida sobre as informações
+       apresentadas, deve entrar em contato diretamente com a iMendes.
+
+   •   Aplicamos a mesma regra de atualização dos campos quando o registro
+       do produto está em REDE, incluindo o controle de replicação das
+       informações tributárias entre estados, se essa opção estiver ativada.
+
+   •   No cadastro do produto, é possível visualizar o log das modificações
+       realizadas durante a sincronização.
+

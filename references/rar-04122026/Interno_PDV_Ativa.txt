@@ -1,0 +1,30 @@
+      LBCPDV: ATIVAÇÃO DA CONTINGÊNCIA DE NFE E NFCE
+                     SEPARADAMENTE
+       A partir das versões 10.53u Develop do LBCGAS e 53.35 Develop do
+LBCPDV, está disponível a ativação da contingência, para emissão e cupons
+no PDV, de acordo com o modelo de documento que esteja apresentando
+indisponibilidade da SEFAZ (NFe mod. 55 / NFCe mod. 65). Este recurso está
+disponivel tanto para as ativações manuais quanto automáticas.
+
+No Server do PDV, na ativação manual, será possível escolher entre o tipo de
+documento para o qual a contingência deve ser ativada: NFCe , NFe ou NFe/
+NFCE (para ambos os modelos).
+
+
+
+
+Após ativação, o Server exibirá a informação de Contingência NFCe: ATIVO
+e/ou Contingência NFe: Ativo, conforme o modelo de documento
+selecionado.
+
+
+
+
+ATENÇÃO! Observar o tempo máximo de validade da contingência manual,
+atualmente de 60 minutos, para ambos os modelos.1
+
+
+
+1
+    Versão do documento: NOV/2026
+

@@ -1,0 +1,210 @@
+        MANUAL INTERNO
+
+
+IMPRESSÃO DE ETIQUETAS PARA
+         GÔNDOLA
+
+
+
+
+             Versão 1.0.0
+           SETEMBRO/2025
+SUMÁRIO
+1. INTRODUÇÃO.................................................................................................4
+2. PRÉ-REQUISITOS.......................................................................................... 4
+3. CONFIGURAÇÃO........................................................................................... 4
+4. UTILIZAÇÃO................................................................................................... 5
+5. MODELOS DE ETIQUETA E IMPRESSÃO.................................................... 6
+6. LBCDrop......................................................................................................... 8
+    6.1. Instalação................................................................................................ 8
+    6.2. Impressão................................................................................................8
+7. ERROS CONHECIDOS.............................................................................................11
+    7.1. Etiquetas enviadas mas sem impressão.......................................................... 11
+    7.2. Etiqueta cortada ou deixando etiquetas em branco (Zebra GC420T).............. 11
+8. LINKS ÚTEIS.................................................................................................12
+CONTROLE DE VERSÃO
+
+Versão   Responsável      Data                  Alterações
+
+ 1.0.0   Anderson José 29/09/2025 Criação do documento.
+ 1.​   INTRODUÇÃO
+        Este documento descreve os procedimentos necessários para configurar
+e realizar a impressão de etiquetas para gôndolas no LBCGAS, com
+identificação do produto, preço de venda e código de barras.
+
+ 2.​   PRÉ-REQUISITOS
+      Para realizar esse processo é preciso que o estabelecimento atenda aos
+seguintes requisitos:
+   ●​ Impressora de etiquetas para gôndola compatível com o sistema.
+   ●​ Versão 10.17d Develop do LBCGAS ou superior.
+   ●​ LBCDrop (para estabelecimentos que utilizam o Portal LBC).
+
+ 3.​   CONFIGURAÇÃO
+      Para configuração, acesse o menu Utilitários > Configurações >
+Cadastros > Produtos > Impressora de etiqueta, informando o nome da
+impressora conectada no computador.
+ 4.​   UTILIZAÇÃO
+
+       Após identificar a impressora acesse a opção “Etiquetas de
+identificação do produto e preço para gôndola”, disponível em Cadastros >
+Produtos > Imprimir (ALT+I).
+
+
+
+
+Identifique o produto ou grupo de produtos para impressão (1), selecione o
+modelo da etiqueta (2), com base nos layouts apresentados, e selecione as
+dimensões e o modelo da impressão (3). Por último, utilize o botão “Avançar” e
+selecione os produtos que devem ter a etiqueta impressa.
+ 5.​   MODELOS DE ETIQUETA E IMPRESSÃO
+      Atualmente estão disponíveis os seguintes modelos de impressão,
+conforme o modelo da etiqueta selecionado:
+
+   ●​ Modelo de etiqueta 1
+
+          ○​ Modelo de impressão > PDF
+
+
+
+
+          ○​ Modelo de impressão > Pimaco A4355
+
+
+
+
+       OBS: Solicita informar a posição inicial para listagem das etiquetas.
+
+
+
+
+   ●​ Modelo de etiqueta 2
+
+          ○​ Modelo de impressão > Elgin L42 e Elgin L42 Pro
+
+                            Imagem não disponível.
+
+       OBS: Possibilita informar o número de cópias que serão impressas.
+●​ Modelo de etiqueta 3
+
+      ○​ Modelo de impressão > Zebra GC420T e TLP 2844
+
+                        Imagem não disponível.
+
+   OBS: Possibilita informar o número de cópias que serão impressas.
+
+
+
+
+      ○​ Modelo de impressão > Pimaco A4355
+
+
+
+
+   OBS: Solicita informar a posição inicial para listagem das etiquetas.
+
+
+
+
+      ○​ Modelo de impressão > Elgin L42
+
+                        Imagem não disponível.
+
+   OBS: Possibilita informar o número de cópias que serão impressas.
+ 6.​   LBCDrop
+
+       Para estabelecimentos que utilizam o LBCGAS através do Portal LBC
+será necessária a utilização do aplicativo LBCDrop. Além dos passos já
+descritos ao longo deste manual, será preciso a instalação e configuração do
+aplicativo.
+
+       6.1.​   Instalação
+       Realize o download do aplicativo, disponível neste link, crie um diretório
+para instalação no computador em que a impressora está conectada e extraia
+os arquivos do pacote. Envie o atalho do lbcdrop-device.exe para área de
+trabalho.
+
+
+
+
+OBS: Todos os arquivos baixados devem ser extraídos e mantidos no diretório.
+
+       6.2.​   Impressão
+
+       Observe os passos abaixo para realizar a impressão das etiquetas:
+
+   ●​ Iniciar o LBC-Drop Device App
+Este aplicativo será responsável por gerar o código de conexão do
+dispositivo, que será utilizado durante o processo de impressão.
+   ●​ No LBCGAS, selecione os produtos que deseja imprimir e conclua o
+      processo, conforme descrito no item 4. UTILIZAÇÃO.
+
+   ●​ Configurar o dispositivo de impressão
+Concluída a operação no LBCGAS o aplicativo LBC-Drop User App será
+aberto automaticamente.
+
+ATENÇÃO! Na primeira utilização do aplicativo LBC-Drop User App, será
+necessário cadastrar o dispositivo, informando o código de conexão gerado
+pelo LBC-Drop Device App.
+
+Selecione o dispositivo que deve ser utilizado e clique em "Prosseguir com
+dispositivo selecionado".
+
+
+
+
+   ●​ Finalizar a impressão
+Após clicar no botão "Prosseguir com dispositivo selecionado", uma mensagem
+será exibida informando que os dados foram enviados com sucesso.
+No aplicativo LBC-Drop Device App, selecione a opção "Executar tarefa" para
+enviar os dados para impressora.
+
+
+
+
+ATENÇÃO! Para automatizar o processo, ative a opção "Executar
+automaticamente tarefas recebidas", permitindo que os dados sejam
+processados assim que forem recebidos, sem a necessidade de acionamento
+manual.
+OBS: Nas próximas utilizações, basta iniciar o LBC-Drop Device App, realizar o
+processo de impressão de etiquetas no LBCGAS, após aparecer o LBC-Drop
+User, selecionar o dispositivo cadastrado na lista e seguir com a impressão,
+sem a necessidade de um novo cadastro. O dispositivo receberá
+automaticamente o pacote de impressão e concluirá o processo.
+
+ 7.​   ERROS CONHECIDOS
+      Nas situações em que forem identificados erros relacionados a
+impressão, será preciso analisar caso a caso, porém existem informações que
+podem ajudar na análise.
+
+OBS: Para análise de possíveis problemas verificar os logs do diretório
+C:\LBC\LOG\GAS\LBCDrop\.
+
+       7.1.​   Etiquetas enviadas mas sem impressão
+
+   ●​ Problema identificado após trocar a impressora de computador.
+
+
+
+   ●​ Observada a necessidade de nomear o dispositivo (impressora) com
+      nome padrão do dispositivo (assim como exibido nos Modelos de
+      impressão).
+
+       7.2.​   Etiqueta cortada ou deixando etiquetas em branco
+               (Zebra GC420T)
+   ●​ Problema verificado quando ocorreu reinstalação da impressora.
+
+
+
+
+   ●​ Verificar dimensões da etiqueta e calibragem do equipamento,
+      recomenda-se auxílio do TI.
+8.​   LINKS ÚTEIS
+  ●​ [Wordpress] Impressão de etiqueta para gôndolas.
+  ●​ [Wordpress] Integração com impressora Zebra GC420T.
+  ●​ [Wordpress] Geração de etiquetas para gôndolas no formato Pimaco
+     A4355.
+  ●​ [Wordpress] Integração para impressão de etiqueta para impressora
+     Zebra modelo ZEBRAGC420T.
+  ●​ https://www.zebra.com/content/dam/support-dam/pt_br/documentation/u
+     nrestricted/guide/product/gc420t-ug-pt.pdf
+

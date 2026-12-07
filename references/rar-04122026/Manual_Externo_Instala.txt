@@ -1,0 +1,38 @@
+SALES MONITOR - INSTALAÇÃO EM DISPOSITIVOS ANDROID
+                       E IOS
+      Este manual tem como objetivo auxiliar na instalação do Sales Monitor
+para dispositivos Android e IOS para facilitar e agilizar o acesso a plataforma
+através de células e tablets.
+
+Android
+
+        Acessando o Sales Monitor no navegador Google Chrome, localize na
+parte superior da tela o ícone e em seguida clique na opção “Adicionar à tela
+inicial”.
+
+
+
+
+Na tela a seguir, confirme o nome do aplicativo que
+será adicionado clicando no botão adicionar.
+      Seguindo as instruções do dispositivo, posicione o ícone no local
+desejado ou clique em adicionar para que seja adicionado na tela inicial.
+
+
+
+
+      Ao finalizar o processo, o aplicativo estará instalado em seu dispositivo e
+pode ser acessado através do ícone conforme é mostrado na imagem a seguir.
+IOS
+
+        Acessando o Sales Monitor no navegador Safari, localize na parte
+inferior da tela o ícone e em seguida a opção “Adicionar à Tela início”.
+
+
+
+
+Na tela a seguir, confirme o nome do aplicativo que será adicionado clicando
+no botão adicionar.
+      Ao finalizar o processo, o aplicativo estará instalado em seu dispositivo e
+pode ser acessado através do ícone conforme é mostrado na imagem a seguir.
+

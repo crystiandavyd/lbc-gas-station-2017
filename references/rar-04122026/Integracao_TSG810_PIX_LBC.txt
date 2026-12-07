@@ -1,0 +1,42 @@
+Integração com o Terminal TSG810
+O que é o TSG810?
+
+      O TSG810 é um terminal inteligente desenvolvido para oferecer a experiência do LBC
+POS com foco total no uso do PIX LBC.
+
+        Disponível a partir da versão 47.67 do LBCPDV, o TSG810 proporciona mobilidade,
+agilidade e segurança no atendimento.
+
+Funcionalidades do LBC POS no TSG810
+
+        O TSG810 contempla todas as funcionalidades operacionais e de segurança já
+conhecidas do LBC POS, com exceção do pagamento com cartões de crédito e débito e
+carteiras digitais.
+
+Entre os principais recursos disponíveis no terminal:
+
+    •   Integração total com o sistema do PDV
+    •   Identificação de clientes avulsos
+    •   Preset com PIX LBC
+    •   Impressão de cupom
+    •   Relatórios operacionais direto no equipamento
+    •   Identificação automática de bandeiras
+    •   Sistema antifraude
+    •   Fluxo inteligente na pista
+    •   Eliminação de erros de digitação
+
+Formas de pagamento aceitas
+
+    •   PIX LBC
+    •   Dinheiro
+    •   Vale-cliente
+    •   99 ABASTECE
+
+Benefícios comerciais
+
+    •   Redução de custos: Aluguel do equipamento é mais em conta
+    •   Mais autonomia para os frentistas: atendimento direto no terminal
+    •   Velocidade nas transações: ideal para pista com alta fluxo
+    •   Controle e segurança operacional: relatórios e rastreabilidade de todas as
+        movimentações
+

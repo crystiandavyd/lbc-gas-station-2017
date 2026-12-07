@@ -1,0 +1,14 @@
+     LBCGAS – PROCESSAR PEDIDOS DE COMPRA NO
+        RELATÓRIO DE SUGESTÃO DE COMPRAS
+
+       A partir da versão 9.95o do LBCGAS, incluímos um novo filtro no relatório
+de Sugestão de Compras de Produtos e Combustíveis. Este filtro tem como
+objetivo processar os pedidos de compras em aberto, deduzindo a quantidade
+do valor de reposição.
+
+
+
+
+      O filtro irá processar todos os pedidos com status APROVADO e que
+estejam com a entregar PENDENTE (sem nota fiscal de entrada).
+

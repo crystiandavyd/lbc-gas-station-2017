@@ -1,0 +1,48 @@
+  LBCGAS - MELHORIAS NA CONFIGURAÇÃO DE IMPORTAR
+      AUTOMATICAMENTE INFORMAÇÕES DO XML
+       A partir da versão 10.15a Develop do LBCGAS, foi implementada
+definição de Perfil de acesso para permitir que usuários específicos realizem
+alterações nos dados importados automaticamente do XML da nota de
+entrada. Houve ainda alteração na configuração, para que a importação
+automática dessas informações possa ser realizada também a partir da
+importação do XML na tela de Entrada de notas. O objetivo é agilizar o
+processo de entrada de notas, tornando-o mais automatizado.
+
+Para utilização, acesse o menu Utilitários > Configurações > Movimentações >
+Entrada de notas > Aba “Importação de XML” e marque a opção de “Importar
+automaticamente as seguintes informações do XML “itens relacionados,
+parcelas de pagamento, transportadora”, permitindo edição apenas da
+data de recebimento na aba “1.Dados da nota”.”.
+
+
+
+
+Com a configuração ativada, tanto na importação de XML pela Manifestação
+do destinatário quanto pela seleção do arquivo através da opção de “Nota
+fiscal eletrônica (MOD.55) - XML”, disponível em Movimentações > Entrada
+de notas > (F7) Importar entradas (NFe, pedidos, transferências).”, os dados da
+nota serão preenchidos de forma automática.
+
+OBS: Caso o item lido do XML ainda não esteja referenciado ao cadastro do
+sistema, será apresentada a tela para que seja selecionado o
+produto/combustível correspondente ao mesmo. Essa tela será apresentada
+apenas neste caso, nas próximas importações o vínculo será automático.
+       Conforme consta na descrição da configuração, quando habilitada, será
+permitido editar apenas a data de recebimento da nota. Porém, nas definições
+de acesso, agora há a possibilidade de autorizar a edição de outras
+informações obtidas de forma automática do XML.
+
+Em Cadastros > Usuários > Perfil de acesso > Movimentações > Entrada de
+notas, marque a opção “Durante importação via XML, permitir edição dos
+itens lançados AUTOMATICAMENTE na aba “2. Valores e itens
+relacionados”, e na aba “3. Observações e pagamento” , as condições de
+pagamento e despesas e receitas.”
+
+
+
+
+Ao ser habilitada, o usuário autorizado poderá, além da data de recebimento da
+nota, editar as informações da aba de lançamento dos itens e, na aba de
+pagamento, editar as condições de pagamento e realizar o lançamento de
+despesas e receitas.
+

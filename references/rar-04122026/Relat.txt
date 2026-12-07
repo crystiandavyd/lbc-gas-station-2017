@@ -1,0 +1,26 @@
+    LBCGAS: RELATÓRIO DE MIX DE VENDAS - IDENTIFICAÇÃO
+          DO VENDEDOR PELO CÓDIGO DE USUÁRIO
+       A partir da versão 10.53r Develop do LBCGAS, está disponivel a
+possibilidade de identificar o vendedor pelo seu Código de usuário no relatório
+de Mix de vendas. O objetivo é limitar a exposição dos dados de produtividade
+dos funcionários, de modo que possam identificar somente as informações
+relacionadas ao seu código.
+
+Para utilização deste recurso, no LBCGAS, acesse o menu Utilitários >
+Configurações > Relatórios > Análise de abastecimentos/produtos e marque a
+opção Exibir código do vendedor ao invés do nome.
+
+
+
+
+Após habilitada, ao gerar o relatório do tipo Mix de vendas, em Relatórios >
+Análise de abastecimentos/produtos - LBCPista/PDV > Análise de
+abastecimentos/produtos, será apresentado o código na coluna Funcionário.
+
+
+
+
+                   OBS! A ordenação do relatório não foi alterada.1
+1
+    Versão do documento: NOV/2026
+

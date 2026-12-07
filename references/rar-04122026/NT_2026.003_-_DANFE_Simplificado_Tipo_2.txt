@@ -1,0 +1,49 @@
+     LBCPDV: NT 2026.003 - DANFE SIMPLIFICADO TIPO 2
+          NOVO MODELO DE IMPRESSÃO DA NFE
+     A partir das versões 10.53u Develop do LBCGAS e 53.35 Develop do
+LBCPDV, está disponível a possibilidade de impressão da NFe no formato
+DANFE Simplificado Tipo 2, em atendimento a NT 2026.003 já em produção.
+
+Conforme citado na Nota Técnica “(...) Esse documento poderá ser utilizado
+pelo contribuinte que optar, ou necessitar, emitir uma NF-e modelo 55 em
+operações que, em regra, seriam acobertadas por NFC-e. (...)”. A mesma NT
+também obriga que este modelo de impressão seja utilizado em emissões
+de NFe (mod. 55) em contingência.
+
+No PDV, no momento da baixa do cupom fiscal, para emissões de NFe, o
+operador poderá selecionar o modelo Simplificado (utilizando o atalho F12)
+para que a nota seja impressa neste novo formato.
+
+
+
+
+OBS! Caso a contingência esteja ativada para NFe, o modelo será
+selecionado internamente, ou seja, independente do que estiver selecionado, a
+impressão ocorrerá no formato simplificado, em duas vias e destacando a
+informação Emitida em contingência, assim como ocorre para a NFCe.
+
+O documento impresso é semelhante ao cupom de NFCe, porém, é possível
+identificá-lo claramente pelo título apresentado logo após a identificação o
+estabelecimento: DANFE SIMPLIFICADO - TIPO 2.
+        O DANFE Simplificado Tipo 2 é uma representação simplificada da NFe,
+ou seja, apresenta informações resumidas da operação, porém, com maior
+facilidade de consulta do documento através do QR code.
+
+Como pode ser verificado abaixo, em destaque, o DANFE apresenta o título de
+forma clara, possui campos para exibição dos impostos da Reforma Tributária
+do Consumo e apresenta QR code para consulta do documento.
+
+
+
+
+ATENÇÃO! Até a data desta publicação, a SEFAZ-SP não estava apta para a
+consulta desse modelo de documento via QR code, porém isto não torna o
+mesmo inválido. A NFe pode ser consultado normalmente via chave de acesso
+no Portal da NFe ou na própria SEFAZ-SP.1
+
+
+
+
+1
+    Versão do documento: NOV/2026
+

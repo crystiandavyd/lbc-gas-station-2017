@@ -1,0 +1,130 @@
+    LBCGAS: TABELA DE CORRELAÇÕES DE FORNECEDORES
+
+​      A partir da versão 10.15a Develop do LBCGAS, foi implementada a
+funcionalidade que possibilita o relacionamento automático dos dados da nota
+de entrada ao respectivo cadastro do item e aos seus dados tributários,
+conforme o fornecedor identificado, quando realizada a importação do XML. O
+objetivo é garantir maior assertividade e agilidade no processo de Entrada de
+notas.
+
+ATENÇÃO! Após a atualização da versão, no primeiro lançamento de nota,
+a correlação das informações não ocorrerá, pois ainda não haverá informações
+para o relacionamento dos dados das notas com os cadastros do sistema.
+
+No lançamento da primeira nota, o sistema irá gravar os dados do fornecedor e
+dos itens na Tabela de Correlações de fornecedores, disponível no menu
+Cadastros. Serão obtidos e gravados os seguintes dados, na estrutura
+DE/PARA, relacionando a informação do XML ao registro do LBCGAS:
+
+
+
+
+    ●​ Fornecedor
+          ○​ Selecione para visualizar os itens relacionados;
+    ●​ Código interno fornecedor ➜ Código de venda - LBC
+          ○​ Código interno informado pelo fornecedor no XML, vinculado ao
+             código de venda do item selecionado na entrada da nota;
+    ●​ Descrição no XML ➜ Descrição - LBC
+          ○​ Vincula a descrição do XML a descrição do item selecionado na
+             entrada da nota;
+    ●​ Tipo
+          ○​ Identifica o tipo do item selecionado na entrada da nota;
+    ●​ CST no XML ➜ CST - LBC
+          ○​ Vincula o CST do XML ao CST informado na entrada da nota;
+    ●​ CFOP no XML ➜ CFOP - LBC
+          ○​ Vincula o CFOP do XML ao CFOP informado na entrada da nota;
+    ●​ Un por caixa
+          ○​ Unidades por caixa informada para o item na entrada da nota.
+
+OBS: Os dados da tabela, referentes ao Código de venda - LBC, CST - LBC,
+CFOP - LBC e Un. por caixa, podem ser editados se houver necessidade.
+   ➔​EXEMPLO
+Considere o cadastro do PRODUTO 1 com CST.E=010, CFOP.E=1102 e
+Un/CX= 2 e que o mesmo é comprado de dois fornecedores diferentes:
+
+
+
+
+FORNECEDOR A: nota emitida com CST.E=000, CFOP.E=5102 e Un/CX=6,
+mas no registro do item são utilizados os dados de cadastro. A Tabela de
+Correlações irá gravar os dados do XML vinculados àqueles informados no
+lançamento da nota, conforme o fornecedor.
+
+
+
+
+FORNECEDOR B: nota emitida com CST.E=060, CFOP.E=5405 e Un/CX=8,
+mas no registro do item são utilizados dados tributários DIFERENTES do
+cadastro e da nota, sendo CST.E=000, CFOP.E=1403 e Un/CX=8. A Tabela
+de Correlações irá gravar os dados do XML vinculado àqueles informados no
+lançamento da nota, conforme o fornecedor, sem alterar o cadastro.
+OBS! Importante destacar que as informações armazenadas na tabela não
+alteram nenhuma informação no cadastro do produto. Mas permite o usuário
+gerenciar os dados tributários dos itens de acordo com seus fornecedores.
+
+Em ambos os casos exemplificados acima, no lançamento das notas seguintes
+dos fornecedores e dos itens já gravados, o preenchimento das informações da
+aba “2. Valores e itens relacionados” será automático, conforme os dados
+armazenados na Tabela de Correlações de fornecedores. Se identificada
+alguma divergência nas informações vinculadas ao item, o ajuste pode
+ser realizado corrigindo o lançamento na entrada da nota ou na Tabela de
+Correlações dos fornecedores.
+
+   ➔​INFORMAÇÕES COMPLEMENTARES​
+​     Para facilitar a realização de análises e visando contribuir com o máximo
+de informações possíveis sobre esta nova funcionalidade, seguem outras
+informações relevantes sobre a mesma.
+
+   1.​ Os itens serão gravados na Tabela de Correlações de fornecedores e
+       serão identificados para identificação automática na entrada da nota
+       pela combinação EMP * Indexfield do fornecedor * Código do item no
+       XML * Tipo do item * CST do XML * CFOP do XML.
+
+Desta forma, será possível perceber que um mesmo cadastro de
+produto/combustível poderá possuir mais de um registro correspondente na
+tabela:
+   ●​ para diferentes fornecedores - quando o item for comprado de
+       fornecedores diferentes;
+   ●​ para o mesmo fornecedor - quando o item tiver sido informado no XML
+       da nota de entrada com código, ou CST, ou CFOP diferente de
+       lançamento já registrado na tabela. A alteração de ao menos um desses
+       resultará na criação de um novo registro da tabela de correlações.
+
+   2.​ É recomendado que seja ativada a configuração de “Importar
+       automaticamente as seguintes informações do XML “itens
+       relacionados, parcelas de pagamento, transportadora”, permitindo
+       edição apenas da data de recebimento na aba “1.Dados da nota”.”
+
+Deste modo o processo de entrada da nota fica ainda mais ágil, pela utilização
+simultânea dos recursos de importação automática de informações do
+XML com o lançamento automático dos dados tributários dos itens
+cadastrados na tabela.
+   ➔​IMPORTANTE - MIGRAÇÃO DE REGISTROS A PARTIR
+     DOS ARQUIVOS DAT
+      Após a atualização para a versão 10.15a ou superior, os dados dos
+itens e fornecedores que haviam sido gravados em arquivos DAT não
+serão aproveitados de forma automática, sendo, por este motivo, que logo
+no primeiro lançamento não ocorrerá a correlação dos dados. Porém, existe a
+possibilidade de importação das correlações armazenadas pelo sistema,
+conforme as entradas de notas anteriores à ativação deste recurso.
+
+Com a migração dos dados, a Tabela de Correlações de fornecedores já
+possuirá dados suficientes para que, na primeira entrada de nota após o
+processo, existindo o cadastro na tabela, ocorra o preenchimento automático
+das informações tributárias da aba “2. Valores e itens relacionados”.
+
+ATENÇÃO! A realização deste processo não pode ser interrompida.
+
+      Para a importação das correlações armazenadas em arquivos DAT,
+acesse o menu Utilitários > Manutenção do sistema LBC e selecione a opção
+“107.Executar importação para Firebird de códigos “DE/PARA” de
+produtos de fornecedores”, identifique o técnico responsável e processe.
+
+
+
+
+ATENÇÃO! Não serão migrados do arquivo DAT correlações que já tenham
+sido registradas a partir da realização de entrada de notas, após a atualização
+do LBCGAS, e que possuam a combinação de Indexfield do fornecedor *
+Código do item no XML * Tipo do item na tabela.
+

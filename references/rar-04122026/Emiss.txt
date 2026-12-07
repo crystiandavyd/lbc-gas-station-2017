@@ -1,0 +1,24 @@
+         LBCGAS: DESTACAR IDENTIFICAÇÃO DO VEÍCULO/
+             AERONAVE NA NFE DO FATURAMENTO
+       A partir da versão 10.55g Develop do LBCGAS, está disponivel a
+possibilidade de incluir a identificação dos veículos nas notas de NF-e geradas
+a partir de faturas. Também aplicável para o prefixo de aeronaves. O objetivo é
+destacar a identificação dos veículos aos quais a nota se refere.
+
+No LBCGAS, em Utilitários > Configurações > Financeiro > Faturamento,
+marque a opção de Incluir nas informações complementares da NF-e da
+fatura (as placas dos veiculos OU os prefixos das aeronaves) dos vales.
+
+
+
+
+Após habilitada, ao gerar NF-e a partir de fatura, serão exibidos no documento
+a identificação dos veículos ou das aeronaves identificadas nos cupons
+faturados. A informação será exibida em Dados adicionais.1
+
+
+
+
+1
+    Versão do documento: NOV/2026
+

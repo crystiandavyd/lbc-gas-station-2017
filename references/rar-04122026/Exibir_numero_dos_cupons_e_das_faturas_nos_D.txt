@@ -1,0 +1,25 @@
+     LBCGAS: RESUMO DOS DÉBITOS GERAIS DOS CLIENTES -
+       EXIBIR NUMERO DAS FATURAS E DOS CUPONS NÃO
+                       FATURADOS
+      A partir da versão 10.35b Develop do LBCGAS, está disponível a
+possibilidade exibir no relatório de Resumo dos débitos gerais dos clientes o
+número dos cupons não faturados e das faturas em aberto. O objetivo é
+apresentar informações mais detalhadas no relatório.
+
+Disponível em Relatórios > Vales dos clientes(nota a prazo) > Resumo dos
+débitos gerais dos cientes, marcar a opção “Exibir detalhes dos cupons não
+faturados e o número das faturas” (exclusivo para Excel).
+
+
+
+
+Ao gerar o relatório, serão apresentados os cupons não faturados, cupom a
+cupom, e o número das faturas em aberto, de acordo com seus períodos de
+vencimento.1
+
+
+
+
+1
+    Versão do documento: MAR/2026
+

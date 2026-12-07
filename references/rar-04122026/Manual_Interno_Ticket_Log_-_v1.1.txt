@@ -1,0 +1,296 @@
+         MANUAL INTERNO
+
+
+            TICKET LOG
+RECOLHA AUTÔNOMA DAS NOTAS FISCAIS
+SUMÁRIO
+
+
+
+
+1.     INTRODUÇÃO .................................................................................................................... 4
+2.     OBJETIVO........................................................................................................................... 4
+3.     PRÉ-REQUISITOS............................................................................................................. 4
+4.     CONFIGURAÇÃO .............................................................................................................. 5
+5.     UTILIZAÇÃO DO SERVIÇO DE RECOLHA DE NOTAS ........................................... 6
+     5.1.     Consulta das transações........................................................................................ 6
+       5.1.1.        Consulta automática (não homologado) ......................................................... 6
+       5.1.2.        Consulta manual ................................................................................................. 6
+     5.2.     Emissão do cupom (NF-e/NFCe) .......................................................................... 8
+       5.2.1.        Identificação do cliente e emissão da NF-e ................................................... 8
+       5.2.2.        Cadastro de cliente e emissão da NF-e.......................................................... 8
+     5.3.     Upload da NF-e.......................................................................................................... 9
+6.     RELATÓRIO ..................................................................................................................... 10
+7.     INFORMAÇÕES COMPLEMENTARES ...................................................................... 10
+8.     ERROS CONHECIDOS .................................................................................................. 11
+9.     LINKS ÚTEIS .................................................................................................................... 12
+CONTROLE DE VERSÃO
+
+Versão   Responsável        Data                   Alterações
+
+  1.0    Anderson José   29/04/2022 Criação do documento.
+
+  1.1    Anderson José   28/06/2022 Inclusão do relatório das notas reco-
+                                     lhidas.
+1. INTRODUÇÃO
+
+      A integração Ticket Log com o serviço de recolha autônoma das notas
+fiscais permite, para os clientes que tenham o serviço contratado junto à Ticket
+Log, a identificação automática dos consumidores que realizam pagamentos
+dos abastecimentos via cartão combustível Ticket Log e o envio automatizado
+das notas fiscais (mod. 55) para a API Ticket Log.
+
+Com a automatização do processo de identificação dos clientes e do envio da
+NF-e não será necessário ao estabelecimento gerar os documentos de saída
+através do LBCGAS ou solicitar o fechamento dos pedidos dos clientes junto à
+Ticket Log.
+
+
+
+2. OBJETIVO
+
+      Este documento apresenta orientações sobre o processo de preparação,
+configuração e utilização da integração Ticket Log com o serviço de recolha
+autônoma das notas fiscais.
+
+
+
+3. PRÉ-REQUISITOS
+
+      Para a implantação da integração são necessárias informações prévias
+enviadas pela Ticket Log e configurações específicas no sistema LBC.
+
+      •   Estabelecimento:
+
+          ◦ Solicitar à Ticket Log as credenciais da API de recolha de notas;
+
+          ◦ Garantir que o horário dos terminais Ticket Log esteja correto;
+
+          ◦ Garantir conexão de internet para que seja estabelecida comuni-
+              cação do LBCPDV com à API da Ticket Log;
+
+          ◦ Solicitar à Ticket Log a atualização da Inscrição Estadual dos cli-
+              entes sempre que identificar alteração desta informação;
+          ◦ Informar à LBC a série de NF-e (mod.55) que deve ser utilizada
+             para a emissão das notas fiscais no LBCPDV (se o estabeleci-
+             mento já emitir NF-e no LBCPDV não é preciso alteração).
+
+      •   LBC Sistemas
+
+          ◦ Atualizar os módulos LBCPDV e LBCGAS para as versões iguais
+             ou superiores à 41.21 NFCe/SAT e 9.71b DEVELOP, respectiva-
+             mente;
+
+          ◦ Habilitar e configurar o módulo LBCPDV – NF-e para possibilitar
+             ao estabelecimento a emissão de NF-e (mod. 55) pelo LBCPDV;
+
+          ◦ Realizar a ativação e configuração do Server TCP para possibili-
+             tar o cadastro de novos clientes a partir do LBCPDV (ver item 9);
+
+
+
+4. CONFIGURAÇÃO
+
+      Para ativação da integração acesse, no LBCGAS, o menu Utilitários >
+Configurações > Integrações > Ticket Log.
+Habilite o checkbox para ativação da integração, informe o login, a senha e o
+código do estabelecimento fornecidos pela Ticket Log. Selecione um grupo pa-
+drão para os clientes Ticket Log e a forma de pagamento que deverá ser utili-
+zada no LBCPDV para que seja acionada a consulta à API da Ticket Log.
+
+Exporte os dados, sincronize as informações e reinicie os módulos do
+LBCPDV.
+
+
+
+5. UTILIZAÇÃO DO SERVIÇO DE RECOLHA DE NOTAS
+
+       Com as configurações realizadas o sistema passará a consultar as tran-
+sações Ticket Log através da API e realizará o upload automático das notas
+emitidas como NF-e.
+
+   5.1. Consulta das transações
+
+       Com a integração ativa o sistema irá verificar as transações registradas
+como Ticket Log para validá-las na API e então prosseguir com a emissão do
+cupom. A consulta poderá ocorrer de duas formas diferentes:
+
+       5.1.1. Consulta automática (não homologado)
+
+       Quando a transação Ticket Log ocorrer em terminal TEF integrado ao
+LBCPDV, o processo de consulta da transação será feito de forma imperceptí-
+vel ao usuário, através dos dados retornados pelo TEF.
+
+       5.1.2. Consulta manual
+
+       Quando a transação Ticket Log ocorrer em terminal AVULSO, não inte-
+grado ao LBCPDV, o processo de consulta da transação será acionado após a
+identificação da forma de pagamento que foi selecionada para a baixa do cu-
+pom.
+
+Neste caso a baixa do cupom deve ser realizada com a forma de pagamento
+configurada no LBCGAS, para que o LBCPDV solicite os dados impressos no
+comprovante da transação (exemplo de comprovante no item 7).
+
+
+
+
+Informe o código da autorização, a data e a hora informados no comprovante e
+pressione ENTER para que o sistema possa validar os dados da transação.
+
+ATENÇÃO: De acordo com os dados informados a Ticket Log poderá retornar
+o cliente informando se o mesmo possui o serviço de recolha autônoma de
+notas contratado:
+
+   •   Caso a transação tenha sido realizada para cliente que NÃO POSSUA o
+       serviço a venda será emitida em cupom de NFC-e (modelo 65) sem a
+       identificação do cliente, sendo necessária a emissão posterior da NF-e
+       pelo LBCGAS;
+
+   •   Caso a transação tenha sido realizada para cliente que POSSUA o ser-
+       viço a venda será emitida em cupom de NF-e (modelo 55), neste caso
+       não sendo necessária a substituição do cupom no LBCGAS.
+
+   •   Caso alguma informação esteja incorreta, considerando também o valor
+       e o volume do abastecimento selecionado, a transação não será locali-
+       zada.
+   5.2. Emissão do cupom (NF-e/NFCe)
+
+      Depois de validar a transação, cliente com o serviço de recolha contra-
+tado, a Ticket Log retornará as informações do cliente e o LBCPDV verificará
+(pelo CNPJ) a existência do cadastro no sistema LBC. Novamente, o sistema
+poderá apresentar dois comportamentos diferentes:
+
+      5.2.1. Identificação do cliente e emissão da NF-e
+
+      Quando o cliente retornado pela Ticket Log já estiver cadastrado no sis-
+tema LBC a identificação do cliente será registrada automaticamente, o modelo
+de emissão da nota será alterado para 55 e a nota será emitida;
+
+      5.2.2. Cadastro de cliente e emissão da NF-e
+
+      Quando o cliente retornado pela Ticket Log NÃO for localizado no siste-
+ma LBC, o sistema informará ao usuário que o cliente não está cadastrado e
+exibirá a tela de cadastro já preenchida com os dados recebidos da Ticket Log.
+
+
+
+
+Ao salvar o cadastro o sistema fará a identificação do cliente de forma automá-
+tica e prosseguirá com a emissão da NF-e.
+
+OBSERVAÇÃO: Os dados do cliente não podem ser alterados pois são infor-
+mações retornadas diretamente da API da Ticket Log. Na hipótese do usuário
+descartar o cadastro do cliente o sistema solicitará confirmação e emitirá o cu-
+pom de NFC-e sem qualquer identificação do consumidor.
+
+ATENÇÃO: A NF-e será emitida de acordo com os dados do cliente cadas-
+trado na Ticket Log (razão social, inscrição estadual e endereço), ou seja, é
+desejável que o cadastro do cliente no sistema LBC esteja de acordo com o
+cadastro da Ticket Log, para evitar equívocos quanto a identificação dos dados
+do cliente informados no sistema e aqueles apresentados na nota fiscal que
+será emitida pelo LBCPDV. Este comportamento ocorre por solicitação da
+Ticket Log, com o objetivo de evitar que as notas emitidas via integração
+sejam rejeitadas pela API por possíveis divergências de informações,
+principalmente IE.
+
+   5.3. Upload da NF-e
+
+      Após emitir a NF-e o sistema realizará o envio do XML do documento
+para a Ticket Log. Desta forma, como já informado anteriormente, para os cli-
+entes que possuem o serviço de recolha autônoma o estabelecimento não pre-
+cisará emitir da nota substitutiva de cupons pelo LBCGAS.
+6. RELATÓRIO
+
+       As notas emitidas via integração e recolhidas de forma automatizada no
+LBCPDV poderão ser identificadas no LBCGAS em Relatórios > Recolha Autô-
+noma Ticket Log.
+
+
+
+
+O relatório será gerado em PDF e apresentará os dados da transação que fo-
+ram informados (1), os dados do documento emitido (2), o status de envio da
+nota para a API da Ticket Log (3) e o total dos documentos que foram consul-
+tados com seus respectivos status (4).
+
+As informações dos cupons também podem ser consultadas em Fiscal > Do-
+cumentos fiscais emitidos, mas neste caso é preciso o número do cupom, no-
+me do cliente e/ou a data da venda.
+
+
+
+7. INFORMAÇÕES COMPLEMENTARES
+   Abaixo seguem algumas informações relevantes coletadas durante o pro-
+cesso de homologação da integração.
+   •   Deve ser emitido um abastecimento por cupom, as informações de va-
+       lor e litragem também são validadas pela API da Ticket Log, se houver
+       divergências a transação não será localizada.
+   •   O valor do abastecimento pode apresentar divergência de até R$ 0,02
+       centavos do valor da transação registrada na Ticket Log, para realiza-
+       ção da consulta à API.
+   •   O horário pode apresentar divergência de até 5 minutos do horário da
+       transação registrado na Ticket Log, para realização da consulta à API.
+  •   Exemplo de cupom de transação Ticket Log.
+
+
+
+
+  •   Para estabelecimentos que se utilizem apenas de uma forma de paga-
+      mento para as transações de cartão combustível/frota em geral, reco-
+      menda-se que tenham uma segunda forma de pagamento para ser utili-
+      zada em situações em que o comprovante da transação não for Ticket
+      Log. Isso por que transação de outros cartões frota não serão localiza-
+      das na API da Ticket Log.
+  •   As consultas a API não serão realizadas se houver falta de internet.
+  •   No diretório padrão do sistema foi criado o log TICKET_LOG29-04-
+      2022.LOG para permitir que sejam consultadas possíveis rejeições
+      apresentadas pela Ticket Log.
+
+
+8. ERROS CONHECIDOS
+
+  •   LBCPDV – (232) Rejeição: IE do destinatário não informada: Erro na
+      emissão da NF-e, ocorre quando a Ticket log retorna os dados do cliente
+      sem informar a IE.
+
+         o Neste caso mesmo que a IE tenha sido informada no sistema
+            LBC, a nota não será emitida via integração;
+         o Necessário que o estabelecimento informe a Ticket Log para
+            atualização do cadastro do cliente;
+
+  •   LBCPDV – (306) Rejeição: IE do destinatário não está ativa na UF:
+      Erro na emissão da NF-e, ocorre quando a Ticket Log retorna os do cli-
+      ente informando IE baixada na Sefaz.
+
+         o Neste caso mesmo que a IE tenha sido informada no sistema
+            LBC, a nota não será emitida via integração;
+
+         o Necessário que o estabelecimento informe a Ticket Log para
+            atualização do cadastro do cliente;
+
+  •   LBCPDV - Falha ao carregar dados da Ticket Log: Verifique o códi-
+      go de autorização informado (237525) e sua conexão com a internet
+      e tente novamente: Erro na consulta da transação na API da Ticket log.
+
+         o Ocorre quando algum dado não está de acordo com o que foi re-
+            gistrado na transação, pela falta de conexão com a internet ou
+            ainda se as credenciais configuradas estiverem incorretas.
+
+         o Checar se o comprovante está identificado como Ticket Log.
+
+         o Verificar conexão, as credenciais, código de autorização informa-
+            do, data, hora, valor e litragem do abastecimento selecionado.
+
+
+
+9. LINKS ÚTEIS
+
+  •   Documentação auxiliar para a configuração do Server TCP LBCGAS:
+      CONTA ON-LINE VIA SERVER TCP | Newsletter LBC Sistemas (word-
+      press.com)
+
+  •   Realização do cadastro de clientes via LBCPDV LBCPDV – CADASTRO
+      DE CLIENTES VIA LBCPDV | Newsletter LBC Sistemas (word-
+      press.com)
+

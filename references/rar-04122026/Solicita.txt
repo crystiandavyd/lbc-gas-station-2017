@@ -1,0 +1,65 @@
+ Solicitação para Liberação de Usuários – Gas Monitor
+Objetivo
+
+      Esta documentação visa fornecer uma orientação sobre os pré-requisitos
+e o processo completo para liberação de novos usuários no Gas Monitor.
+(acessível em https://gasmonitor.lbc.app.br).
+
+Pré-Requisitos
+      Para que um posto de combustível utilize o Gas Monitor, é necessário
+atender aos seguintes requisitos:
+
+   1. Conectividade e Licenças:
+      • LBC AutConnector instalado.
+      • Licença LBC Gas Monitor (código 5201).
+      • Licença LBC BI (código 5029).
+      • Sincronização do B.I ativa.
+
+   2. Conta no Portal LBC:
+      • O usuário do posto deve possuir uma conta registrada no Portal LBC
+        (https://portal.lbc.app.br).
+      • Esse usuário será o mesmo para acesso a outros módulos da LBC,
+        como DFE Cloud, Sales Monitor e o APP Mudança de Preço.
+
+   3. Permissões de Visualização de Empresas:
+      • As empresas que o usuário pode visualizar no Gas Monitor serão as
+         mesmas configuradas no Sales Monitor.
+Processo de Liberação de Usuário
+Solicitação de Liberação
+
+      Para solicitar a liberação de um novo usuário no Gas Monitor, envie um
+e-mail para Rosaria (e-mail: rosaria@lbcsistemas.com.br), incluindo as
+seguintes informações:
+
+      •   E-mail do cliente: Este deve ser o mesmo endereço usado pelo
+          cliente para acessar o Portal LBC.
+      •   Permissão para visualizar dados sensíveis: Especifique se o
+          usuário terá acesso a dados confidenciais, como preço de custo, lucro
+          e preço por litro, Caso essa informação não seja fornecida, o usuário
+          não terá permissão para visualizar dados sensíveis por padrão.
+
+      Essas informações são essenciais para garantir a configuração correta de
+acesso e permissões no Gas Monitor.
+
+Observações
+      •   Tempo de Exibição de Nova Empresa:
+             o Quando uma nova empresa é vinculada ao usuário, ela será
+                 exibida no Gas Monitor em até 24 horas após o processo de
+                 liberação.
+      •   Aplicativo Gas Monitor:
+             o O aplicativo Gas Monitor já está disponível na Google Play e
+                 em      breve    será   liberado    na     Apple    Store.
+
+      •   Utilização do WebApp:
+              o O Gas Monitor é um webapp acessível diretamente pelo
+                  navegador no link https://gasmonitor.lbc.app.br, sem a
+                  necessidade de download. O usuário pode adicionar um atalho
+                  do browser para acessar diretamente o Gas Monitor do seu
+                  dispositivo móvel.
+
+Orientações Importantes
+      •   Usuários Fora da Nuvem LBC:
+             o Clientes que ainda não estão na nuvem da LBC devem criar
+                seu usuário através do Portal LBC (https://portal.lbc.app.br)
+                para acessar o Gas Monitor.
+

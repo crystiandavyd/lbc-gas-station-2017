@@ -1,0 +1,18 @@
+  LBCGAS – BLOQUEAR ALTERAÇÃO CADASTRAL EM LOTE
+              NO CADASTRO DE CLIENTES
+​     A partir da versão 10.19l do LBCGAS é possível configurar o perfil de
+acesso dos usuários para impedir que executem atualização cadastral em lote
+no cadastro de Clientes. O objetivo é restringir quais os usuários e perfis
+podem realizar esse tipo de alteração.
+
+Para ativação, em Cadastros > Usuários > Perfil de acesso > Cadastros >
+Clientes, na aba “Bloquear”, marque a opção de “Atualização cadastral em lote”
+e clique em salvar.
+
+
+
+
+Quando marcada a opção citada acima, o botão de alteração em lote fica
+oculto na tela de cadastro de Clientes, impossibilitando sua utilização, como
+mostrado abaixo.
+

@@ -1,0 +1,32 @@
+           ADEQUAÇÃO A PORTARIA N° 262/2023 SEFAZ-MT
+       A partir da versão 49.29 Develop do LBCPDV, está disponível a
+integração dos meios de pagamentos aos documentos fiscais eletrônicos
+(NFe/NFCe), conforme Portaria 262/2023 da Sefaz do estado do Mato Grosso.
+O objetivo é adequar o sistema as determinações da referida portaria.
+
+Com a implementação realizada, no XML da NFe/NFCe, devem ser informadas
+as seguintes informações referentes ao pagamento eletrônico realizado:
+
+      1.​ informar, se cartão de crédito (03), cartão de débito (04), ou por PIX (17);
+      2.​ informar o valor da operação;
+      3.​ informar a opção “1 - Pagamento Integrado com o Sistema de
+          Automação”;
+      4.​ informar o CNPJ da Instituição de Pagamento adquirente ou
+          subadquirente;
+      5.​ informado o número da autorização da transação da operação, o mesmo
+          impresso no comprovante de pagamento do cartão ou o código de
+          identificação do PIX;
+      6.​ informar o CNPJ do estabelecimento beneficiário do pagamento;
+      7.​ informar o identificador do terminal que foi realizado o pagamento.
+
+
+
+
+OBS! O envio das informações solicitadas pela Sefaz-MT pode ser habilitado
+para estabelecimentos de outros estados. mesmo que não estejam obrigados
+pela Portaria1.
+
+
+1
+    Versão do documento: NOV/2025
+

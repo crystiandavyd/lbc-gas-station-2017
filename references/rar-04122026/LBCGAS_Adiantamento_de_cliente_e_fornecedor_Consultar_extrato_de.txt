@@ -1,0 +1,13 @@
+  LBCGAS – Adiantamento de cliente e fornecedor – Consultar
+                   extrato de depósito.
+       A partir da versão v9.89s – DEVELOP do LBCGAS, está disponível a possibilidade
+de visualizar os dados de um deposito realizado no extrato bancário da conta de
+adiantamento de cliente ou fornecedor.
+
+       O intuito dessa opção é permitir que o usuário possa visualizar de maneira detalhada
+os dados do depósito, no extrato financeiro no adiantamento cliente/fornecedor.
+
+        Disponível em > Financeiro > Adiantamento(dep/saq) > Adiantamento
+Cliente/Fornecedor > selecionar um cliente ou fornecedor > Clique aba 2. Extrato financeiro
+> Selecione um deposito e clique na opção visualiza ou tecle “Enter”.
+

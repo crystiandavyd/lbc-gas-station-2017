@@ -1,0 +1,101 @@
+   PORTAL DO CLIENTE: GERENCIADOR DE CERTIFICADOS
+                       DIGITAIS
+      A partir da versão 10.37j Develop Nuvem do LBCGAS, está disponível a
+possibilidade de importação do Certificado digital (A1) pelo Portal do Cliente.
+Este processo possibilita ao estabelecimento o envio do certificado
+independente de acionamentos ao suporte da LBC Sistemas e configura-o
+automaticamente nas operações em que sua utilização é necessária, como na
+Emissão de notas do LBCGAS e Emissão de cupons no PDV, por exemplo.
+
+   ❖​Portal do Cliente
+       Após realização de login no Portal do cliente, o usuário deve clicar sobre
+o nome do usuário conectado e em seguida na opção “Gerenciar certificados
+digitais”, para ter acesso ao Portal do Certificado digital.
+
+
+
+
+   ❖​Portal do Certificado Digital
+      No Portal do Certificado são disponibilizadas as instruções necessárias
+para envio do certificado e a relação das empresas da REDE para seleção.
+   ❖​Upload do Certificado
+​     Para envio do certificado, tendo sido selecionada uma das empresas da
+REDE, o usuário deve realizar os seguintes passos:
+  1.​ Arrastar o arquivo para a área destinada ao envio do certificado ou
+      utilizar a opção “Clique para selecionar” para localizá-lo;
+  2.​ Informar a senha do certificado;
+  3.​ Clicar em “Enviar para Validação”, para verificação dos dados do
+      certificado e da senha informada.
+
+
+
+
+Validado o certificado, seus dados serão exibidos na tela e estará habilitada a
+opção para “Instalar Certificado no ERP/LBCGAS”. O usuário deve clicar na
+opção para que o certificado seja instalado no LBCGAS.
+OBS! Na tentativa de instalar o certificado no LBCGAS, pelo Portal do
+Certificado, se apresentada a mensagem “Dados do certificado não
+encontrados ou expirados”, o usuário deve atualizar a página ou retornar ao
+Portal do Cliente e clicar novamente em Gerenciar certificados digitais e
+repetir o processo.
+
+   ➔​ Este cenário pode ocorrer devido a expiração da sessão por inatividade
+      na página.
+
+
+
+
+Após sucesso na instalação, será exibida a mensagem abaixo para o usuário.
+
+
+
+
+No espaço destinado a identificação da empresa, serão apresentadas
+informações indicando que o certificado está em processo de instalação e
+orientando o usuário a aguardar seu término.
+Após concluído o processo acima, as informações da tela serão atualizadas,
+para indicar que a instalação do certificado foi finalizada e que é preciso
+realizar novo login no LBCGAS (fechar e acessá-lo novamente), conforme
+orientações do item LBC GAS STATION.
+
+
+
+
+   ❖​LBC GAS STATION
+      No LBCGAS, será preciso que o usuário refaça seu login, para
+conclusão da configuração do certificado. Em seguida os dados devem ser
+exportados para o PDV.
+
+
+
+
+OBS! Após a mensagem acima, depois de alguns minutos, o certificado será
+atualizado no Portal do Certificado, conforme imagem abaixo.
+Ainda no LBCGAS, o usuário poderá observar que o certificado importado deve
+estar selecionado com sucesso no menu Utilitários > Configurações > Nota
+fiscal eletrônica > Certificado via arquivo.
+
+
+
+
+OBS! Se necessário, realize o Teste de conexão com o Webservice, nesse
+mesmo menu, em NFE - Configurações > aba 2.Webservice.
+
+      ❖​Informações complementares
+Segue abaixo informações complementares, referentes a eventuais dúvidas do
+processo.
+   ●​ O certificado poderá ser importado por todos os usuários que tenham
+      acesso ao Portal, desde que possuam o certificado e sua senha.
+   ●​ Após o relogin no LBCGAS, tendo sido apresentada a mensagem de
+      sucesso na configuração do certificado, o mesmo já estará pronto para
+      uso.
+   ●​ Nas demais configurações relacionadas a utilização do certificado digital,
+      não será permitido sua seleção, as configurações serão herdadas da
+      importação realizada pelo Portal.
+   ●​ O processo do PDV não foi alterado, continua sendo necessário que o
+      estabelecimento realize a instalação do certificado no computador e o
+      reinício do sistema no PDV Servidor.1
+
+1
+    Versão do documento: ABR/2026
+

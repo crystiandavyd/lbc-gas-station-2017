@@ -1,0 +1,14 @@
+          LBCPDV –IMPRESSORA BEMATECH 4200 HS
+      A partir da versão 45.36 Develop, o LBCPDV terá compatibilidade com a
+impressora Bematech MP-4200 HS.
+
+
+
+
+       Para o funcionamento da impressora, é necessário que o drive esteja
+instalado no PDV. A comunicação é via cabo USB e através da instalação do
+drive é emulada uma porta serial.
+
+     No atalho do         LBCPDV     deve   ser   incluído   o   parâmetro
+/MP4200HS:COMXXX.
+

@@ -1,0 +1,17 @@
+LBCGAS – INCLUSÃO DOS VALORES DE ICMS MONOFÁSICO
+NAS INFORMAÇÕES COMPLEMENTARES DA NFe
+       A partir das versões 9.85k do LBCGAS e 43.81 do LBCPDV, incluímos
+nas informações complementares do DANFE (NFe e NFCe), os valores
+referentes ao ICMS Monofásico nas operações de combustíveis.
+
+      Para Notas fiscais eletrônicas, emitidas no LBCGAS ou LBCPDV, além do
+texto informando sobre o convênio ICMS 199/2022 e 15/2023, foram
+acrescentados os valores totais do ICMS Monofásico e entre parênteses o valor
+detalhado por combustível.
+
+
+
+
+       No cupom fiscal eletrônico emitido PDV (NFCe), os valores também foram
+adicionados ao campo de dados adicionais do DANFE.
+

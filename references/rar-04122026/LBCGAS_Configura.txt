@@ -1,0 +1,21 @@
+LBCGAS – CONFIGURAÇÃO: REGISTRO C100 – ESCRITURAR
+    VALORES DE ICMS ST DAS ENTRADAS DE NOTAS
+                 (Utilizar apenas com orientação contábil)
+
+     Essa opção permite que o sistema registre, no bloco C100, os valores de
+ICMS Substituição Tributária presentes nas notas de entrada.
+
+Para acessar a configuração de escrituração de ICMS ST nas entradas de notas
+fiscais no SPED Fiscal, acesse, Módulos > Sped Fiscal > Aba “Registros
+específicos” e marque a opção "Registro C100 – Escriturar valores de ICMS ST
+das entradas de notas (Utilizar apenas com orientação contábil)".
+
+
+
+
+      É fundamental que essa configuração só seja ativada com a aprovação
+do contador responsável, pois seu uso incorreto pode gerar duplicidade de
+informações ou inconsistências no SPED. A legislação sobre o tema varia
+conforme o estado portanto, antes de habilitar, confirme com sua contabilidade
+se essa opção deve ser usada para garantir conformidade fiscal.
+

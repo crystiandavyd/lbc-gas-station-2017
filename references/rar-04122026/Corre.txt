@@ -1,0 +1,29 @@
+ CORREÇÃO NA ESCRITURAÇÃO DO CST 410 DO IBS E CBS
+              NO XML DE NFE E NFCE
+
+
+      A partir das versões LBCGAS DEVELOP v10.45d, LBCGAS DEVELOP
+NUVEM v10.45 e LBCPDV DEVELOP v51.47, foi implementada uma correção
+na geração do XML da NF-e e NFC-e para adequação às regras de validação da
+Reforma Tributária.
+
+      Foi ajustada a geração do grupo de tributação do IBS e CBS para
+operações que utilizam o CST 410 – Imunidade ou Não Incidência.
+
+   Nesses casos, o XML não deve conter o grupo de detalhamento dos tributos
+(valores e demais informações de tributação), pois esse CST possui indicador
+de não destaque dos tributos. Dessa forma, devem ser informados apenas:
+
+   •   CST do IBS/CBS;
+
+   •   Código de Classificação Tributária (cClassTrib).
+
+Com essa adequação, evita-se a rejeição:
+
+                "Grupo IBS/CBS informado indevidamente"
+
+      A correção garante que o XML seja gerado em conformidade com as
+regras de validação da NF-e e NFC-e para operações enquadradas no CST 410.
+
+Exemplo:
+

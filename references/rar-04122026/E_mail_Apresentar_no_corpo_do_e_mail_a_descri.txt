@@ -1,0 +1,21 @@
+LBCGAS: APRESENTAR NO CORPO DO E-MAIL A DESCRIÇÃO
+     DOS DOCUMENTOS ANEXADOS NA MENSAGEM
+​     A partir da versão 10.51l Develop do LBCGAS, está disponivel, no corpo
+dos e-mails enviados pelo LBCGAS, a descrição dos documentos enviados
+como anexo. O objetivo é facilitar que o destinatário identifique de forma clara
+os documentos anexados na mensagem.
+
+
+
+
+A lista dos documentos apresentada no corpo do e-mail considera as opções
+habilitadas no cadastro do Cliente, na aba Contatos, e os documentos que
+foram de fato anexados no envio. Anexos extras, eventualmente anexados,
+também serão listados.1
+
+
+
+
+1
+    Versão do documento: OUT/2026
+

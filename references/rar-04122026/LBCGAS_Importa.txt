@@ -1,0 +1,59 @@
+       LBCGAS – IMPORTAÇÃO DE ITENS NA SAÍDA DE
+      MERCADORIA COM BASE NA VENDA DE PRODUTOS
+
+
+         Com a finalidade de aprimorar o processo de transferência de
+mercadorias entre empresas, a versão 9.93g do LBCGAS introduziu uma nova
+função de importação de itens da saída de mercadoria. O principal motivo é
+possibilitar a reposição de estoque entre o centro de distribuição e as demais
+filiais, baseado na venda de produtos. A seguir iremos demonstrar a utilização
+do novo recurso.
+
+         Acessando a opção Saída e entrada de mercadorias, do menu
+Movimentações, pressione INSERT para criar um lançamento. Selecione SAÍDA
+como tipo de movimentação e após preencher os dados do vendedor selecione
+a filial de destino da transferência, que deve estar previamente cadastrada como
+cliente. Depois disso, clique em “IMPORTAR ITENS” no menu lateral ou utilize a
+tecla de atalho F3.
+
+
+
+
+Observação: O processo deve ser realizado na empresa de origem da
+transferência, por esse motivo, o botão só estará visível para o tipo de
+movimentação de saída.
+        Ao acionar o botão, uma tela será aberta, apresentando os filtros para
+importação dos itens. No campo de seleção da empresa de origem das
+informações, escolha a empresa que servirá de base para as informações de
+venda do fechamento de caixa e a importação dos itens. Esta seleção é
+automaticamente preenchida com base no destinatário indicado na primeira aba.
+No filtro de período, insira a data da venda dos produtos e, em seguida, clique
+em IMPORTAR.
+
+
+
+
+       Ao final do processo, serão importados na aba 2. Itens, os produtos
+localizados com base nas informações preenchidas.
+        Para garantir a correta identificação dos produtos, é aconselhável que o
+cadastro dos produtos esteja com registro disponível na REDE ou cadastrados
+com o código EAN em ambas as empresas. O LBCGAS utiliza esse campo para
+identificar os itens vendidos na empresa de origem das informações.
+
+       Quando a importação de itens não localiza um produto no cadastro da
+empresa de origem da saída de mercadorias pelo seu código de barras, um
+alerta será exibido ao usuário, informando sobre essa situação. Ao clicar em OK,
+um relatório detalhando o(s) produto(s) não localizado(s) será exibido na tela.
+
+
+
+
+Exemplo do relatório:
+
+
+
+
+Observação: A importação de itens é um recurso para otimizar a inclusão
+dos produtos na saída de mercadoria, podendo o usuário ainda incluir,
+editar ou até mesmo excluir itens após a importação.
+

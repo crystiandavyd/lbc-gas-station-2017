@@ -1,0 +1,24 @@
+     LBCPDV - ESTORNO AUTOMÁTICO DE COMANDA EM
+                       ABERTO
+
+      A partir das versões 47.07 Develop do LBCPDV e 10.05x Develop do
+LBCGAS, está disponível a possibilidade de estornar automaticamente as
+comandas que estejam em aberto e sem pagamento no PDV.
+Esta nova funcionalidade é ativada no LBCGAS, em Utilitários > Configurações
+> Módulo PDV > Módulo Food Service > Geral.
+
+
+
+
+No LBCPDV, após a sincronização dos dados no terminal de vendas, o sistema
+realizará o estorno automático das comandas que estiverem em aberto quando
+o caixa for fechado. No PDV é possível identificar as comandas canceladas
+pelo uso da configuração em Relatórios > Comandas canceladas > Motivo:
+Estorno automático executado ao fechar o caixa.
+​       Ao realizar a importação do caixa no LBCGAS, também será possível
+identificar as comandas que foram canceladas de forma automática.
+
+No caixa importado, na aba Cancelamento/comandas, será apresentado o
+motivo do cancelamento e os itens que estavam registrados no lançamento da
+comanda.
+

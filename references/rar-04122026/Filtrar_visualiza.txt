@@ -1,0 +1,36 @@
+LBCGAS - FILTRAR VISUALIZAÇÃO DOS REGISTROS NA TELA
+         DE EXIBIÇÃO DO EXTRATO DO CLIENTE
+      A partir da versão 10.15a Develop do LBCGAS, está disponível o
+recurso para filtrar os lançamentos no extrato do cliente, em “Saldo atual R$”.
+O objetivo é possibilitar visualizar separadamente os vales pendentes e os
+lançamentos de pagamentos de faturas no cadastro do cliente correntista.
+
+Para utilização, acesse o cadastro do Cliente, clique no botão “Saldo atual R$”
+e em “Visualização dos registros” para poder aplicar o filtro desejado.
+As opções disponíveis em “Visualização dos registros” são:
+
+OBS: Por padrão, logo que for aberta, a tela sempre exibir todos os
+lançamentos pertencentes ao cliente.
+
+    ●​ Vales pendentes - ao selecionar esta opção serão exibidos na tela
+       somente os vales que ainda não foram faturados, ou que estejam
+       vinculados à fatura em aberto.
+
+
+
+
+    ●​   Vales faturados - ao selecionar esta opção serão exibidos somente os
+         lançamentos referentes aos pagamentos das faturas, ou seja, referente
+         ao recebimento de vales faturados.
+
+
+
+
+    ●​ Todos os registros - ao selecionar esta opção serão exibidos todos os
+       registros,conforme visualização padrão da tela.
+
+
+
+
+​
+

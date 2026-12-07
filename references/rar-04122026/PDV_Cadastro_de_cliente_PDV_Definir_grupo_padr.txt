@@ -1,0 +1,23 @@
+    LBCPDV: DEFINIÇÃO DE GRUPO PADRÃO PARA CADASTRO
+                DE CLIENTES A PARTIR DO PDV
+       A partir das versões 10.51s Develop do LBCGAS e 53.16 Develop do
+LBCPDV, está disponivel a possibilidade de informar o grupo padrão para os
+clientes cadastrados via PDV. O objetivo é permitir que o estabelecimento
+possa gerenciar mais facilmente os cadastros realizados a partir do PDV.
+
+No LBCGAS, em Utilitários > Configurações > Server TCP > Cadastro de
+cliente via PDV, selecione o grupo que deve ser considerado para novos
+cadastros. Salve a configuração e reinicie o Server TCP.
+
+
+
+
+No PDV, ao realizar novo Cadastro de cliente, o mesmo será registrado no
+LBCGAS, considerando o grupo definido na configuração acima.1
+
+
+
+
+1
+    Versão do documento: OUT/2026
+

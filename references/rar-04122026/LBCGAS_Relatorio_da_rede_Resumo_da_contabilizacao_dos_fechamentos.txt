@@ -1,0 +1,13 @@
+LBCGAS – Relatório da rede "Resumo da contabilização dos
+fechamentos de caixa" opção "Processar descontos e
+acréscimos"
+A partir da versão 9.77b Develop do LBCGAS, está disponível a opção para
+“processar os Descontos e Acréscimos” para o relatório da rede "Resumo da
+contabilização dos fechamentos de caixa".
+
+Quando essa opção estiver marcada o relatório apresentará os valores dos
+tipos “Venda de Combustíveis” e “Venda de Produtos” considerando os
+descontos/acréscimos de MUDANÇA DE PREÇO DO COMBUSTÍVEL e
+PREÇO ESPECIAL PARA CLIENTE que são registrados no “Fechamento de
+caixa” na aba “Descontos e Acréscimos”.
+

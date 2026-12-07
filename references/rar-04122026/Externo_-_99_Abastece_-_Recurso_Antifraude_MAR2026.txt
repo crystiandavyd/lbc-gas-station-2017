@@ -1,0 +1,86 @@
+              99 ABASTECE: RECURSO ANTIFRAUDE
+​      A partir da versão 49.79 Develop do LBCPDV, está disponível o recurso
+Antifraude na integração 99 Abastece, baseado na autenticação de dois fatores
+(2FA), ou seja, a verificação em duas etapas.
+
+Este recurso possibilita ao gestor do posto/Rede definir o tempo máximo
+permitido para utilização dos códigos de descontos da 99 nos
+abastecimentos, ou seja, quanto tempo o operador terá para informar o código
+de desconto no abastecimento, depois do mesmo ter sido concluído, e
+autorizar exceções por meio do Google Authenticator, como segundo
+fator de verificação.
+
+   ❖​ATIVAÇÃO
+        Para utilização do recurso, o gestor do posto/Rede deve solicitar à LBC
+sua ativação, informando os dados do estabelecimento, indicando se a
+solicitação será referente a um posto específico ou para toda a Rede e o tempo
+máximo a ser configurado para utilização dos códigos de descontos da 99.
+
+OBS! A ativação poderá ser feita posto a posto ou para toda a Rede,
+dependendo da forma como o gestor distribui os responsáveis pela integração
+em suas empresas (um responsável por posto ou um para a Rede).
+
+Em seguida, a LBC enviará um QR code para o gestor/proprietário e, assim
+que confirmado seu recebimento, realizará a ativação do QR code e a
+configuração do tempo.
+
+ATENÇÃO! O QR code é enviado somente ao gestor/proprietário, e este é
+quem decidirá se o código será compartilhado com outros colaboradores.
+
+O QR code recebido deve ser lido através do aplicativo Google Authenticator e,
+a partir desse momento, ficará vinculado a conta de usuário do Google que
+foi utilizada.
+   ❖​ABASTECIMENTOS COM TEMPO EXCEDIDO
+        Com a ativação do recurso, nas situações em que houver necessidade
+de utilização do código de desconto da 99, em abastecimentos que tenham
+sido realizados há mais tempo do que o configurado, o gestor ou responsável
+poderá autorizar sua utilização por meio do Google Authenticator.
+
+ATENÇÃO! O código de autorização poderá ser gerado por TODOS que
+tenham recebido o QR code e tenham feito sua vinculação no aplicativo.
+
+Neste cenário, a seleção do abastecimento e a digitação do código da 99
+ocorrem normalmente, porém, ao registrar o código (F4) o PDV alertará que o
+abastecimento excedeu o tempo configurado para aplicação de desconto.
+
+
+
+
+Para este caso, após clicar em “Ok”, dois caminhos podem ser seguidos:
+   ●​ Utilizar o ESC - Cancelar para prosseguir com o cupom sem aplicação
+      do código de desconto da 99;
+   ●​ Informar o código de autorização gerado pelo Google Authenticator,
+      como segunda etapa de verificação, após o código da 99, separado-os
+      por dois pontos (:). Por exemplo:
+          ○​ Código 99 = 1A2B3;
+          ○​ Código de autorização
+              conforme imagem;
+             ○​ Código informado na tela da 99 = “1A2B3:456789”, conforme
+                demonstrado abaixo. É preciso registrar (F4) para avançar.
+
+
+
+
+      ❖​INFORMAÇÕES COMPLEMENTARES
+​      Abaixo, seguem informações referentes às principais dúvidas sobre o
+processo:
+   ●​ Alteração no tempo configurado para solicitação do código de
+       autorização.
+A solicitação deve ser feita à LBC informando os dados da empresa e o novo
+tempo. A alteração entrará em vigor logo após sua efetivação.
+
+   ●​ Dispositivo utilizado para geração do código perdido/trocado.
+No caso de perda do dispositivo utilizado para geração do código de
+autorização, ou outro motivo que impossibilite seu uso, o gestor/proprietário
+deve informar à LBC imediatamente para habilitação de um novo.
+
+  ●​ Desligamento do gestor/responsável pela geração do código de
+      autorização.
+Deve-se comunicar à LBC imediatamente para as devidas atualizações.1
+
+
+
+
+1
+    Versão do documento: MAR/2026
+

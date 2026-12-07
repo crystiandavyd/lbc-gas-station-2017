@@ -1,0 +1,27 @@
+     LBCGAS: CONTROLE DE PONTO - RELATÓRIO DE FALTAS,
+                  ATRASOS E ATESTADOS
+        A partir da versão 10.53v Develop do LBCGAS, está disponivel o
+relatório de Faltas, atrasos e atestados no menu de Apuração de ponto. O
+objetivo é centralizar as informações de frequência dos funcionários, permitindo
+a consulta das ocorrências de faltas, atrasos e atestados com maior agilidade.
+
+Para gerar o relatório, acesse o menu Movimentações > Controle de ponto dos
+funcionários > Apuração de pontos > Impressora (ALT+I) e selecione a opção
+Histórico de Faltas, Atrasos e Atestados.
+
+ATENÇÃO! Utilize a opção Tipos de abonos para atestados para selecionar
+os tipos de abonos que devem ser considerados na coluna Atestados. Esta
+seleção é salva por usuário e deve ser feita na primeira geração do relatório.
+
+
+
+
+OBS! Marque a opção Desde a admissão para processar todas as ocorrências
+do funcionário, desde sua contratação.1
+
+
+
+
+1
+    Versão do documento: NOV2026
+

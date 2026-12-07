@@ -1,0 +1,58 @@
+                             LBC AVIATION
+      A partir da versão 9.97 DEVELOP do LBCGAS está disponível o registro
+do consumo de Aeronaves no LBCGAS, através do LBCAviation.
+
+Após configurado, ao executar o sistema, identifique a aeronave pelo seu
+prefixo ou identifique o cliente pelo seu nome ou código. Após identificação
+informe o volume do abastecimento, o número do cupom e registre.
+
+
+
+
+Depois de registrar o consumo será exibido o resumo do lançamento. Também
+é possível que seja verificado o histórico de registros a partir do botão Ver
+lançamentos.
+
+
+
+
+ATENÇÃO! Os consumos registrados não podem ser excluídos a partir da tela
+de lançamento ou de exibição do histórico. Qualquer ajuste ou correção devem
+ser realizados a partir do Fechamento de caixa, no LBCGAS.
+   ❖​ CONSULTA DE AERONAVES E EMPRESAS
+
+      A partir da versão 10.47t Develop do LBCGAS, está disponível o recurso
+de consulta dos clientes com base no prefixo da aeronave ou na identificação
+do mesmo.
+
+OBS! Atualmente, este recurso é independente da funcionalidade de registro
+dos consumos, ou seja, são utilizações distintas.
+
+Após configurado, ao executar o sistema, selecione a opção de pesquisa
+(Prefixo, CPF/CNPJ, Nome), informe o critério de pesquisa e utilize o ENTER
+para que sejam apresentados os dados do cliente.
+
+
+
+
+Para realização de uma nova consulta utilize o botão Nova consulta (F2).
+      ❖​ LBCGAS
+
+       No LBCGAS é feita a importação dos consumos registrados no
+LBCAviation. No menu Movimentações > Fechamento de caixa, selecione ou
+inclua um novo caixa, acesse a aba de Recebimentos de Vale-cliente e utilize
+o botão   para poder realizar a importação dos lançamentos registrados.
+
+
+
+
+A partir do registro dos lançamentos no fechamento de caixa, os mesmos
+estarão disponíveis para faturamento do cliente e outras operações
+relacionadas à rotina de Vale-cliente.1
+
+
+
+
+1
+    Versão do documento: SET/2026
+

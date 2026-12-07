@@ -1,0 +1,39 @@
+ LBCGAS: COLETA DE VALORES - CORREÇÃO DO VALOR DE
+              SANGRIA NÃO COLETADA
+​      A partir da versão 10.51g do LBCGAS, está disponivel a possibilidade de
+alterar o valor de sangrias pendentes de coleta no LBCGAS. O objetivo é
+permitir a correção da sangria imediatamente após a importação do caixa, sem
+a dependência do PDV, tornando o proceso mais ágil.
+
+Para ativação, no menu Utilitários > Configurações > Financeiro > Coleta de
+valores, marque a opção Permitir correção de sangrias pendentes de
+coleta.
+
+
+
+
+Após ativada a configuração, na tela de exibição das sangrias, em Financeiro >
+Coleta de valores (sangrias), será exibido o botão Corrigir sangria
+PENDENTE.
+Ao utilizar o botão para correção de sangria pendente, será exibida a tela para
+que seja informado o valor correto da sangria.
+
+
+
+
+Após corrigido, o valor da sangria ficará destacado em vermelho, tanto na lista
+de sangrias quanto no caixa de sua origem, no detalhamento das sangrias
+registradas.
+
+
+
+
+ATENÇÃO! A correção realizada irá refletir nos recebimentos do caixa em que
+a sangria foi registrada.1
+
+
+
+
+1
+    Versão do documento: SET/2026
+

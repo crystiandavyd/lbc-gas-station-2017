@@ -1,0 +1,86 @@
+  LBCGAS: OBRIGAR EMISSÃO DE NFE PARA CONSUMIDOR
+               CNPJ NÃO CADASTRADO
+​      A partir das versões 10.51l Develop do LBCGAS e 53.10 Develop do
+LBCPDV, está disponivel a possibilidade de obrigar a emissão de NFe (mod.55)
+no PDV para consumidores não cadastrados, quando Pessoa Jurídica
+(CNPJ), tanto para identificações avulsas no PDV quanto no POSLBC. Para os
+consumidores cadastrados, a emissão do cupom ocorrerá conforme as
+definições dos respectivos cadastros.
+
+OBS! É pré-requisito a ativação e configuração do módulo LBCPDV - NFe para
+                           emissão de NFe no PDV.
+
+   ❖​ LBCGAS
+
+Para ativação, no menu Utilitários > Configurações > Módulo PDV > Módulo
+PDV/DFe > NFe - Geral, marque a opção Obrigar emissão de NFe ao
+identificar um consumidor não cadastrado e identificado como Pessoa
+Jurídica. Salve a configuração, exporte os dados para o PDV e aguarde a
+sincronizadação dos dados.
+
+
+
+
+OBS! Se o módulo LBCPDV - NFe tiver sido habilitado no momento da ativação
+da configuração, pode ser necessário reiniciar o PDV Server.
+   ❖​ LBCPDV
+
+No PDV, ao informar CNPJ para identificação do consumidor, ao registrá-lo, o
+sistema exibirá a mensagem abaixo informando sobre a necessidade de
+emissão da NFe. Observe que com a exibição da mensagem o sistema já
+altera automaticamente o modelo de emissão do cupom.
+
+
+
+
+Quanto a identificação do consumidor, existem dois comportamentos possíveis:
+  ●​ Identificação do consumidor e alteração do modelo do cupom
+     automaticamente após o OK na mensagem - no caso do CNPJ
+     informado já ter sido consultado na Receita Federal, através do ícone
+     , ou ter ocorrido o preenchimento manual dos dados da Pessoa Jurídica
+     (Nome, CNPJ e Endereço).
+  ●​ Alerta ao operador e exibição da tela do F10 para preeenchimento
+     de informações faltantes - no caso em que os dados do consumidor
+     estejam incompletos (Nome ou Endereço). Somente após completar os
+     dados de identificação do consumidor será possível seu registro e
+     alteração do modelo do cupom.
+
+ATENÇÃO! Recomenda-se que seja utilizado o ícone da Receita Federal para
+consulta dos dados do consumidor pelo CNPJ, de modo a prevenir possíveis
+erros de digitação e possibilidade de rejeição da NFe por parte da Receita
+Federal. Nos casos em que se opte pelo preenchimento manual das
+informações, recomenda-se ao menos a utilização do ícone dos Correios
+para consulta do endereço, também de modo a prevenir possíveis erros de
+digitação e possibilidade de rejeição da NFe por parte da Receita Federal.
+   ❖​ LBCPOS
+
+No POS a identificação do consumidor não teve alterações e continua
+ocorrendo normalmente, porém, no PDV, foi preciso incluir a verificação
+automática do CNPJ avulso informado no terminal.
+
+ATENÇÃO! O comportamento descrito neste documento refere-se a
+identificação de consumidores não cadastrados, através da opção Incluir
+dados do consumidor.
+
+
+
+
+Após a finalização do pagamento no POS, quando o abastecimento for
+selecionado do PDV, o CNPJ informado será consultado automaticamente na
+Receita Federal e o modelo do cupom alterado para NFe (mod. 55), para a
+emissão do cupom.
+      Ainda em relação ao POS, caso a consulta automática do CNPJ não
+possa ser realizada por quaisquer motivos, o sistema exibirá a mensagem
+abaixo e apresentará a tela do F10 para preenchimento manual dos dados.
+
+
+
+
+ATENÇÃO! Ocorrendo erro na consulta do CNPJ o abastecimento não será
+mais processado pela Emissão automática de cupons. Será preciso que o
+operador selecione-o para uma nova tentativa de consulta ou para que os
+dados do cliente sejam informados manualmente, caso a consulta continue
+apresentando erro.1
+1
+    Versão do documento: OUT/2026
+

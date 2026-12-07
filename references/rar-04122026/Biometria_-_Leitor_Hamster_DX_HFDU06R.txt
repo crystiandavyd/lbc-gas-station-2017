@@ -1,0 +1,22 @@
+     BIOMETRIA: LEITOR BIOMÉTRICO HAMSTER DX HFDU06R
+       A partir da versão 49.70 Develop do LBCPDV está disponível a
+integração com o leitor biométrico FingerTech Hamster DX HFDU06R, para
+coleta de impressão digital e validação do consumidor identificado pela
+biometria.
+
+
+
+
+Para utilização, com o módulo ativado, no PDV, acesse o menu Utilitários >
+Configurações > Configurações gerais > Biometria > Modelo do leitor
+biométrico conectado à máquina e selecione HAMSTER DX HFDU06R.
+
+
+
+
+Todo o processo de coleta, identificação do consumidor e aprovação das
+novas biometrias coletadas, continuam sendo executados sem alterações.1
+
+1
+    Versão do documento: FEV/2026
+

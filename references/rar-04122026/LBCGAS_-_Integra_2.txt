@@ -1,0 +1,24 @@
+      LBCGAS – INTEGRAÇÃO DE COMPATIBILIDADE DA
+         IMPRESSORA DE ETIQUETAS ZEBRA ZD220
+
+
+       A partir da versão 10.31v do LBCGAS Nuvem, passou a ser
+disponibilizada a compatibilidade com a impressora de etiquetas Zebra ZD220
+por meio do LBC-Drop. Essa atualização possibilita a impressão de etiquetas
+diretamente pelo sistema utilizando os padrões de linguagem ZPL e TSPL,
+garantindo maior precisão e integração no processo de impressão.
+
+       Com essa implementação, foram adicionadas duas novas configurações
+na tela de impressão de etiquetas: a definição da linguagem de comando da
+impressora —para a ZD220, deve ser selecionada a opção IMPRESSORA ZPL
+— e o preenchimento do nome da impressora instalada no computador,
+exatamente conforme cadastrado no sistema operacional.
+
+
+
+
+      O método tradicional de impressão, baseado na dimensão das etiquetas
+permanece disponível e continuará funcionando normalmente para modelos de
+impressoras mais antigos, porém a partir dessa versão também será exigido
+o nome da impressora instalada.
+

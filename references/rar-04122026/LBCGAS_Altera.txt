@@ -1,0 +1,57 @@
+LBCGAS: ALTERAR AMBIENTE PARA EMISSÃO DE CUPOM DE
+              NFE (MOD. 55) NO LBCPDV
+
+
+      A partir das versões 9.77q Develop do LBCGAS e 43.04 Develop do
+LBCPDV, está disponível a possibilidade de realizar a alteração do ambiente de
+emissão do cupom fiscal na tela de identificação do cliente (F10) no PDV.
+
+   ● LBCGAS
+
+       Para ativar esta funcionalidade acesse o menu Utilitários >
+Configurações > Módulo PDV > Módulo PDV/DFE > NFe Geral, marque a
+opção para “Permitir selecionar o modelo no ato da venda após identificar o
+cliente (F10)” e realize a exportação dos dados para o LBCPDV.
+
+
+
+
+ATENÇÃO: A utilização desta funcionalidade depende da ativação e
+configuração do módulo LBCPDV - NFe, necessário para que seja possível a
+emissão de documentos fiscais modelo 55 diretamente na pista.
+   ● LBCPDV
+
+        A partir da versão informada, sempre que for acionada a tela de
+identificação do consumidor (F10), será possível verificar o campo para a
+seleção do modelo do documento que será emitido. Porém, sua utilização
+somente poderá ser realizada após identificação de cliente cadastrado no
+sistema e desde que a configuração citada anteriormente tenha sido ativada.
+
+
+
+
+Após a seleção do modelo e o registro do cliente, o sistema irá alterar o tipo do
+documento que será emitido para NFe.
+● INFORMAÇÕES ADICIONAIS
+
+  Outras informações á respeito da implementação realizada:
+
+     ○ No LBCPDV, na tela de identificação do consumidor, será exibido
+       por padrão o modelo do documento utilizado pelo cliente, ou seja,
+       NFCe (65) ou SAT (59).
+     ○ Quando o cadastro identificado no LBCPDV estiver com a
+       configuração de “Consumos deste cliente no PDV devem ser
+       registrados em nota fiscal modelo 55 (NFe).” ativa, não será
+       permitido alterar o ambiente do cupom que será emitido. Esta
+       configuração poderá ser verificada na aba “1. Dados cadastrais”
+       no cadastro do cliente.
+     ○ Os cupons emitidos com alteração do ambiente poderão ser
+       consultados no LBCPDV em Relatórios > Histórico de cupons, ou
+       no LBCGAS, após a importação do caixa, em Fiscal >
+       Documentos fiscais emitidos no PDV.
+     ○ Na emissão da NFe a RFB valida os dados cadastrais do cliente,
+       além do CNPJ/CPF, também são verificados a Inscrição Estadual
+       e os dados de Endereço, por exemplo. Na possibilidade destes
+       dados apresentarem divergências a nota poderá apresentar
+       rejeições na sua emissão.
+

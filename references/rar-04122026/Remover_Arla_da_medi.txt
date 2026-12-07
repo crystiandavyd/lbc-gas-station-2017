@@ -1,0 +1,18 @@
+   LBCGAS: REMOVER O ARLA DA MEDIÇÃO DE TANQUES
+        QUANDO VENDIDO COMO COMBUSTÍVEL
+
+
+         A partir da versão 9.75u Develop do LBCGAS está disponível, em
+Utilitários > Manutenção do sistema LBC, a possibilidade de realizar a remoção
+do Arla da tela de medição de tanques.
+
+O objetivo é impedir que seja gerado o LMC do Arla, quando este for vendido
+como combustível, ou seja, cadastrado como combustível e vinculado a
+tanque, bomba e bico de abastecimento.
+
+
+
+
+Para a venda do Arla como produto essa funcionalidade não terá efeito, uma
+vez que nesta condição não há registro de medição de tanques.
+

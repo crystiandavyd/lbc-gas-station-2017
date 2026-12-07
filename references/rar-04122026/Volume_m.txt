@@ -1,0 +1,11 @@
+LBCGAS - VOLUME MÉDIO DE COMBUSTÍVEL NO RELATÓRIO
+     DE VENDA DIÁRIA SINTÉTICA COM PROJEÇÃO
+        A partir da versão 10.21t Develop do LBCGAS, está disponível, no
+relatório de Venda de combustíveis > Venda diária sintética com projeção, a
+visualização do volume médio de combustível vendido no período. O
+objetivo é fornecer informação que auxilie na projeção de compra dos
+combustíveis.
+
+O Volume médio será calculado considerando o volume total vendido do
+combustível, dividido pelo total de dias do período informado.
+

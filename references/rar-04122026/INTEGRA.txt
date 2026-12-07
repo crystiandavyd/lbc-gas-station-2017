@@ -1,0 +1,34 @@
+                INTEGRAÇÃO COM A SOLUÇÃO CONCEPT
+
+       Está disponível no sistema LBC a comunicação com a solução Concept,
+da Companytec. Este equipamento possui a particularidade de realizar a leitura
+de abastecimentos da placa de automação e a leitura dos volumes de
+combustíveis dos tanques, ou seja, funciona como uma placa concentradora
+(protocolo de comunicação Horustec) e um medidor de tanques (protocolo de
+comunicação Veeder Root).
+
+
+
+
+Outras informações a respeito do equipamento podem ser verificadas neste
+link.
+
+      Tanto para a comunicação com o LBCAUTOMACAO quanto com o
+LBCMEDICAO a configuração é realizada de forma padrão, sendo necessário
+informar o IP do equipamento (o mesmo IP para ambos os módulos) e a porta
+de comunicação TCP (portas diferentes para os dois módulos).
+
+   ● LBCAUTOMACAO: no parâmetro informar o IP e o número da porta
+     TCP. Exemplo: /IP:999.999.999.999 /1234;
+   ● LBCMEDICAO: no parâmetro informar a quantidade de tanques e o
+     número da porta TCP. Exemplo: /TQ9 /TCP:1234;
+         ○ No arquivo CONFIG informar o IP do medidor na configuração de
+           “Endereço TCP/IP do medidor (Veeder Root Modelos TLS4 e
+           TLS4-B”.
+
+
+
+
+Se houver dúvidas quanto as configurações de comunicação do sistema com o
+equipamento, solicite auxílio do técnico responsável pela instalação do mesmo.
+

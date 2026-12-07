@@ -1,0 +1,18 @@
+LBCPDV - EXIBIR SALDO DISPONÍVEL NA TELA DO F10 APÓS
+            IDENTIFICAÇÃO DO CONSUMIDOR
+
+
+       A partir da versão 49.92 Develop do LBCPDV, está disponível a
+funcionalidade que exibe o saldo disponível do cliente. O objetivo é facilitar a
+visualização do saldo dos clientes na tela de identificação do consumidor (F10).
+
+
+
+
+                                       1
+
+
+
+1
+    Versão do documento: MAR/2026
+

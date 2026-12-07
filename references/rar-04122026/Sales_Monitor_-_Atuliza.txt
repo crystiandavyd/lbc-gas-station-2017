@@ -1,0 +1,30 @@
+                 Sales Monitor - Atualização em 2111/2023
+
+      A partir da versão 2.2.01.231121 do módulo Sales Monitor, adicionamos
+a coluna Projeção no card Comparativo de vendas e a venda total de
+combustíveis no gráfico do card Venda por Combustíveis.
+
+Inclusão da coluna de Projeção no card Comparativo de vendas
+
+      A coluna de projeção exibe uma estimativa de vendas no final do
+período utilizando como base a média de vendas até a data atual. O valor da
+projeção é calculado através da fórmula:
+
+       Volume atual / Qtd de dias x Qtd de dias do mês
+
+   •   Versão desktop
+
+
+
+
+   •   Versão Mobile
+Inclusão da venda total de combustíveis no gráfico de Venda por
+Combustíveis.
+
+  •   Versão desktop
+
+
+
+
+  •   Versão Mobile
+

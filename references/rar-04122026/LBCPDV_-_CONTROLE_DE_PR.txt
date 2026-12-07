@@ -1,0 +1,74 @@
+              CONTROLE DE PRÉ-VENDA DELIVERY
+
+
+       A partir das versões 43.83 do LBCPDV e 9.87F do LBCGAS,
+disponibilizamos uma nova função de controle de pré-vendas (Delivery), que
+permite criar pedidos/comandas através do registro de venda de itens
+diretamente no LBCPDV. Além do novo recurso, novas otimizações foram
+acrescentadas a tela de vendas do Modulo FOOD do LBCPDV, facilitando a
+seleção de comandas para seu fechamento ou o cancelamento.
+
+      Para ativar essa função, no LBCGAS, acesse Utilitários > Configurações
+> Módulo FOOD Service > Geral. Em seguida marque a opção “Ativar
+controle pré-venda”, conforme mostra a imagem abaixo.
+
+
+
+
+​     Após a ativação, exporte os dados para o LBCPDV.
+​
+      Na tela de vendas, faça a inclusão dos itens realizando o procedimento
+padrão de vendas.
+
+
+
+
+​      Após registrar os itens do pedido, utilize o comando ALT + D para incluir
+os itens em uma nova comanda. Assim que a mensagem for exibida, clique em
+SIM para confirmar o registro do lançamento.
+      Em seguida, o PDV irá sugerir auxílio ao operador para cálculo do troco.
+Este recurso está disponível a partir da versão 47.07 Develop do LBCPDV.
+
+
+
+
+Caso o operador aceite a sugestão, será exibida uma nova tela com o valor
+total dos itens que serão lançados na comanda e solicitando que seja
+informado o Valor recebido, para que seja calculado o valor do troco.
+
+
+
+
+​
+      Após a criação da comanda com os itens informados, o LBCPDV irá
+informar qual a numeração de comanda foi utilizada.
+
+
+
+
+O operador logado no caixa será o vendedor vinculado a essa comanda.
+Através do terminal de comandas é possível acessar a comanda criada,
+visualizar os itens registrados e caso necessário, incluir novos itens ao pedido.
+       Para finalizar a comanda e realizar a emissão do cupom, utilize o
+comando CTRL + F para acessar a lista de comandas. Na lista de comandas
+foram incluídos novos comandos para otimizar a operação no PDV FOOD.
+
+Utilizando a barra de espaços, agora é possível selecionar várias comandas
+para venda.
+
+
+
+
+Esse processo pode ser utilizado para realizar a emissão de um mesmo cupom
+utilizando as comandas selecionadas. Ao pressionar ENTER, após a seleção, o
+PDV irá exibir a mensagem ao usuário solicitando a confirmação da seleção
+para prosseguir com o pagamento da venda.
+​      A seleção de comandas também pode ser utilizada para realizar
+múltiplos cancelamentos. Para realizar essa ação, após selecionar as
+comandas, pressione a tecla DELETE.
+
+O LBCPDV irá exibir a tela de cancelamento, exibindo no cabeçalho as
+comandas selecionadas e o valor total do cancelamento. Para prosseguir o
+usuário deve informar seus dados incluindo o motivo do cancelamento que será
+atribuído para as comandas selecionadas.
+

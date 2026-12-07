@@ -1,0 +1,92 @@
+                LBCGAS: CADASTRO DE VEÍCULOS
+      A partir da versão 10.11v Develop do LBCGAS, foi implementado o
+cadastro de veículos no sistema, disponível em Cadastros > Veículos.
+
+O objetivo é permitir vincular mais informações ao cadastro de Clientes, com
+informações adicionais sobre os veículos autorizados, além da placa e da
+descrição do veículo. Agora será possivel informar também os dados da frota,
+detalhes dos veiculos e outras informações de identificação do motorista, por
+exemplo.
+
+   ❖​ INCLUSÃO DE CADASTRO
+
+      Para cadastrar um novo veículo pressione a tecla INSERT e preencha
+os campos apresentados na tela, conforme descrito abaixo.
+
+OBS! Os campos Prestador, Tipo de veículo 1 e Tipo de veículo 2,
+necessitam de liberação no Perfil de acesso para cadastro. Na medida que
+estes dados são informados, eles serão armazenados para cadastros futuros.
+   ●​ Nome do cliente: identifique o cliente ao qual o veículo será vinculado;
+   ●​ Status: indique o status do cadastro (Ativo, Inativo ou Bloqueado);
+   ●​ Prestador: informe ou selecione o nome da empresa prestadora do
+      serviço;
+   ●​ Frota: informe o nome da frota do veículo;
+   ●​ Nome do Motorista, Telefone e CPF: informe os dados de identificação
+      do motorista;
+   ●​ Placa, Tipo veículo, Modelo veículo, Ano e Cor: informe os dados de
+      identificação do veículo. É possível informar características adicionais,
+      caso seja necessário identificar mais de uma placa para o veículo;
+   ●​ Validade cadastro: defina a data limite para a disponibilidade do
+      cadastro do veículo no PDV. Após definir a data, se necessário, marque
+      a opção “Bloquear a placa 1 automaticamente após o vencimento do
+      cadastro de veículo”.
+         ○​ Com a configuração marcada, o cadastro vencido terá seu status
+              atualizado para “BLOQUEADO”;
+   ●​ Senha para consumo no PDV: informe a senha que deve ser utilizada
+      para autorizar a identificação da placa no PDV (mesma senha que é
+      configurada no cadastro de Placas, dentro do cadastro de Clientes).
+
+Após salvar o cadastro o mesmo será listado na tela principal de cadastro de
+veículos.
+
+
+
+
+   ❖​ CADASTRO DE CLIENTES
+
+        No cadastro do Cliente, acessando a aba 2. Comercial e clicando no
+botão Placas Cadastradas, é possível visualizar as novas placas vinculadas a
+partir dos veículos cadastrados.
+
+
+
+
+ATENÇÃO! Qualquer alteração ou exclusão de placas, incluídas a partir do
+Cadastro de veículos, deve ser feita diretamente na tela do cadastro.
+   ❖​ CSV DOS VEÍCULOS CADASTRADOS​
+
+      Na tela de Cadastro de veículos, é possível gerar o relatório de
+Exportação do cadastro de veículos via CSV, com todos os dados dos
+cadastros realizados. Para acessar o relatório, utilize o atalho ALT+I ou clique
+no ícone de impressora no canto superior direito da tela.
+
+
+
+
+   ❖​ PERFIL DE ACESSO
+
+      Para os usuários que possuem o perfil TOTAL, é possível definir se
+poderão incluir novos prestadores e/ou novos tipos de veículos. Com as
+opções desmarcadas, essas inclusões não são permitidas, neste caso o
+usuário deve selecioná-los a partir das listagens apresentadas no momento do
+cadastro.
+      ❖​ IDENTIFICAÇÃO DO MOTORISTA E FROTA NO PDV
+
+        A partir das versões 10.29k Develop do LBCGAS e 46.65 do LBCPDV,
+foi implementada a identificação automática do motorista e da frota no PDV, a
+partir da placa do veículo, desde que a mesma esteja associada ao cadastro de
+algum veículo no LBCGAS.
+
+
+
+
+No PDV, ao realizar a identificação do cliente (F10), ao informar a placa o
+sistema preencherá automaticamente o nome do motorista e da frota
+informados no Cadastro do veículo.1
+
+
+
+
+1
+    Versão do documento: JUL/2026
+

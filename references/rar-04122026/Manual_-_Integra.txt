@@ -1,0 +1,191 @@
+     MANUAL
+
+ INTEGRAÇÃO COM O
+FIDELIDADE POSTOAKI
+Sumário
+
+    •   Introdução
+
+    •   Objetivo
+
+    •   Pré-Requisitos
+
+    •   Configurações
+
+    •   Processo de utilização
+
+           o Gerar pontuação;
+           o Aplicar Desconto;
+           o Realizar cancelamento de pontuação.
+Introdução
+
+Este documento descreve os procedimentos necessários para instalar,
+configurar e utilizar o módulo fidelidade Integração com PostoAki
+
+PostoAki é um programa de fidelidade, que permite a realização de vendas
+integradas com os aplicativos desenvolvidos pelo PostoAki. Desta forma é
+possível dar desconto, gerar pontuação, resgatar produtos/serviços nos postos
+ou lojas de conveniência.
+
+
+
+Objetivo
+
+O objetivo deste módulo é permitir aos nossos clientes a possibilidade de realizar
+operações de pontuação, descontos e resgates, utilizando o nosso sistema de
+maneira integrada ao programa de fidelidade PostoAki.
+
+
+
+
+Pré-requisitos
+
+Para realizar os processos de pontuação e desconto integrados a este programa
+de fidelidade, é preciso que o estabelecimento contenha e atenda os seguintes
+requisitos.
+
+   •   O estabelecimento deverá ter o CNPJ cadastrado no PostoAki;
+
+   •   Liberação do módulo junto a LBC Sistemas;
+
+   •   Cadastros de produtos, combustíveis e serviços sincronizados entre o
+       sistema LBC e o aplicativo do PostoAki “preço de venda”;
+
+   •   Os usuários que farão registro de pontuação e desconto, deverão conter
+       os seus CPFs devidamente cadastrados no sistema LBC;
+Configurações
+Para utilizar este módulo é muito importante que as devidas configurações sejam
+realizadas. Disponível em Utilitários > Configurações > Integrações > Programas
+de Fidelidade.
+
+
+
+
+Siga os passos abaixo:
+
+   1. Marque a opção: “Ativar integração com programas de fidelidade”.
+
+   2. Selecione o tipo de ambiente que será utilizado para comunicação: Oficial
+      - Produção.
+
+   3. Selecione o programa de fidelidade com a descrição “PostoAki”, tecle
+      “Enter”, preencha os campos “Usuário” e “Senha” e selecione o status
+      “Ativo”.
+         o As credenciais serão fornecidas pelo programa PostoAki.
+
+   4. Clique na opção “Registrar alterações”.
+   •   Inativar integração:
+
+       Caso o estabelecimento opte por inativar a integração, basta o usuário
+       selecionar o programa, teclar “Enter”, alterar o status para “Inativo” e clicar
+       na opção “Registrar as alterações”.
+
+
+   •   Renovar Token:
+
+       A renovação de token deverá ser realizada, apenas quando o usuário
+       entender que o token utilizado não é mais seguro.
+
+   5. Salve as configurações e exporte os dados para o LBCPDV.
+
+
+Utilização – Gerar pontuação
+
+Para realizar uma venda gerando “Pontuação PostoAki”, siga os passos abaixo:
+
+   1. Inicie o processo de emissão do cupom, relacione todos os itens
+      desejados para venda, finalize o cupom teclando (F11), informe o(s)
+      meio(s) de pagamento(s) a serem registrados e clique na opção “ENTER
+      – Registrar pagamento e finalizar”.
+
+   2. Nesse momento o sistema irá apresentar a tela abaixo, preencha os
+      campos devidamente.
+             a) Vendedor(a): Nesse campo o sistema irá apresentar o código,
+                nome e CPF do vendedor responsável pelo registro da
+                pontuação.
+
+                ▪   Por padrão o sistema irá informar o vendedor responsável
+                    pelo caixa, para alterar clique sobre o campo e selecione o
+                    vendedor desejado. Como mencionado anteriormente o
+                    cadastro do usuário/vendedor deverá conter os dados do
+                    CPF cadastrado no LBCGas obrigatoriamente.
+
+             b) Código fornecido pelo cliente: Neste campo informe o código
+                de pontuação fornecido pelo consumidor;
+
+                ▪   Para que o consumidor tenha acesso a este código, ele
+                    precisa ter o aplicativo PostoAki.
+
+             c) F4 – Registrar: Após inserir os dados clique sobre este botão
+                para registrar as informações.
+
+
+   3. ESC – Sair descartando comunicação PostoAki: Ao clicar neste botão
+      o sistema irá descartar a comunicação de venda daquele cupom junto ao
+      programa de fidelidade PostoAki.
+
+         o Caso o usuário deseje acionar a comunicação para este cupom
+           novamente, será necessário cancelar o processo de venda e iniciá-
+           lo novamente.
+
+
+Utilização – Aplicar desconto PostoAki
+Para realizar uma venda aplicando “Desconto PostoAki”, siga os passos abaixo:
+
+   1. Inicie o processo de emissão do cupom, relacione todos os itens
+      desejados para venda, finalize o cupom teclando (F11), informe o(s)
+      meio(s) de pagamento(s) a serem registrados e clique na opção “ENTER
+      – Registrar pagamento e finalizar”.
+
+   2. Nesse momento o sistema irá apresentar a tela abaixo, informe o código
+      de desconto fornecido pelo consumidor;
+3. F4 – Registrar: Após inserir os dados clique sobre este botão para
+   registrar as informações.
+
+
+4. Caso o código informado obtenha descontos para os itens vendidos o
+   sistema irá realizar a atualização dos valores a serem cobrados do cliente
+   e exibirá a seguinte mensagem:
+   5. Para seguir com o processo de emissão do cupom dê “OK” na mensagem,
+      relacione os meios de pagamentos a serem registrados e clique na opção
+      “ENTER – Registrar pagamento e finalizar”.
+
+         o Informativo: O valor da venda no aplicativo do consumidor será
+           apresentado com valor bruto da compra, detalhando o valor de
+           desconto.
+
+   6. Cancelar processo registro de pagamento: Se o usuário não seguir
+      com a emissão do cupom, teclando (ESC – Cancelar) na tela de registro
+      da forma de pagamento, o sistema irá exibir a seguinte mensagem:
+
+            a) Sim = O sistema fará o cancelamento de todos os lançamentos
+               do cupom automaticamente.
+
+            b) Não = O sistema irá retornar a tela de registro das formas de
+               pagamento.
+
+
+
+
+Regra de negócio para descontos e acréscimos definidos no
+sistema LBC.
+Ao realizar uma venda contendo desconto ou acréscimo parametrizado no
+sistema LBC, os valores serão destacados normalmente no aplicativo PostoAki
+Observação: Caso o produto possua um desconto no aplicativo do PostoAki,
+mais no momento da venda ele sofreu um desconto ou acréscimo definido no
+sistema da LBC, sempre será acatado o desconto definido no LBC.
+
+Segue abaixo os tipos de descontos e acréscimos relacionados ao LBC.
+
+   •   Desconto condicional no item (Ctrl+D);
+   •   Desconto/Acréscimo preço especial vinculado:
+         o Cliente (F10) e (Ctrl+F10);
+         o Forma de pagamento (Alt+F10);
+         o RFID;
+         o POS LBC;
+
+Realizar cancelamento de cupom e pontuação
+Ao realizar o cancelamento de um cupom que gerou pontuado ou aplicou
+desconto pelo PostoAki, a operação será estornada/cancelada junto ao
+PostoAki automaticamente.
+

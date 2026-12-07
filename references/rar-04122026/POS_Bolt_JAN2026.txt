@@ -1,0 +1,23 @@
+                                    LBC POS BOLT
+       A partir da versão 49.08 Develop do LBCPDV está disponível a
+integração do LBC POS com a adquirente Bolt, nos terminais Sunmi P2.
+Atualmente, o terminal aceita transações das bandeiras Visa, Mastercard, Elo,
+Brasilcard e do PIX nos pagamentos de abastecimentos.
+
+
+
+
+A configuração do aplicativo é realizada no formato padrão, não há
+configurações exclusivas da integração.
+
+Conforme a UF, pode ser necessário a configuração da funcionalidade
+Integrador de pagamentos, disponível no LBCGAS, em Utilitários >
+Configurações > Módulo PDV - POS LBC - Geral, para integração dos
+pagamentos eletrônicos realizados nos terminais móveis com seus documentos
+fiscais correspondentes (NFe/NFCe).
+
+O aplicativo LBCPOS está disponível na loja de aplicativos da Bolt.1
+
+1
+    Versão do documento: JAN/2026
+

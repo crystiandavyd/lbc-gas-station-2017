@@ -1,0 +1,16 @@
+ LBCGAS - EXIBIÇÃO DA MARGEM DE LUCRO NAS TABELAS
+                 DE PREÇOS ESPECIAIS
+       A partir da versão 10.09d Develop do LBCGAS, na tela de Definição, em
+Cadastros > Preços especiais, é possível visualizar os valores das margens de
+lucro de acordo com os preços de venda configurados nas tabelas.
+
+A margem será apresentada com valor percentual e valor monetário, sendo
+calculada sobre o Preço de custo do item.
+
+
+
+
+A exibição das margens também será apresentada no relatório de “Definição
+das tabelas de preços especiais”, disponível na tela de cadastros através do
+atalho ALT+I.
+

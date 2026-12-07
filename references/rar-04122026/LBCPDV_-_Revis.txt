@@ -1,0 +1,20 @@
+  LBCPDV – ATUALIZAÇÃO DA INTEGRAÇÃO CLUBE CERTO
+
+
+       Com o objetivo de atualizar o método de comunicação via API, foi
+realizada uma revisão da integração CLUBE CERTO e disponibilizada a partir
+da versão 49.74 do LBCPDV.
+
+       A habilitação da integração continua sendo feita através de licença de uso
+e da inclusão das credenciais da Clube Certo no LBCGAS.
+
+
+
+
+       Em situações específicas em que seja indispensável manter o método de
+comunicação anterior via WebService, deverá ser criado exclusivamente para
+essa finalidade o arquivo “ClubeCerto_WS.ON” na pasta raiz do LBCPDV.
+
+       Detalhes sobre a utilização da integração, podem ser conferidos clicando
+no link com a documentação completa no Wordpress.
+

@@ -1,0 +1,26 @@
+    LBCGAS: APLICAR RETENÇÃO DE IR COMO DESCONTO NA
+                          NFE
+       A partir da versão 10.31n Develop do LBCGAS está disponível o recurso
+de aplicar o valor de Retenção de IR como desconto nas notas fiscais emitidas
+pelo LBCGAS.
+
+ATENÇÃO! A utilização desta funcionalidade é de responsabilidade do
+estabelecimento, devendo verificar com sua contabilidade sobre sua ativação.
+
+Para ativação, acesse o menu Utilitários > Configurações > Movimentações >
+Emissão de notas fiscais e marque a opção “Considerar a retenção de IR
+como desconto ao emitir a nota fiscal”.
+
+
+
+
+Após ativação, na emissão da NFe, caso o cliente selecionado esteja
+configurado para Reter IRRF, o valor da retenção será informado como
+desconto da nota fiscal, sendo considerado no Valor total da nota.1
+
+
+
+
+1
+    Versão do documento: FEV/2026
+

@@ -1,0 +1,12 @@
+ LBCPDV – DESTACAR O TROCO DO ÚLTIMO CUPOM NA
+                TELA DE VENDAS
+       A partir da versão 45.41 do LBCPDV, incluímos a informação do valor do
+troco concedido no último cupom na tela de vendas logo após a emissão.
+
+
+
+
+      Sempre que registrado pelo operador de caixa, o valor será exibido entre
+o nº do documento e o valor total do cupom, até que a próxima emissão de
+cupom ou quando o operador sair da tela de vendas do caixa.
+

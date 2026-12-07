@@ -1,0 +1,61 @@
+LBCGAS – MELHORIAS NO RECEBIMENTO DE CARTÕES DE
+CRÉDITO
+
+       A partir da versão 9.89C do LBCGAS, foram disponibilizadas novas
+configurações para otimizar o processo de recebimentos de cartões de crédito,
+incluindo automaticamente despesas relacionadas a taxa administrativa e a
+baixa individual por forma de pagamento e data de recebimento.
+
+
+       Incluindo automaticamente despesas de taxa administrativa
+
+       A nova configuração registra automaticamente a despesa configurada
+como padrão para taxa administrativa de cartões, permitindo que o usuário
+selecione lotes de cartões de diferentes administradoras e valores de taxas
+diferentes.
+
+      Para ativar o novo recurso, acesse Utilitários > Configurações >
+Financeiro > Geral e marque a opção “Incluir automaticamente, a DESPESA
+padrão de taxa administrativa ao registrar recebimento de lotes de cartões”.
+      Utilizando a configuração, ao clicar no botão Registrar recebimento na tela
+de Recebimento de lotes, o sistema irá incluir a despesa automaticamente
+conforme as informações do cadastro da forma de pagamento.
+
+
+
+
+      Para permitir maior customização da nova função, foram acrescentadas
+novas opções de bloqueio no perfil de acesso dos usuários:
+
+   •   Edição da data de recebimento.
+   •   Edição da conta destino.
+   •   Inclusão/Exclusão manual de despesas/receitas.
+      É importante que ao utilizar as novas configurações, o cadastro da forma
+de pagamento esteja com os dados previamente cadastrados para que o
+lançamento seja criado corretamente. Para isso é recomendado revisar os
+seguintes campos: Conta bancária destino, Despesa PADRÃO para as taxas
+administrativas, Tx.Adm(%), Prazo para recebimento.
+     Baixa individual por forma de pagamento e data de recebimento
+
+
+      Utilizando a nova configuração, será possível selecionar diferentes formas
+de pagamento em um processo de recebimento e o sistema irá criar lotes de
+acordo com as formas de pagamento selecionadas e consolidando por data de
+recebimento.
+
+
+
+
+      No exemplo abaixo selecionamos 3 formas de pagamento.
+       Ao clicar no botão “Registrar recebimento” o sistema irá baixá-los
+individualmente, consolidando os lotes por forma de pagamento e data de
+recebimento.
+
+
+
+
+     Para utilizar esta configuração é utilizada em conjunto com a inclusão
+automática da despesa padrão de taxa administrativa uma vez que o processo
+também é realizado automático de acordo com as informações da forma de
+pagamento.
+

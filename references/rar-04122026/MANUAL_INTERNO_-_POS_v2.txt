@@ -1,0 +1,363 @@
+MANUAL INTERNO
+   LBC POS +
+
+
+
+
+     VERSÃO 1.0.1
+    Fevereiro de 2024
+SUMÁRIO
+ 1. Introdução
+
+ 2. Objetivo
+
+ 3. Pré-requisito
+
+ 4. Instalação Xampp
+
+ 5. Configuração do Xampp
+
+ 6. Arquivos HTDOC’s (APLICAÇÃO WEB)
+
+ 7. Configuração LBCGAS
+
+ 8. Ativação e configuração m-Sitef
+
+ 9. Informações Adicionais
+Controle de versão
+Versão          Responsável   Data atualização   Alterações
+1.0.0           Yam           05/09/2023         Criação do documento
+1.0.1           Yam           16/02/2024         Informações Adicionais
+1. Introdução
+  O POS + realiza a comunicação através do aplicativo m-SiTef. Esse aplicativo
+desenvolvido pela Software Express para a plataforma Android, tanto em celular
+ou tablet como em POS, que realiza transações (TEF) através do servidor SiTef.
+
+   Este aplicativo contém a biblioteca CliSiTef e possibilita ao integrador a
+facilidade de apenas interagir com as funcionalidades da CliSiTef, sem a
+necessidade de controlar o fluxo das transações.
+
+2. Objtievo
+Auxiliar os técnicos da LBC na configuração e utilização do POS +.
+
+
+3. Pré-requisito
+     •   Firebird 2.5;
+
+     •   WI-FI;
+
+     •   Licença de uso 5911 – POS LBC WIFI;
+
+     •   Licença de uso 5802 – SITEF Software express;
+
+     •   Firewall configurado com liberação das portas 3050 (Firebird), 7077
+         (SqlServer) e 8088 (Xampp);
+
+     •   Xampp;
+
+     •   LBCPDV v43.45 – DEVELOP.
+
+     •   Cadastro das empresas junto ao Sitef.
+4. Instalação do Xampp
+  •    Execute o instalador como administrador> Clique no botão NEXT.
+
+
+
+
+   •   Na próxima tela vamos selecionar os componentes que o xampp vai
+       executar, deixaremos habilitado apenas APACHE, PHP e
+    PHPMYADMIN.
+
+
+
+
+•   Na próxima tela será solicitado o caminho de instalação do Xampp,
+    deve ser realizada por padrão no caminho C:\XAMPP\;
+
+
+
+
+•   Desmarque a opção “Learn more aboutBitnami for XAMPP”;
+
+•   Clique no botão Next> Next> Finish, após selecione um idioma e
+    clique em SAVE.
+5. Configuração do Xampp
+
+
+Após instalação é necessário configurar o xampp para execução com o
+LBCPOS;
+
+
+
+
+    1. Config: Ao clicar nessa opção será disponibilizado acesso as
+       configurações do xampp.
+  2. Apache: Nesta opção vamos configurar o arquivo httpd.conf, será
+     necessário localizare configurar os campos conforme instrução abaixo:
+
+     ➢ Busque por Listen 80 e substitua por Listen 8088.
+
+     ➢ Busque por ServerName localhost:80 e substitua por
+
+ServerName localhost:8088.
+
+
+
+
+  3. PHP: Nesta opção vamos configurar o arquivo php.ini, será
+     necessário realizar as alterações a seguir:
+
+        ➢ Busque por “;extension=php_interbase.dll” e retire o “;”.
+
+        ➢ Busque por “;extension=php_sockets.dll” e retire “;”;
+
+         ➢ Busque por “;date.timezone”, retire o ‘;’ e acrescente após o
+            sinal de igual a palavra“Sao_Paulo”, esse fusohorário é
+            apenas para estados enquadrados no horário de brasília.
+Após realizar as configurações basta clicar no botão “start”.
+6. Arquivos HTDOC’s (APLICAÇÃO WEB)
+
+Para realizar essa etapa da configuração será necessário acessar o
+caminho C:\xampp\htdocs, neste diretório serão extraídos os arquivos do
+pacote “POSLBC Arquivos PHP (htdocs) ”.
+
+Localize o arquivo config.php e realize as configurações conforme baixo;
+
+
+
+
+ 1. Neste campo vai ser informado o IP do servidor de pdv;
+
+ 2. Este campo deve ser preenchido com o caminho do banco de dados
+     do PDV, porém deve ser separado por barras duplas conforme na
+     imagem;
+
+ 3. Neste campo será informado o IP da máquina onde foi instalado o
+     Xampp, o ideal é sempre instalar o xampp no servidor do PDV.
+
+
+
+
+    ➢ Para o correto funcionamento do POS é necessário que a instalação do
+       LBCPDV seja realizada no diretório padrão C:\D\ARQUIVOS DE
+PROGRAMAS\LBCPDV, caso a pasta da instalação esteja como
+LBCPISTA é necessário acertar o diretório.
+
+
+•   Após todas as configurações execute o LBCPDV SERVER e realize
+    a consulta de configurações através do link >
+    http://localhost:8088/lbcpos_verificar.php
+
+•   Se todos os campos estiverem corretamente configurados vai
+    retornar a tela a seguir:
+
+
+
+
+•   Caso exista alguma inconsistência o campo será destacado com
+    erro.
+7. Configuração LBCGAS
+
+
+Além das configurações realizadas na xampp é necessário realizar
+configurações e definições no LBCGAS.
+
+As configurações serão realizadas em UTILITÁRIOS> CONFIGURAÇÕES>
+MÓDULO PDV> MÓDULO PDV/DFE> POS LBC – GERAL.
+
+
+
+
+    1.    Neste campo será informado o IP da máquina onde o xampp foi
+         instalado, esse ip deve ser seguido da porta do xampp 8088;
+          Ex.: 192.168.2.146:8088
+
+    2.    Este campo é reservado para informar a quantidade máxima de
+         abastecimentos que devem ser exibidos para seleção do
+         vendedor, é possível exibir no máximo 7 abastecimentos;
+
+    3. Nesta função é possível determinar um intervalo de tempo máximo para
+         o abastecimento ser quitado no POS. O objetivo dessa função é vetar o
+   recebimento de abastecimentos antigos com as formas de pagamento
+   débito, crédito ou vale cliente, se preenchermos o campo com 0 (zero)
+   qualquer abastecimento poderá ser quitado no POS independente do
+   tempo;
+
+4. Forma de pagamento DÉBITO padrão que será utilizada quando
+   nenhuma outra forma de pagamento compatível com a transação for
+   encontrada;
+
+5. Forma de pagamento CRÉDITO padrão que será utilizada quando
+   nenhuma outra forma de pagamento compatível com a transação for
+   encontrada;
+
+6. Esta função permite definir no POS o valor que será abastecido e
+   realizar o pagamento antes do abastecimento. O valor que foi
+   transacionado no POS é enviado para a bomba;
+
+7. Esta função permite que formas de pagamento que estiverem com
+   REDE AUTORIZADORA e BANDEIRA para POS LBC configuradas no
+   cadastro não apareçam no pdv para lançamento manual na emissão do
+   cupom;
+
+8. Se habilitarmos essa função não será permitido quitar abastecimentos
+   no POS com a forma de pagamento dinheiro;
+
+9. Essa função impede quitar abastecimentos avulsos;
+
+10. Essa função proporciona agilidade na utilização do POS, com essa
+   opção marcada para acessar as funções do POS basta digitar os 3
+   dígitos do código do usuário seguido da senha para entrar na tela de
+   funções.
+
+   EX: Funcionário com o código 32 e senha 123 032123
+11. Permite desabilitar a tela de controle de cupons com pagamento
+   direcionado para oPOS;
+  •   Quando for emitido algum cupom com as formas de pagamento curinga
+      para serem recebidos no POS o PDV vai exibir um contador no canto
+      inferior direito, demonstrando número do cupom, data, valor e operação.
+
+  12. Se habilitarmos essa função é possível identificar qual via é do
+
+
+
+
+      estabelecimento e qual via é do cliente;
+
+
+
+
+  13. Forma de pagamento padrão para DÉBITO que será usada no PDV
+      para dar baixa no abastecimento e recebe-lo no POS;
+
+  14. Forma de pagamento padrão para CRÉDITO que será usada no PDV
+      para dar baixa no abastecimento e recebe-lo no POS;
+
+
+
+
+Nesta parte podemos vincular tabelas de preço especial, essas tabelas serão
+acionadas pelo POS para alterar o preço na bomba antes do abastecimento.
+15. Tabela vinculada a função DÉBITO;
+
+16. Tabela vinculada a função CRÉDITO;
+
+17. Habilitando essa função é possível acionar uma tabela de preço
+   especial também para a forma de pagamento dinheiro, porém essa
+   precisa ser vinculada no cadastro de formas de pagamento;
+
+
+
+18. Se habilitarmos essa função e configurar a emissão automática de
+   cupons no PDV é possível imprimir o CFE do cupom NFCE/SAT, apenas
+   após emissão do cupom que a função imprimir CFE é habilitada;
+
+
+
+
+19. Esta opção permite selecionar bicos de abastecimentos que serão
+   exibidos no POS, esses cupons serão listados por bico, independente
+   do funcionário que realizou o abastecimento. Essa função é
+   interessante para clientes que não utilizam Rfid para liberar as bombas;
+
+   ATENÇÃO: Informe os bicos, separando-os por “ , ” (vírgula) ou “ - “
+   (traço). Ex. 01,02,03,05,10,12,17.
+20. Usuários que terão acesso ás funções configuradas para acesso
+    exclusivo dos gerentes;
+
+21. Recebimentos de pagamentos sem cupom ou abastecimento vinculado,
+    essencial em momentos de contingência, habilitando esse campo
+    apenas pessoas com acesso de gerente;
+
+
+
+
+22. Permitir parcelamento na funcionalidade pagamento de cupom, se
+    habilitado apenas pessoas com acesso de gerente;
+
+23. Outras opções: Nesta opção é possível gerar relatórios, se essa opção
+    for habilitada apenas pessoas com acesso de gerente poderão utilizar a
+    função;
+
+24. Correntistas: Se essas opções estiverem marcadas apenas quem
+    possuir acesso de gerente poderá realizar essas transações.
+
+
+•   Após finalizar as configurações, é necessário exportar para o PDV e
+    reiniciar o server para acatar as atualizações.
+8. Ativação e configuração POS +
+  Para começar a utilizar o POS +, o primeiro passo consiste em solicitar ao
+setor comercial que envie um e-mail para cadastro@gerun.com.br, contendo o
+Termo de Adesão da Gertec. Após o envio, o cliente terá a possibilidade de
+verificar seus contratos junto à Gertec por meio do seguinte link:
+www.gertec.com.br/contratos-e-documentos/.
+
+   Posteriormente, será necessário enviar um novo e-mail para
+alda.nunes@lbcsistemas.com.br, requisitando o QR Code para a vinculação do
+terminal. Nesse e-mail, é fundamental incluir o CNPJ, o nome do posto e a
+quantidade de terminais que serão utilizados por esse posto. Segue abaixo o
+modelo do e-mail:
+
+               Assunto: Vinculação do Terminal ao POS +
+
+               Prezado(a),
+
+               Segue a solicitação para vinculação do terminal:
+
+               •   Quantidade de terminais a serem vinculados: [Inserir Número de
+                   terminais do posto]
+               •   Nome do Posto: [Inserir Nome do Posto]
+               •   CNPJ: [Inserir CNPJ]
+               •   REDE: [Inserir o nome da rede]
+
+               Agradecemos a atenção para esse assunto.
+
+               Atenciosamente,
+
+Assim que for gerado o Qrcode para vinculação ele terá validade de 30 dias,
+além disso também será disponibilizado as OTPs a serem usadas em cada
+terminal.
+Abaixo segue um exemplo do Qrcode a ser utilizado.
+Após receber o Qrcode, ao iniciar o terminal será aberto uma tela para realizar o
+scan do Qrcode ou inserir o pin.
+
+
+
+
+Obs.: Se a tela para a leitura do Qrcode não aparecer ao ligar o terminal, basta
+abrir o aplicativo Gertecbox.
+Assim que o processo esteja concluído, basta reiniciar o terminal para que os
+aplicativos LBCPOS e MSITEF estejam disponíveis e pronto para uso.
+
+Caso esses dois aplicativos não apareçam na tela inicial do terminal, basta ir no
+aplicativo Smart store e realizar o download.
+
+
+
+
+Após os dois aplicativos estarem disponíveis no terminal, toque no LBCPOS para
+executá-lo. Na primeira execução será apresentada a tela com os menus das
+configurações.
+
+
+
+
+1. Nessa tela será preciso informar o endereço e a porta de comunicação que está
+   sendo executada a aplicação Xampp. (Ex.: 192.168.1.85:8088)
+2. Para acessar a configuração do Sitef é necessário informar a senha do dia.
+ 3. Testar comunicação Sitef. (Caso ocorra uma falha ao se comunicar com a
+    Software Express, pode ser que o aplicativo do m-SiTef NÃO tenha sido
+    instalado, portanto verificar na SMARTSTORE e caso necessario faça o
+    download.)
+
+Após configuração do Sitef aplicada basta CONECTAR e utilizar o LBCPOS
+normalmente.
+
+
+
+9. Informações Adicionais
+   •   Se ocorrer a quebra do terminal POS, se o equipamento não estiver
+       funcionando, ou caso haja a necessidade de substituição do dispositivo, o
+       cliente deve entrar em contato diretamente com o suporte da Gertec pelo
+       número (11) 2575-1000, selecionando a opção "Suporte".
+

@@ -1,0 +1,23 @@
+  LBCGAS - EXCLUSÃO DE MÚLTIPLOS LANÇAMENTOS DE
+  DESCONTOS E ACRÉSCIMOS NO FECHAMENTO DE CAIXA
+      A partir da versão 10.13f Develop do LBCGAS, está disponível a
+possibilidade de selecionar múltiplos lançamentos de descontos e acréscimos
+para exclusão, no Fechamento de caixa. O objetivo é tornar mais eficiente o
+processo de exclusão dos lançamentos, deixando-o mais ágil e assertivo.
+
+Com o caixa em modo Edição, ao selecionar a opção “Descontos e
+Acréscimos”, estarão disponíveis novas teclas de atalhos para a seleção dos
+lançamentos:
+
+OBS: Os atalhos disponíveis em cada opção podem ser identificados no
+rodapé da tela.
+
+   ●​ Tecla S - seleção de lançamentos aleatoriamente;
+         ○​ Ao utilizar a tecla S sobre o lançamento já marcado, sua seleção
+            será desfeita.
+   ●​ Teclas CTRL+S - seleção de todos os lançamentos;
+   ●​ Teclas CTRL+D - desmarcar todos os lançamentos selecionados.
+
+À medida que os registros são marcados é apresentado o totalizador dos
+lançamentos e habilitado o botão “Excluir selecionados”.
+

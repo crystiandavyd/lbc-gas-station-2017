@@ -1,0 +1,29 @@
+                       LBCGAS: CNPJ ALFANUMERICO
+      A partir da versão 10.45 Develop do LBCGAS, está disponível a
+possibilidade de utilização de CNPJ Alfanumérico em lançamentos gerais do
+sistema, tais como Cadastros, Faturamentos, Entradas de notas e etc.
+
+De acordo com a Receita Federal, o CNPJ Alfanumérico é exclusivo para
+novos cadastros e surge como uma alternativa ao esgotamento dos números
+de CNPJ existentes atualmente. O CNPJ Alfanumerico começa a ser utilizado a
+partir deste mês (JUL/2026). A apresentação do projeto pela RFB pode ser
+acessada em CNPJ Alfanumérico — Receita Federal.
+
+      Para que o sistema esteja preparado para a utilização do CNPJ
+Alfanumérico, é preciso que o sistema esteja atualizado. Caso a versão do
+LBCGAS esteja inferior a 10.45, solicite a atualização ao nosso suporte.
+
+
+
+
+A partir da atualização o sistema estará apto para lançamentos com CNPJ
+Alfanumérico.1
+
+
+
+
+                               Imagem meramente ilustrativa.
+
+1
+    Versão do documento: JUL/2026
+

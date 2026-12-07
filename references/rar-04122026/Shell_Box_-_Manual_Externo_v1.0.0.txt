@@ -1,0 +1,103 @@
+       MANUAL
+
+INTEGRAÇÃO SHELL BOX
+
+
+
+
+        Versão 1.0.0
+        JULHO2026
+CONTROLE DE VERSÃO
+
+Versão   Responsável   Data         Atualizações
+
+1.0.0    Yam Santana   10/07/2026   Criação do documento.
+SUMÁRIO
+1. INTRODUÇÃO.................................................................................................4
+2. OBJETIVO....................................................................................................... 4
+3. PROCEDIMENTO INICIAL.............................................................................. 4
+4. PRÉ-REQUISITOS.......................................................................................... 4
+5. UTILIZAÇÃO....................................................................................................5
+    5.1. Passo a passo para abastecer com o Shell Box..................................... 5
+    5.2. LBCPDV.................................................................................................. 6
+ 1.​   INTRODUÇÃO
+       A Integração Shell Box permite que os abastecimentos pagos pelo
+aplicativo Shell Box sejam registrados automaticamente no LBCPDV.
+
+O processo acontece automaticamente, sem necessidade de lançamento
+manual pelo operador de caixa. Isso reduz erros operacionais, agiliza o
+atendimento e garante que os pagamentos realizados pelo aplicativo sejam
+registrados corretamente no sistema.
+
+ 2.​   OBJETIVO
+      Este manual apresenta orientações sobre os passos necessários para a
+configuração e utilização da integração.
+
+ 3.​   PROCEDIMENTO INICIAL
+        Para ínicio do processo de integração é preciso que o estabelecimento
+esteja habilitado junto a Shell e que seu Gestor acesse o Portal do Revendedor
+e registre um chamado na categoria “Shell Box → Integração com PDV',
+solicitando o vínculo do CNPJ com a LBC Sistemas.
+Após a conclusão do chamado, a Shell iniciará automaticamente o envio das
+transações para a LBC e o processo de configuração da integração poderá ser
+solicitado.
+
+ 4.​   PRÉ-REQUISITOS
+      Para que a integração possa ser configurada conforme o esperado são
+necessárias algumas informações e ações prévias:
+
+         ●​ Ter sido realizado o processo de vinculação mencionado acima;
+         ●​ LBCPDV na versão 51.14 Develop ou superior;
+         ●​ Cadastrar formas de pagamento para utização da integração.
+
+OBS! Caso a empresa deseje um controle mais analítico das transações do
+Shell Box, recomenda-se criar uma forma de pagamento específica para cada
+modalidade disponível.
+
+Modalidades suportadas no Shell Box atualmente: Cartão de Crédito, Cartão
+de Débito, Voucher Combustível, Pix, PayPal, Carteira Digital, Empresas,
+Crédito Combustível, Parceiro de Abastecimento, NuPay Crédito, NuPay
+Débito, Desconto Raízen, Shell Box Clube, Minhas Campanhas e Gestão
+de Preços SBE.
+ 5.​   UTILIZAÇÃO
+      Após ter sido concluída a confguração da integração, sua utilização
+ocorrerá conforme descrito a seguir.
+
+       5.1.​   Passo a passo para abastecer com o Shell Box
+      Ao abastecer o cliente poderá utilizar o aplicativo Shell Box para realizar
+o pagamento do abastecimento de forma rápida e segura. O processo é
+simples:
+
+   ➔​ Baixar o aplicativo Shell Box e realizar o cadastro, informando a forma
+      de pagamento de preferência;
+   ➔​ Ao chegar ao posto,o consumidor deve informar ao frentista que o
+      pagamento será realizado pelo Shell Box;
+   ➔​ Acessar o aplicativo e selecionar a opção "Digite para pagar";
+   ➔​ Informar o código da bomba onde será realizado o abastecimento;
+   ➔​ Aguardar a conclusão do abastecimento;
+   ➔​ Após o término, confirmar a operação no aplicativo clicando em
+      "Concluir".
+
+Após a confirmação do pagamento, a transação será enviada automaticamente
+para a LBC para sincronização do abastecimento no PDV..
+     5.2.​   LBCPDV
+      Após a conclusão do abastecimento e confirmação do pagamento pelo
+consumidor, o LBCPDV destacará o abastecimento correspondente na
+coloração laranja, indicando que o mesmo foi realizado pelo Shell Box
+
+
+
+
+ATENÇÃO! A forma como o abastecimento é apresentado no PDV indica se o
+mesmo foi pago pelo aplicativo ou não (ou seja, se há necessidade de
+pagamento ao frentista).
+   ●​ Abastecimento COM o símbolo "$" depois do valor: indica que o
+      pagamento foi realizado pelo aplicativo Shell Box. Nesse caso, a venda
+      será finalizada automaticamente pela emissão automática ou pela
+      utilização do ENTER sobre o mesmo..
+   ●​ Abastecimento SEM o símbolo "$": indica que o cliente informou no
+      aplicativo Shell Box que realizará o pagamento ao operador,
+      normalmente em dinheiro. Nesse cenário, a venda não será finalizada
+      automaticamente, sendo necessário ao operador de caixa realizar o
+      recebimento da venda.
+

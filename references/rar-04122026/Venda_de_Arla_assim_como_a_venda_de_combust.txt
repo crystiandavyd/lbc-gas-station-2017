@@ -1,0 +1,27 @@
+   LBCPDV: PERMITIR SELECIONAR O ARLA PARA VENDA
+                 COMO COMBUSTÍVEL
+
+
+      A partir das versões 9.75u Develop do LBCGAS e 41.93 Develop do
+LBCPDV, está disponível a possibilidade de venda do Arla como combustível,
+apesar da inexistência de código ANP para o mesmo.
+
+Para que isto seja possível é necessário que o mesmo tenha sido cadastrado
+com estrutura de combustíveis, ou seja, em cadastros de combustíveis e
+vinculado a tanque, bomba e bico de abastecimento.
+
+
+
+
+Atenção: Para a exibição do Arla na tela de vendas, como na imagem acima,
+sua estrutura também precisa estar ligada a placa concentradora.
+       No LBCGAS, quando ocorrer a importação do caixa, a venda realizada
+irá constar em “Venda de combustíveís”.
+
+
+
+
+      A venda do Arla como produto não foi alterada, desde que seu cadastro
+seja realizado em cadastros de Produtos. Neste caso, o sistema continua
+apresentando as informações do Arla como já ocorria.
+

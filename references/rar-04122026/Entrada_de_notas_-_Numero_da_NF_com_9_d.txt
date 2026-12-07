@@ -1,0 +1,11 @@
+         LBCGAS: INFORMAR 9 DÍGITOS NO NÚMERO DA NF
+      A partir da versão 10.47t Develop do LBCGAS, está disponível a
+possibilidade de informar o número da NF com 9 dígitos, no lançamento de
+entrada de notas.1
+
+
+
+
+1
+    Versão do documento: AGO/2026
+

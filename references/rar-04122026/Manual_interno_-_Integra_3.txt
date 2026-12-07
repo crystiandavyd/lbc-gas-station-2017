@@ -1,0 +1,406 @@
+ MANUAL INTERNO
+
+
+INTEGRAÇÃO RAÍZEN
+
+
+
+
+     VERSÃO: 1.0.0
+
+     Agosto de 2022
+                                                SUMÁRIO
+
+
+1. Apresentação.................................................................................................3
+
+1.1 Pré-requisitos...............................................................................................3
+
+2. Instalação e configuração.............................................................................4
+
+         2.1 Ativação do Server BI.......................................................................4
+
+         2.2 Ativação e configuração da integração Raízen no LBCGAS........5
+
+3. Perfil de acesso..............................................................................................6
+
+4. MIX de Produtos.............................................................................................7
+
+         4.1 Gerenciando o MIX de Produtos......................................................9
+
+5. Sincronização do cadastro de produtos...................................................11
+
+         5.1 Vinculando produtos por código...................................................12
+
+         5.2 Cadastrando produtos a partir da tela de MIX de Produtos........14
+
+6. Utilização no LBCPDV.................................................................................16
+
+7. Venda de MIX de produtos no fechamento de caixa do LBCGAS..........19
+
+8. Relatório de vendas de mix de produtos...................................................21
+Controle de versão
+Versão         Responsável        Data atualização   Alterações
+1.0.0          Vitor Marum Cruz   16/08/2022         Criação do documento
+                           1. APRESENTAÇÃO
+        Este manual foi desenvolvido com objetivo de auxiliar na configuração e
+utilização da integração Raízen.
+
+      Através dele, iremos apresentar as rotinas de gerenciamento e cadastro
+de MIX de produtos e embalagens, rotina de venda no LBCPDV, detalhamento
+no fechamento de caixa, relatórios e outras configurações.
+
+
+
+                              1.1 Pré-requisitos
+
+   1. Módulo LBCGAS na última versão disponível (versão mínima 9.55d).
+
+   2. Licença de uso da Integração BI (cód. 5029).
+
+   3. Licença de uso da Integração Selcon Shell (cód. 5932)
+
+   4. Token de autenticação da integração Raízen.
+
+   5. Pacote de arquivos da integração Raízen. (Link para download)
+                      2. Instalação e configuração
+                          2.1 Ativação do Server BI
+
+       Após a liberação e atualização das licenças de uso, deve ser realizada a
+ativação do Server BI. Para isso, criaremos um atalho do executável do
+LBCGAS.exe com o parâmetro /BI.
+
+
+
+
+       Por padrão, o Server BI opera na porta 8835, mas caso seja necessário,
+pode ser alterada incluído o número da porta precedido de “:” (exemplo:
+/BI:8836).
+
+      Assim que ativado, deve ser solicitado o cadastro da empresa junto a
+Raízen e liberação do token de autenticação ao setor responsável.
+
+      Para que o LBCGAS realize a conexão com o servidor que atualiza as
+tabelas e informações da Raízen é necessário extrair o pacote
+LBCGAS_Selcon.zip na pasta raiz do sistema. Ele é composto por dois
+arquivos, LBCGAS_Selcon.exe e LBCGAS_SELCON.bin.
+      2.2 Ativação e configuração da integração Raízen no LBCGAS
+
+      Acessando o Menu Utilitários > Configurações, selecione a opção Shell
+Select > Geral. Clique no checkbox “Ativar integração com Raízen SelCon”, e
+no campo Token, informe o código de autenticação.
+
+
+
+
+      Ainda na tela de configurações, está disponível a opção de bloquear
+entrada de notas que contenham produtos que não fazem parte da base de
+produtos da Raízen. Esta opção limita apenas entradas de notas que utilizam
+os CFOPs 1102, 2102, 3102 e 1403.
+
+      Quando a configuração estiver ativada, ao incluir um item durante a
+entrada de uma NF, seu código EAN será validado e caso ele não esteja na
+base de produtos da Raízen, seu lançamento será bloqueado.
+
+       Nó tópico 5 deste manual, iremos detalhar como é realizada a
+vinculação do cadastro de produtos do LBCGAS com a base de produtos da
+Raízen SelCon.
+                         3. PERFIL DE ACESSO
+     Para ter acesso a tela de MIX de Produtos e poder utilizar seus recursos,
+devemos configurar o perfil de acesso dos usuários.
+
+       Acessando a opção Usuários do menu Cadastro, selecione um usuário,
+clique no botão “perfil de acesso” e em seguida no botão “gerenciar perfil de
+acesso selecionado”. Na opção Cadastros > MIX de produtos, selecione o tipo
+de acesso do usuário (total, leitura ou negado).
+
+
+
+
+    Na opção “MIX de produtos”, selecione quais as opções serão
+BLOQUEADAS para esse perfil de acesso.
+                         4. MIX DE PRODUTOS
+       No menu Cadastros, estará disponível a nova opção MIX de Produtos. A
+listagem é carregada com o cadastro disponibilizado pela Raízen de acordo
+com cada empresa. A partir dessa tela o usuário por gerenciar quais MIX irá
+comercializar no PDV, editar preço de promoção e cadastrar/vincular produtos
+de um MIX no seu cadastro de produtos do LBCGAS.
+
+
+
+
+      Na imagem abaixo vamos detalhar cada campo da listagem:
+
+
+
+
+1. Ativar/Desativar
+
+Para ativar ou desativar um MIX. A partir desse parâmetro, definimos se o MIX
+de produtos serão comercializados no PDV.
+
+2. Tipo
+
+MIX: Permite selecionar o produto desejado no LBCPDV dentre a variação de
+produtos cadastrados no componente.
+
+Embalagem: Registra a venda direta dos componentes e a variação cadastrada
+em cada um.
+
+3. Descrição
+
+1º Linha - Descrição do MIX/Embalagem;
+
+2º Linha - Um produto de cada variação cadastrada no MIX/Embalagem. Ao
+clicar em qualquer produto apresentado, caso tenha mais variações serão
+exibidas na tela.
+
+4. Quantidade
+
+1º Linha – Quantidade de produtos que compõe o MIX/Embalagem;
+
+2º Linha – Quantidade obrigatória do produto de cada variação cadastrada.
+
+5. Validade
+
+Período em que o MIX/Embalagem será disponibilizado para vendas no
+LBCPDV.
+
+6. Custo
+
+1º Linha – Soma do custo médio das variações de produtos do
+MIX/Embalagem;
+
+2º Linha – Custo médio de cada variação cadastrada no MIX/Embalagem.
+
+7. Venda R$
+
+1º Linha – Soma da Venda R$ média de cada variação cadastrada no
+MIX/Embalagem.
+
+2º - Preço de venda do cadastro do produto apresentado.
+
+8. Margem %
+
+1º Linha – Margem de lucro do MIX/Embalagem.
+2º Linha – Margem de lucro de acordo com o preço de venda ou custo do
+cadastro do produto apresentado.
+
+9. Promo R$
+
+Preço de venda do produto ao vender através do MIX/Embalagem.
+
+10. Código
+
+Código EAN do produto apresentado.
+
+
+
+                     4.1 Gerenciando o MIX de Produtos
+
+       Para permitir a venda de MIX ou embalagem no PDV, é necessário
+ativar seu cadastro e exportar os dados.
+
+        O processo de ativação é realizado selecionando os itens na listagem
+(através da primeira coluna) salvando as configurações e exportando para o
+PDV(podendo ser realizado de maneira automática). Para esta ação iremos
+utilizar os botões na parte inferior da tela.
+
+
+
+
+Localizar – Ao clicar no botão, ou através do atalho Ctrl + L será possível
+localizar um MIX ou embalagem pela sua descrição ou código.
+
+
+
+
+Sair – Ao clicar no botão, a tela será fechada. Caso tenha sido realizada
+alguma alteração, a mensagem abaixo será exibida informando que as
+alterações não salvas serão descartadas caso o usuário prossiga.
+Salvar – Ao clicar nesse botão, as alterações realizadas (ativação ou
+desativação de itens, alterações de valores de margem de lucro e valor de
+promoção) serão gravadas no sistema.
+
+Enquanto nenhuma ação for realizada na tela, o botão ira permanecer inativo.
+
+
+
+
+Para que ele fique ativo é necessário que o usuário tenha realizado ao menos
+uma alteração em um dos itens na tela.
+
+Exportar AUTOMATICAMENTE dados para o LBCPDV – Esta opção pode
+ser utilizada em conjunto com o botão salvar para realizar a exportação de
+dados para o LBCPDV. Quando ativada, após salvar alterações realizadas na
+tela, a exportação de dados é realizada em seguida.
+      5. SINCRONIZAÇÃO DO CADASTRO DE PRODUTOS
+      Para que a venda do MIX de produtos ou embalagem seja realizada no
+PDV e posteriormente tenha suas informações enviadas para a Raízen, é
+necessário que os produtos que compõem os tipos de combo estejam
+cadastrados no LBCGAS ou vinculados através do seu código EAN a um
+cadastro já existente. A verificação do vínculo do cadastro de produtos do
+LBCGAS com o cadastro da Raízen pode ser realizada de duas formas.
+
+      A primeira de maneira é de forma visual na tela do MIX de produtos,
+onde os itens destacados em vermelho indicam produtos que não estão
+cadastrados no LBCGAS (para essa verificação o código do produto da Raízen
+é comparado com o código de produto no LBCGAS).
+
+
+
+
+      A segunda maneira é através do relatório “Produtos não cadastrados no
+LBCGAS” que pode ser acessado através do botão de impressora localizado
+no canto superior direito da tela Administração de MIX de produtos.
+                  5.1 Vinculando produtos por código
+
+      Para vincular um produto que já está cadastrado no LBGAS com o
+produto correspondente ao cadastro da Raízen, basta alterar seu código de
+vendas para o mesmo código utilizado pela integração.
+
+      No exemplo abaixo temos o cadastro do MIX IOG DANONE DANETTE
+CHOCOLATE 180GR, com o código de vendas 7891025110897, que está em
+vermelho indicando não estar vinculado a um produto cadastrado no LBCGAS.
+
+
+
+
+    No cadastro de produtos existe o item DANETTE               DANONE
+CHOCOLATE 180G, com o código de venda 7891025115633.
+        Alterando o código de venda do item para o mesmo código informado
+pela Raízen, a vinculação será realizada automaticamente. Após a vinculação,
+a descrição do produto também será alterada automaticamente para ela
+utilizada pela Raízen para padronização de nomenclatura dos itens.
+
+
+
+
+*O vínculo do cadastro do LBCGAS com o código da Raízen deve ser realizado pelo código de venda principal, não
+podendo ser realizado através do cadastro de “múltiplos códigos”.
+
+       Abaixo podemos visualizar como fica o registro do MIX de produto após
+realizado o cadastro.
+       5.2 Cadastrando produtos a partir da tela de MIX de Produtos
+
+     Para que um MIX ou embalagem seja ativado, é necessário que ao
+menos alguns itens da sua composição estejam cadastrados no LBCGAS.
+Caso este requisito não seja atendido, ao tentar ativá-lo será exibida a
+mensagem abaixo.
+
+
+
+
+        Além vinculação de cadastros via código de vendas, é possível cadastrá-
+lo utilizando os dados de cadastro da Raízen. Para isso, selecionando o
+produto que deseja cadastrar clique no botão ou pelo atalho F2.
+
+
+
+
+      Na tela de cadastro do produto, os campos Descrição, Descrição fiscal e
+código já venda já serão preenchidos conforme os dados da Raízen.
+       Após informar os demais campos e salvar o cadastro do produto, a
+listagem de MIX será atualizada automaticamente.
+
+
+
+
+      Agora que todas as configurações foram realizadas, e o cadastro
+de MIX ativado de acordo com o que irá ser comercializado no PDV,
+veremos no próximo tópico como é registrada a venda e a seleção de
+variação de itens dentro de um MIX de produtos.
+                        6. UTILIZAÇÃO NO LBCPDV
+      Para realizar a venda de um MIX ou embalagem no LBCGAS, informe
+no campo de código de produtos a palavra “MIX” e pressione “enter”.
+
+
+
+
+      Será apresentada a lista de MIX de produtos ativados no LBCGAS. Para
+prosseguir selecione um deles e pressione “enter”.
+
+
+
+
+             * Para pesquisar na listagem é possível utilizar o atalho da barra de espaço.
+      No exemplo abaixo, conforme a descrição da composição do MIX,
+devem ser vendidos no mínimo 2 unidades do produto atender a condição de
+venda do MIX.
+
+
+
+
+       Para informar a quantidade utilize os botões + e – (é possível navegar
+entre os campos da tela utilizando as teclas direcionais do teclado).
+      A venda do cupom é realizar pelos produtos, na imagem abaixo é
+possível verificar que foram vendidos os 2 itens que compõem o MIX.
+
+
+
+
+      No tópico a seguir, iremos verificar como a venda de MIX de produtos e
+detalhada no fechamento de caixa do LBCGAS.
+7. VENDA DE MIX DE PRODUTOS NO FECHAMENTO DE CAIXA
+                      DO LBCGAS
+      A venda de MIX de produtos e embalagens realizadas no LBCPDV
+serão detalhadas no fechamento de caixa, na sessão Venda de produtos, na
+aba MIX de produtos.
+
+
+
+
+       Para cada venda realizada no PDV, com condições diferentes, serão
+exibidos registros separados no fechamento de caixa. No exemplo abaixo
+foram vendidos dois MIX da “PROMOÇÃO CAPSULAS DOLCE GUSTO”
+porém com combinações diferentes.
+      Os produtos vendidos através do MIX de produtos ou embalagem, são
+contabilizados na venda do caixa através da aba Produtos. A edição de itens
+vendidos através do MIX de produtos só pode ser realizada através de
+exclusão e inclusão na aba 3 conforme é orientada na mensagem exibida ao
+usuário.
+       8. RELATÓRIO DE VENDAS DE MIX DE PRODUTOS
+      Para auxiliar na análise de vendas de Mix de produtos, está disponível
+no menu de Relatórios do LBCGAS, a opção Venda de Mix de produtos. Veja
+abaixo como gerar o relatório e as informações que são apresentadas nele.
+
+
+
+
+Mix de produtos a processar: Selecione neste campo quais cadastros de mix
+deseja processar informações para o relatório. Para alterar itens da lista que
+serão processados no relatório, pressione “insert” e selecione entre os MIX do
+cadastro. É possível desmarcar nessa listagem quais itens não deseja
+processar, ou até mesmo deletando na própria tela de geração do relatório.
+
+
+
+
+Tipo de relatório: Atualmente disponível apenas no formato sintético.
+
+Período: Informe o intervalo de datas que deseja processar informações para o
+relatório.
+      Além do formato PDF, o relatório também pode ser gerado para Excel.
+
+
+
+
+        Conforme informações do cadastro e vendas do fechamento de caixa o
+relatório irá apresentar as seguintes informações:
+
+Mix de produtos: Descrição do MIX/Embalagem.
+
+Custo médio R$: Custo médio dos componentes do MIX/Embalagem.
+
+Venda R$: Valor unitário de venda do MIX/Embalagem.
+
+Quantidade: Quantidades vendidas do MIX/Embalagem no período.
+
+Total R$: Valor total de vendas do MIX/Embalagem no período.
+
+Custo R$: Valor total do custo do MIX/Embalagem no período.
+
+Lucro R$: Valor total do lucro com a venda do MIX/Embalagem no período.
+
+Margem %: Margem de lucro sobre o custo do MIX/Embalagem no período.
+

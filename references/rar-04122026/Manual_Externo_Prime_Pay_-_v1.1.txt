@@ -1,0 +1,561 @@
+      MANUAL
+
+
+
+INTEGRAÇÃO PRIME PAY
+SUMÁRIO
+
+
+1.     INTRODUÇÃO ........................................................................................................................ 4
+2.     OBJETIVO ............................................................................................................................... 4
+3.     PRÉ REQUISITOS ................................................................................................................. 4
+4.     INSTALAÇÃO E CONFIGURAÇÃO ................................................................................... 5
+     4.1.     Ativação e configuração no LBC .............................................................................. 5
+       4.1.1.        LBCGAS ................................................................................................................... 5
+       4.1.2.        LBCPDV ................................................................................................................... 7
+       4.1.3.        LBCAUTOMACAO .................................................................................................. 7
+     4.2.     Ativação e configuração do Prime Pay ................................................................... 8
+       4.2.1.        Configurações iniciais ............................................................................................ 8
+       4.2.2.        Sincronizando os dados cadastrais ................................................................... 10
+       4.2.3.        Cadastro da estrutura de pista............................................................................ 10
+       4.2.4.        Tela principal do aplicativo .................................................................................. 11
+       4.2.5.        Configuração do Prime Pay em outro terminal ................................................ 12
+5.     UTILIZAÇÃO DO PRIME PAY ........................................................................................... 13
+     5.1.     Abertura de turno no Prime Pay ............................................................................. 13
+     5.2.     Identificando bicos com pendências..................................................................... 14
+     5.3.     Venda de abastecimentos ........................................................................................ 14
+     5.4.     Venda de produtos ..................................................................................................... 16
+     5.5.     Troca do atendente logado ...................................................................................... 17
+     5.6.     Múltiplas formas de pagamento ............................................................................. 17
+     5.7.     Cupom identificado (nota fiscal paulista) ............................................................ 18
+     5.8.     Vale cliente (Nota à prazo)........................................................................................ 19
+     5.9.     Reenviar nota pendente (contingência/erro/pendente de nota) ..................... 20
+     5.10.       Reimpressão de cupons/comprovantes ........................................................... 21
+     5.11.       Cancelamento de vendas ..................................................................................... 22
+     5.12.       Trocar forma de pagamento................................................................................. 22
+     5.13.       Registro de aferição ............................................................................................... 23
+     5.14.       Sangria....................................................................................................................... 24
+     5.15.      Filtrar atendente ...................................................................................................... 25
+6.     IMPORTAÇÃO E SINCRONIZAÇÃO DAS VENDAS NO LBCPDV ............................ 26
+     6.1.    Visualizando o resumo das vendas no LBCPDV................................................ 27
+     6.2.    Sincronizando as vendas e fechando o caixa no LBCPDV ............................. 28
+     6.3.    Importação do caixa no LBCGAS ........................................................................... 29
+7.     INFORMAÇÕES COMPLEMENTARES ........................................................................... 30
+1. INTRODUÇÃO
+
+       O Prime Pay é um aplicativo de pagamentos que possibilita a venda de
+combustíveis, produtos e a realização de outras operações de forma independente
+do LBCPDV.
+
+
+
+
+A utilização do aplicativo Prime Pay está condicionada a existência de
+conexão com a internet, imprescindível para a comunicação do aplicativo
+com a API de abastecimentos.
+
+
+
+
+2. OBJETIVO
+
+   Este documento apresenta orientações sobre o processo de configuração e
+utilização do aplicativo Prime Pay integrado ao sistema LBC.
+
+
+
+
+3. PRÉ REQUISITOS
+
+       Para a instalação e configuração do aplicativo é preciso que o
+estabelecimento observe os requisitos mínimos necessários:
+
+   •   Garantir a cobertura do sinal do Wifi em toda área em que o Prime Pay será
+       utilizado;
+   •   Informar o CPF nos cadastros dos usuários no LBCGAS;
+   •   Cadastrar formas de pagamento genéricas para transações de débito,
+       crédito e carteira digital (essas devem ser utilizadas quando houver
+       transação referente à forma de pagamento não cadastrada);
+   •   Informar no cadastro das formas de pagamento, exceto às três citadas
+       acima, a Rede autorizadora e a bandeira, através do campo “Identificação
+       da forma de pagamento deste cartão na TEF e LBCPOS”;
+   •   Possuir o módulo Prime Pay junto à LBC Sistemas;
+   •   Solicitar a atualização do sistema LBC para as versões mais recentes
+       disponíveis.
+   •   Possuir as credenciais de login do aplicativo Prime Pay;
+   •   Ter recebido os terminais POS para utilização do Prime Pay;
+   •   Realizar o download e a instalação do aplicativo Prime Pay no terminal
+       enviado pela adquirente, informando-a caso não seja possível;
+   •   No caso da emissão de CF-e via SAT, deve ser disponibilizado um segundo
+       equipamento para as emissões dos cupons do Prime Pay.
+
+
+
+
+4. INSTALAÇÃO E CONFIGURAÇÃO
+
+       A instalação e configuração do aplicativo Prime Pay ocorre em duas etapas
+diferentes: ativação e configuração nos módulos LBC e configuração do aplicativo
+Prime Pay no terminal POS.
+
+   4.1. Ativação e configuração no LBC
+
+
+       4.1.1. LBCGAS
+
+       No LBCGAS, em Utilitários > Configurações > Integrações > Gilbarco Prime
+Pay deve ser realizada a ativação da integração e informados os dados de login.
+Ainda neste menu é possível ativar a configuração para a importação das sangrias
+realizadas no Prime Pay.
+
+      Para estabelecimentos que utilizem o registro das sangrias integradas ao
+      LBCPDV com cofres inteligentes não será permitido a ativação da
+      importação de sangrias.
+
+Por último, informe as formas de pagamento curingas que o LBCPDV deve assumir
+quando não for possível identificar nenhuma forma de pagamento cadastrada para
+a adquirente/bandeira transacionada no Prime Pay e habilite, se for necessário, a
+configuração para impedir o fechamento do caixa no LBCPDV caso exista turno
+Prime Pay não sincronizado.
+
+ATENÇÃO: Antes da exportação dos dados e das configurações no LBCPDV e
+LBCAUTOMACAO, recomenda-se que os abastecimentos pendentes tenham sido
+baixados.
+      4.1.2. LBCPDV
+
+      Neste momento, solicite ao suporte LBC que o computador servidor do
+LBCPDV seja habilitado na licença do Prime Pay, exporte os dados e reinicie todos
+os aplicativos do LBCPDV. Depois de ser reiniciado o Server Módulos deverá ser
+exibido conforme imagem abaixo (após aberto será exibido no canto inferior
+próximo ao relógio).
+
+
+
+
+O Server Módulos é indispensável para a integração e será o responsável pela
+importação das vendas registradas no Prime Pay e pelo envio das informações
+cadastrais para a API do Prime Pay.
+
+      4.1.3. LBCAUTOMACAO
+
+      No LBCAUTOMACAO adicione o parâmetro /PRIMEAPI ao parâmetro já
+configurado. A partir desse momento os novos abastecimentos serão enviados
+para a API de abastecimentos e poderão ser utilizados no Prime Pay.
+
+Finalizadas as configurações o LBCPDV exibirá a informação abaixo sempre que
+for selecionado abastecimentos para emissão no LBCPDV, indicando que existe
+comunicação com o Prime Pay.
+   4.2. Ativação e configuração do Prime Pay
+
+      Com o aplicativo instalado no terminal POS, realize o login para ter acesso
+as configurações.
+
+No primeiro acesso ao aplicativo será apresentada a mensagem “Não existem
+configurações para o CNPJ informado”. A partir do momento que as
+configurações forem realizadas esta mensagem não será mais exibida.
+
+      4.2.1. Configurações iniciais
+
+      As configurações podem ser realizadas conforme a sequência informada
+abaixo, a partir da opção Menu > Supervisão > Configuração:
+   •   Solicite ao suporte LBC que sejam configuradas no aplicativo as senhas de
+       “Supervisor” e “Administrador” para prosseguir.
+
+Será necessário o CNPJ do estabelecimento e a versão do aplicativo Prime Pay
+instalado no terminal POS (identificada em Menu > Sobre).
+
+   •   Na opção Menu > Supervisão > Configuração > Configurações locais do
+       POS, informe o número, a conta caixa do POS e se necessário habilite a
+       opção de “ajustar falha arredondamento bomba”.
+
+O Número do POS deve ser entre 1 até 99 (não informar zeros a esquerda), a
+Conta Caixa do POS igual a “0” e a configuração de arredondamento deve ser
+ativada para bombas Wayne.
+
+   •   Na opção Menu > Supervisão > Configuração > SAT, se for utilizado, habilite
+       e selecione o modelo do equipamento.
+
+Válida para equipamentos SAT (SP) e MFE (CE). Não habilitar para NFCe.
+
+   •   Na opção Menu > Supervisão > Configuração > Emissor fiscal, informe as
+       URL de produção e a URL de contingência.
+
+Para o campo URL Emissor Fiscal - Produção, informar o IP do computador onde
+o SAT/MFE do Prime Pay está conectado (exemplo: https://192.168.100.99/) ou o
+endereço da API do e-Notas para NFCe (neste caso a URL de produção já aparece
+preenchida).
+
+Para o campo URL Contingência Emissor Fiscal - Produção, informe os mesmos
+dados acima, mas sem o “https://”.
+
+   •   Na opção Menu > Supervisão > Configuração > Automação deverá
+       aparecer a chave (Private Key) da API de abastecimentos.
+Nesta configuração poderá ser habilitada a configuração de filtrar atendente, caso
+seja solicitado que somente sejam exibidos os abastecimentos do usuário
+selecionado no terminal Prime Pay.
+
+       4.2.2. Sincronizando os dados cadastrais
+
+       Para a continuidade no processo de configuração do aplicativo é preciso
+que o Prime Pay tenha recebido as informações exportadas pelo LBCGAS, utilize
+a opção Menu > Sincronizar > Receber e verifique se será carregada uma barra
+azul na parte inferior do aplicativo (ela deve ser exibida por alguns segundos).
+
+Verifique se existem produtos sendo exibidos na opção Menu > Consultas >
+Produtos. Se nenhuma informação for atualizada certifique-se de que o LBCPDV
+tenha sincronizado os dados e que Server Módulos esteja em execução, em
+seguida faça uma nova exportação de dados e aguarde a atualização no Prime
+Pay.
+
+       4.2.3. Cadastro da estrutura de pista
+
+       Após a sincronização dos dados, será preciso realizar o cadastro da
+estrutura do estabelecimento no aplicativo igual a estrutura do LBCGAS, conforme
+demonstrado a seguir:
+
+   •   Na opção Menu > Pista > Tanques, utilize o botão de adicionar           para
+       cadastrar os tanques.
+
+Informe no Código Interno o número LMC do tanque no sistema LBC, selecione a
+cor que será utilizada para identificar os bicos vinculados a este tanque e o
+combustível que contém.
+
+   •   Na opção Menu > Pista > Bicos, utilize o botão de adicionar             para
+       cadastrar um novo bico.
+   Informe no Código Interno o hexa do bico, em Código informe o número do
+   bico e habilite a opção “Visível” para que o bico seja exibido no Prime Pay. Em
+   Número do Tanque informe o tanque e identifique a Bomba.
+
+
+
+
+      4.2.4. Tela principal do aplicativo
+
+      Após concluir o cadastro da estrutura retorne à tela principal do Prime Pay,
+será apresentada a mensagem “Não existe um turno aberto ou atendente
+alocado” até que um turno seja iniciado no aplicativo. Dê o OK na mensagem e
+verifique a exibição da estrutura conforme o cadastro realizado: na vertical são
+indicadas as bombas e na horizontal são indicados os bicos, as cores de cada bico
+correspondem aos combustíveis relacionados nos tanques.
+       4.2.5. Configuração do Prime Pay em outro terminal
+
+       Caso exista um segundo terminal para ser configurado, realize o processo
+a seguir para que a configuração seja realizada de forma mais rápida.
+
+   •   No terminal que já estiver configurado, acesse a opção Menu > Supervisão
+       > Backup.
+
+Informe a senha solicitada e aguarde terminar o processo.
+
+   •   No terminal NÃO configurado, realize o login e acesse a configuração Menu
+       > Supervisão > Configuração > Configurações locais do POS.
+
+Informe o mesmo número de POS informado para o primeiro terminal configurado
+e retorne para ao Menu > Supervisão > Restore, informe a senha e aguarde até
+que o Prime Pay restaure os dados do backup. Em seguida, acesse a opção Menu
+> Pista > Copiar Configuração Pista, digite a senha solicitada e aguarde até que
+o Prime Pay faça a cópia das configurações.
+ATENÇÃO: Para realização do restore será necessária uma senha especial, que
+deve ser solicitada à LBC.
+
+Retorne para a opção Menu > Supervisão > Configuração > Configurações locais
+do POS e altere a identificação do número de POS de modo que seja informado
+uma identificação única para cada terminal, verifique se os cadastros e demais
+configurações foram copiadas com êxito. Após conferir as informações faça um
+backup do terminal.
+
+5. UTILIZAÇÃO DO PRIME PAY
+
+      Com as configurações e cadastros realizados o aplicativo pode ser utilizado
+para realização de vendas e demais operações. A seguir serão apresentadas as
+principais operações que podem ser realizadas no Prime Pay.
+
+   5.1. Abertura de turno no Prime Pay
+
+Após finalizadas as configurações e os cadastros utilize a opção Menu >
+Administração > Troca de turno, informe o número do turno e o funcionário.
+OBSERVAÇÃO: O número solicitado para a abertura/troca do turno não possui
+relação com o cadastro de turnos existente no LBCGAS.
+
+   5.2. Identificando bicos com pendências
+
+      Na coluna vertical, onde são indicadas as bombas cadastradas, a cor que
+identifica as bombas é alterada se houver abastecimentos pendentes ou não. A
+cor azul indica que os bicos da bomba estão livres e a vermelha indica que existe
+algum bico da bomba com abastecimento pendente para ser baixado.
+
+
+
+
+OBSERVAÇÃO: Pode ser necessário arrastar a visualização das bombas para a
+esquerda para visualização de alguns bicos, no caso da bomba possuir mais que
+quatro (4) bicos vinculados.
+
+   5.3. Venda de abastecimentos
+
+      Após abertura do turno, na tela principal do aplicativo selecione o bico, toque
+no botão de adicionar   , confira o valor em Total da Venda e depois confirme      à
+venda.
+
+Para adicionar outro abastecimento a venda atual, antes de confirmar, utilize o
+botão voltar   , selecione outro bico e adicione o abastecimento. Para abortar a
+venda utilize o botão cancelar   para que as informações sejam descartadas.
+ATENÇÃO: É possível que seja adicionado produtos com o abastecimento
+selecionado, para isto alterne para a aba de produtos pista.
+
+Selecione a forma de pagamento e o cupom será emitido. O Prime Pay permite
+que a impressão do cupom seja descartada no momento da emissão, mas permite
+a reimpressão a partir da opção de Histórico de vendas.
+     5.4.      Venda de produtos
+
+      Na tela principal do aplicativo, toque sobre a aba de produtos pista, realize
+a leitura do código de barras    ou pesquise pelo produto e toque sobre ele para
+adicioná-lo à venda.
+
+Para verificar os produtos adicionados na venda utilize o botão de listar   . Se for
+preciso alterar a quantidade, toque sobre “x1,000” para editar.
+
+
+
+
+Para abortar a venda utilize o botão cancelar     para que as informações sejam
+descartadas.
+
+Confira o valor Total da Venda e toque no botão de confirmação       . Selecione a
+forma de pagamento e o cupom será emitido.
+
+Caso seja preciso reservar a venda para ser registrada em outro momento, poderá
+ser utilizado o botão carrinho     para guardar os itens selecionados. Quando
+desejar finalizar a venda reservada utilize novamente o botão carrinho e os itens
+selecionados serão carregados automaticamente.
+   5.5. Troca do atendente logado
+
+      Após a abertura do turno, caso seja necessário trocar o atendente utilize a
+opção disponível em Menu > Consultas > Vendas por atendente. Utilize o filtro de
+busca através do botão     para pesquisa em outras datas.
+
+ATENÇÃO: A troca do atendente também pode ser realizada na tela principal,
+clicando sobre o nome do operador que está logado, mas neste caso o Prime Pay
+exigirá a sangria do valor em dinheiro que foi recebido pelo operador.
+
+
+
+
+Toque no ícone      para realizar o fechamento do atendente. Esse processo é
+equivalente a sangria e indica que o valor que estava de posse do atendente foi
+recolhido.
+
+   5.6. Múltiplas formas de pagamento
+
+      Na tela de pagamento é possível editar o valor que será recebido, para que
+seja utilizada uma segunda forma de pagamento.
+Informe o valor, selecione a forma de pagamento e verifique que o aplicativo
+atualizará o valor que deve ser recebido na forma de pagamento seguinte.
+
+
+
+
+Para verificar as formas de pagamento já adicionadas ao cupom utilize o botão
+para listá-las no terminal.
+
+   5.7. Cupom identificado (nota fiscal paulista)
+
+       Na tela de pagamento é possível informar o CPF/CNPJ do consumidor para
+exibição no cupom. Também é possível informar dados complementares no campo
+“Outras informações”, se necessário.
+   5.8. Vale cliente (Nota à prazo)
+
+      No Prime Pay é possível realizar o recebimento de vale cliente, para isto
+selecione a opção de pagamento Notas a cobrar e identifique o consumidor. Toque
+sobre “Cliente” para que seja exibida a lista para seleção/busca.
+ATENÇÃO: No caso do cliente possuir tabela de preço especial vinculada ao
+cadastro, está será acatada automaticamente após a seleção do cliente.
+
+   5.9. Reenviar nota pendente (contingência/erro/pendente de nota)
+
+      Quando for realizada emissão de cupom em que o aplicativo informar que a
+venda está pendente/negada é possível seu reenvio à Sefaz. O motivo da
+pendência poderá ser consultado em Menu > Supervisão > Log.
+
+
+
+
+Após correção da pendência a venda poderá ser reenviada através da opção
+disponível em Menu > Consultas > Histórico de vendas, selecione a venda e
+toque no botão de reenviar    .
+
+ATENÇÃO: No histórico de vendas, por padrão, são exibidas as vendas do dia.
+Para verificar outras datas adicione filtro de busca através do botão   .
+   5.10.    Reimpressão de cupons/comprovantes
+
+      No Prime Pay também é possível realizar a reimpressão de cupom. A opção
+está disponível em Menu > Consultas > Histórico de vendas.
+Selecione a venda e toque no botão     para reimprimir comprovante de cartão ou
+no botão    para reimprimir o cupom fiscal eletrônico.
+
+   5.11.    Cancelamento de vendas
+
+      As vendas de produtos emitidas pelo Prime Pay também podem ser
+canceladas no próprio aplicativo. A opção está disponível em Menu Consultas >
+Histórico de vendas, selecione a venda e toque no botão de cancelar   .
+
+
+
+
+ATENÇÃO: As vendas de combustíveis não podem ser canceladas para
+seleção de outro abastecimento. Entretanto, é permitido trocar a forma de
+pagamento utilizada no cupom, conforme descrito a seguir.
+
+   5.12.    Trocar forma de pagamento
+
+      Quando necessário poderá ser realizada a troca da forma de pagamento
+utilizada na emissão do cupom. Essa opção também pode ser utilizada quando for
+necessário informar algum dado específico no cupom que não tenha sido
+registrado na primeira emissão (CPF/CNPJ ou outras observações).
+A opção está disponível em Menu > Consultas > Histórico de vendas, selecione
+
+a venda e toque no botão cartão    .
+
+Ao ser utilizada o cupom anterior é cancelado de forma automática, a tela para
+seleção da nova forma de pagamento é exibida e em seguida um novo cupom é
+emitido.
+
+
+
+
+ATENÇÃO: Como essa opção envolve o cancelamento automático da venda
+anterior, deve ser observado o prazo de cancelamento definido pela UF para que
+o processo da Troca da forma de pagamento seja realizado.
+
+   5.13.    Registro de aferição
+
+      Para realizar o registro de aferição pelo Prime Pay selecione o bico no qual
+a aferição foi realizada e dê um longo clique sobre o abastecimento. Verifique
+que o texto em azul será alterado, exibindo “Total da aferição”, e o valor do
+abastecimento selecionado.
+Para adicionar outra aferição, antes de confirmar, utilize o botão voltar   , selecione
+outro bico e adicione o abastecimento. Para abortar o registro da aferição utilize o
+botão cancelar     para que as informações sejam descartadas.
+
+Confira o valor da aferição e depois confirme      , informe a senha do supervisor
+e a aferição será registrada.
+
+A consulta das aferições registradas pode ser verificada em Menu > Consultas >
+Histórico de aferições.
+
+   5.14.      Sangria
+
+       Todo valor recebido como dinheiro no Prime Pay deve ser registrado como
+sangria, o processo será obrigatório para troca de turno ou do atendente, mas pode
+ser realizado sempre que o operador considerar necessário.
+
+Utilize a opção Menu > Administração > Sangria, informe o valor, confirme e depois
+informe a senha do supervisor para concluir o registro.
+Para verificar as sangrias registradas acesse Menu > Consultas > Transações.
+
+   5.15.    Filtrar atendente
+
+      Para estabelecimentos em que cada funcionário ficará responsável por um
+Prime Pay, é possível que seja ativada a configuração de filtrar atendente,
+localizada em Menu > Supervisão > Configuração > Automação.
+Após ativada o Prime Pay exibirá na tela de vendas somente os abastecimentos
+que foram realizados pelo usuário identificado no caixa do Prime Pay.
+
+
+
+
+6. IMPORTAÇÃO E SINCRONIZAÇÃO DAS VENDAS NO LBCPDV
+
+   As vendas realizadas pelo Prime Pay são importadas pelo LBCPDV logo que
+são finalizadas no aplicativo, mas é preciso ainda a sincronização dos
+recebimentos no momento do fechamento do caixa. As vendas de produtos,
+operações de sangrias e aferições são importadas de forma transparente, ou seja,
+o usuário só perceberá que foram importadas quando já estiverem no PDV.
+
+ATENÇÃO: Certifique-se de que o Server Módulos esteja sempre sendo
+executado, ele é o responsável pela importação das vendas realizadas no Prime
+Pay e sincronização das informações exportadas através do LBCGAS.
+
+A importação das vendas de combustíveis pode ser acompanhada pela tela de
+venda de abastecimentos do LBCPDV. O abastecimento selecionado no Prime Pay
+ficará destacado na tela do LBCPDV na cor roxa e será removido da tela de vendas
+após sua baixa no Prime Pay.
+   6.1. Visualizando o resumo das vendas no LBCPDV
+
+      Após a importação do primeiro registro pelo LBCPDV será listado um novo
+turno na tela de seleção de caixas (ou vários, dependendo da quantidade de
+terminais em utilização), identificado como Prime Pay.
+Sua exibição ocorre para que seja realizada a consulta do resumo de vendas (F4)
+registradas no aplicativo, permitindo o acompanhamento das vendas pelo
+responsável do caixa.
+
+ATENÇÃO: O resumo gerado apresentará as vendas registradas a partir da última
+sincronização realizada (processo exemplificado a seguir).
+
+   6.2. Sincronizando as vendas e fechando o caixa no LBCPDV
+
+      Para que os recebimentos das vendas registradas no Prime Pay sejam
+integrados ao sistema e importadas para o LBCGAS é preciso que ocorra a
+sincronização das vendas no caixa do LBCPDV. Este processo será solicitado
+SEMPRE no fechamento do caixa (CTRL+F11).
+
+ATENÇÃO: A sincronização das vendas no momento do fechamento do caixa não
+deve ser ignorada. Caso o turno do LBCPDV seja fechado sem o sincronismo o
+caixa será finalizado com falta, ou seja, apresentará um volume de vendas maior
+do que os recebimentos registrados. Consequentemente, no caixa que houver o
+sincronismo será identificada sobra de recebimentos.
+   •   Verifique se as informações apresentadas estão de acordo com as vendas
+       realizadas no Prime Pay (1). Caso seja identificado que algumas das
+       informações estejam divergentes, verifique se existem vendas pendentes ou
+       não transmitidas no Prime Pay e realize o processo de Enviar pelo Prime
+       Pay (Menu > Sincronizar > Enviar).
+   •   Clique no turno do Prime Pay que deseja sincronizar (1) e clique na opção
+       “Espaço - Selecionar” (2);
+   •   Clique no botão “F3 - Sincronizar” (3) para sincronizar as vendas. A
+       sincronização irá transferir as vendas do turno aberto no PDV como
+       Prime Pay para o caixa que está sendo utilizado no LBCPDV,
+       identificado no topo da tela.
+   •   Clique no botão “F4 – Concluir” (4) para prosseguir com o fechamento do
+       caixa.
+
+ATENÇÃO: Após a sincronização das vendas, o turno do Prime Pay continuará
+sendo exibido na tela principal do LBCPDV, porém sem vendas. Na medida que o
+aplicativo for utilizado as novas vendas serão registradas no turno já existente.
+Caso o estabelecimento realize a troca de turno também no Prime Pay, o turno
+exibido na tela do PDV poderá ser excluído após a sincronização para que um novo
+seja criado assim que o aplicativo for novamente utilizado.
+
+   6.3. Importação do caixa no LBCGAS
+
+       A importação do caixa não sofreu nenhuma alteração, o processo continua
+sendo realizado da mesma forma. O que deve ser destacado é o fato de que nos
+documentos fiscais emitidos pelo LBCPDV serão exibidas duas séries de
+NFCe/SAT (uma relacionada aos documentos emitidos pelo LBCPDV e outra para
+os documentos emitidos pelo Prime Pay).
+7. INFORMAÇÕES COMPLEMENTARES
+
+  •   A integração com o Prime Pay não exige a troca de turno no aplicativo, o
+      conceito utilizado é de que o turno sempre ficará aberto (turno único) e que
+      o processo de sincronização no LBCPDV que irá fazer a separação das
+      movimentações. Entretanto, não há impedimentos para que a troca do turno
+      seja realizada no Prime Pay;
+  •   Abastecimentos realizados COM conexão de internet e enviados para a API
+      de abastecimentos não serão baixados se houver queda de conexão
+      com a internet, será preciso o restabelecimento da conexão;
+  •   Abastecimentos realizados quando NÃO houver conexão com a internet
+      poderão ser baixados pelo LBCPDV, todavia não serão enviados para o
+      Prime Pay mesmo que a conexão seja restabelecida;
+  •   Abastecimentos que estejam como recebidos não ficaram selecionados na
+      cor roxa, mas serão importados se a venda for feita no Prime Pay;
+  •   Alterações de estrutura NÃO devem ser realizadas no Prime Pay sem que
+      tenham sido alteradas fisicamente e no sistema LBC;
+  •   O Prime Pay e o equipamento SAT/MFE devem estar conectados na mesma
+      rede.
+  •   Vendas canceladas no LBCPDV somente podem ser emitidas novamente
+      no LBCPDV;
+  •   Os cupons emitidos pelo Prime Pay podem ser reimpressos pelo LBCPDV
+      tanto pelo CTRL+R quanto pelo CTRL+ALT+R;
+  •   No Prime Pay não é emitido documentos do tipo NF-e (mod. 55);
+  • Procedimentos de “Limpar dados” e “Restore” não devem ser realizados
+      sem a devida instrução.
+

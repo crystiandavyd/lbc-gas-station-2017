@@ -1,0 +1,37 @@
+     UTILIZAÇÃO DO SERVER TCP EM SUBSTITUIÇÃO AO
+                   PROTOCOLO COMM
+      A partir das versões 9.99 Develop do LBCGAS e 45.78 Develop do
+LBCPDV, está disponível a utilização do Server TCP, em substituição a
+conexão pelo protocolo COMM (LBCCOMM.FDB), para realização das
+seguintes operações:
+
+   ●​ emissão de notas no PDV pelo CTRL+N;
+   ●​ emissão e recebimento de Contra Vale no PDV;
+   ●​ consulta de Cheques pelo PDV.
+
+OBS: Anteriormente já haviam sido migradas para o Server TCP as rotinas do
+Conta Online e de Cadastro de clientes a partir do PDV.
+
+Para ativar a conexão do Server TCP acesse o menu Utilitários >
+Configurações > Rede > Server TCP e configure os dados solicitados. Em
+seguida, configure um novo atalho do LBCGAS com o parâmetro
+/SERVERTCP:X (onde X indica o número da primeira EMP da rede), salve a
+configuração e exporte os dados para o LBCPDV.
+
+
+
+
+OBS: As configurações padrões referentes ao CTRL+N, Contra Vale e a
+Consulta de Cheques não foram alteradas. É preciso autorizar os
+computadores que realizarão conexões com o Server TCP, se ainda não
+estiverem autorizados, para utilizar as novas operações que foram migradas.
+
+Os estabelecimentos que utilizam a conexão do LBCPDV com o LBCGAS
+através do protocolo COMM não serão impactados, ou seja, as operações
+acima não apresentarão problemas devido a implementação realizada, desde
+que o Server TCP não seja ativado simultaneamente a conexão pelo protocolo.
+
+ATENÇÃO: Caso esteja ativada a conexão pelo protocolo COMM e seja
+habilitada a conexão do Server TCP, haverá sobreposição das configurações e
+as requisições serão direcionadas, preferencialmente, para o Server TCP.
+

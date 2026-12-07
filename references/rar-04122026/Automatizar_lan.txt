@@ -1,0 +1,124 @@
+        LBCGAS: AUTOMATIZAR LANÇAMENTO DE
+RECEITA/DESPESA REFERENTE A DESCONTOS/ACRÉSCIMOS
+          REGISTRADOS NO CONTAS A PAGAR
+       A partir da versão 10.25h Develop do LBCGAS, está disponível o
+registro automatizado das despesas e receitas, para os lançamentos de
+descontos e acréscimos, relacionadas no pagamento de títulos do Contas a
+pagar, tanto para lançamentos oriundos da Entrada de notas, quanto do próprio
+Contas a pagar. Nas versões anteriores este recurso estava restrito aos
+lançamentos de origem das entradas de notas (compras).
+
+Além da automatização dos lançamentos, o recurso também proporcionar o
+detalhamento dos valores de descontos e acréscimos, aplicados nos
+pagamentos dos títulos, nos relatórios do sistema, inclusive no de Apuração
+de resultados.
+
+   ➔​Configuração
+       Para utilização será necessário fazer sua ativação e configuração. Para
+isto acesse Utilitários > Configurações > Financeiro > Contas a pagar, aba
+“Configurações adicionais”, e marque a opção conforme mostrado na imagem
+abaixo, observando a origem dos títulos que deseja configurar:
+A partir da ativação, iremos configurar quais as despesas e receitas serão
+utilizadas para cada tipo de lançamento (desconto, juros e multa).
+
+Selecionando o tipo de lançamento, seja para registros oriundos da Entrada
+de notas ou do próprio Contas a pagar, informe no campo correspondente a
+despesa ou a receita que deve ser utilizada para os lançamentos automáticos
+de Contas a pagar/receber, conforme os exemplos abaixo:
+
+
+
+
+Finalizada a configuração, ao informar valores de descontos, multas ou juros
+no pagamento de um título, o sistema irá automaticamente criar um lançamento
+no Contas a pagar (para multas ou juros) ou no Contas a receber (descontos)
+referente ao título registrado.
+
+   ➔​Utilização
+​       A seguir, iremos ver alguns exemplos gerais de lançamentos que irão
+utilizar a nova função, quando ativada.
+   1.​ Receita referente lançamento de desconto registrado no
+       pagamento de títulos
+No exemplo abaixo, foi registrado pagamento informando valor de desconto.
+
+
+
+
+Após registrar o pagamento será criada uma receita na tela de Contas a
+receber, com o valor do desconto e com a descrição da receita configurada.
+Nas informações adicionais irão constar a data de emissão e de lançamento,
+conforme a data de pagamento do título. O número do documento se refere ao
+número do título que gerou o lançamento no Contas a pagar.
+
+
+
+
+Por se tratar de lançamento automático, criado a partir da baixa do título, seu
+estorno só pode ser realizado com o estorno do pagamento de origem.
+
+      No caso do pagamento realizado ser referente a uma Entrada de notas,
+além de criar o lançamento no Contas a receber, será registrado na aba de
+pagamento da NF a informação da receita referente ao desconto.
+
+
+
+
+ATENÇÃO! Devido a origem do lançamento ser o pagamento de título, sua
+edição não é permitida. Assim, também, por se tratar de um lançamento
+financeiro, o valor do desconto não tem incidência no custo dos itens da NF.
+2. Despesa referente lançamento de multa e juros registrados
+no pagamento de títulos
+No exemplo abaixo, foi realizado pagamento informando valores de multa e
+juros.
+
+
+
+
+Após registrar o pagamento, serão criadas despesas na tela de Contas a
+pagar, referente aos valores informados.
+Nas informações adicionais, irão constar a data de emissão e lançamento,
+conforme a data de pagamento do título. O número do documento se refere ao
+título que gerou o lançamento no Contas a pagar.
+
+
+
+
+Por se tratar de lançamento automático, criado a partir da baixa do título, seu
+estorno só pode ser realizar através do estorno do pagamento de origem.
+
+     No caso do pagamento realizado ser referente a uma Entrada de notas,
+além de criar o lançamento no Contas a pagar, será registrado na aba de
+pagamento da NF a informação das despesas referentes a multa e ao juros.
+
+
+
+
+ATENÇÃO! Por se tratar de um lançamento financeiro, os valores de juros e
+multa não tem incidência no custo dos itens da NF.
+3. Despesa e receita referente lançamento de desconto, multa e
+juros registrado em Múltiplos pagamentos
+​       Também é possível utilizar o registro automático de despesas e receitas
+por descontos, multas ou juros na função de Múltiplos pagamentos.
+Inicialmente é necessário realizar a ativação da função e configurar as
+despesas e receitas para cada tipo de lançamento.
+
+Durante o processo de Múltiplos pagamentos, quando for exibida a listagem de
+selecionados, é possível informar o desconto ou multa informando valor de
+pagamento inferior ao valor do título, para descontos, ou superior para multa,
+conforme na imagem de exemplo abaixo:
+
+
+
+
+O sistema irá considerar a diferença entre o valor cobrado e o valor pago
+como desconto ou acréscimo (multa).
+No caso do lançamento de despesa/receita, referente aos valores de
+acréscimos/descontos, ser relacionado a Entrada de notas, os lançamentos
+serão registrados no Contas a pagar/receber e na terceira aba da NF1.
+
+
+
+
+1
+    Versão do documento: NOV/2025
+

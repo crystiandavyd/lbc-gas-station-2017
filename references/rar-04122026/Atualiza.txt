@@ -1,0 +1,22 @@
+ LBCGAS: ATUALIZAÇÃO CADASTRAL EM LOTE - CONSUMO
+             NO PDV REGISTRADO EM NFE
+       A partir da versão 10.25h Develop do LBCGAS, está disponível a
+possibilidade de configurar os clientes que devem ter o consumo do PDV
+registrado em NFe (mod. 55) nas atualizações cadastrais em lote.
+
+Em Cadastros > Clientes > Atualização cadastral em lote, selecione o grupo de
+clientes e o campo “Consumos deste cliente no PDV devem ser registrados
+em notas fiscal modelo 55 (NFe)”. Em seguida, no campo “Novo valor”,
+informe SIM ou NÃO, conforme a alteração que será realizada.
+
+   ●​ SIM - Para ativar a NFe (mod. 55) para o grupo de clientes selecionado;
+   ●​ NÃO - Para desativar a NFe (mod. 55) para o grupo de clientes
+      selecionado.
+
+
+
+
+       Quando a configuração estiver ativada, ao identificar o cliente no PDV, o
+modelo do documento será definido automaticamente como NFe, não sendo
+permitida sua alteração.
+

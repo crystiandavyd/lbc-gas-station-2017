@@ -1,0 +1,28 @@
+       LBCGAS: CONCILIAÇÃO DE CARTÕES - AGRUPAR
+         LANÇAMENTOS POR FORMA DE PAGAMENTO
+​      A partir da versão 10.51m Develop do LBCGAS, está disponivel a
+possibilidade de agrupar os lançamentos de cartões da Cielo, ao realizar a
+Conciliação de cartões. O objetivo é apresentar os valores sintetizados por
+forma de pagamento, assim como ocorre para as transações de cartões das
+demais adiquirentes e do PIX.
+
+               OBS! Disponível para a conciliadora Boa Vista.
+
+Para ativação, no menu Utilitários > Configurações > Financeiro > Cartões de
+crédito/Débito, aba Outras configurações e marque a opção Desconsiderar
+o RV no agrupamento de lotes de cartões da adquirente Cielo.
+
+
+
+
+Com a configuração marcada, ao realizar a conciliação, o sistema passará a
+ignorar o número do RV das transações Cielo durante o processo.
+Ao concluir o processo os lançamentos serão exibidos agrupados por forma de
+pagamento, tanto na tela de conciliação quanto no fechamento do caixa.1
+
+
+
+
+1
+    Versão do documento: OUT/2026
+

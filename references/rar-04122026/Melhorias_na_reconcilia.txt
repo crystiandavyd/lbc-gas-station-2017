@@ -1,0 +1,90 @@
+LBCGAS - Melhorias na reconciliação por arquivo OFX
+A partir da versão 9.81d develop do LBCGAS está disponível algumas
+novidades no processo de reconciliação bancária por arquivo OFX.
+
+O intuito dessas novidades tem como propósito trazer melhorias no processo,
+tornando o dia a dia do usuário mais fácil e simplificando determinados
+procedimentos da ferramenta. Segue abaixo a lista da melhorias
+disponibilizadas:
+
+1. [Correção] Erro ao retornar Despesa/Receita código ID 0;
+
+      Ao finalizar a reconciliação e salvar o vínculo entre os lançamentos da
+      LBC com os lançamentos do OFX, era possível que ocorresse o erro
+      abaixo:
+
+
+
+
+      Foram implementadas melhorias para solucionar um erro que ocorria
+      anteriormente.
+2. Possibilidade de mover a tela de "Agrupar lançamentos".
+
+     Ao realizar um agrupamento de lançamentos na tabela "Extrato
+     bancário" utilizando a função da tecla "S", não era possível mover a tela
+     que mostrava a informação dos lançamentos que haviam sido
+     selecionados.
+
+
+
+
+     Após as melhorias que foram implementadas, essa caixa se tornou
+     móvel, caso o usuário precise movê-la para visualizar alguma
+     informação que possa estar obstruída.
+3. Lançamento de taxa/despesa no recebimento de cartão sendo
+   contabilizado juntamente ao lote;
+
+     Ao realizar o recebimento de um cartão, caso o mesmo possua alguma
+     taxa ou despesa vinculada ao lote, esse valor será contabilizado para
+     ser exibido na reconciliação por arquivo OFX.
+
+     Exemplo: Vamos receber um lote de cartão de crédito com o valor bruto
+     de R$ 540,50, com uma taxa de R$ 10,00 e uma tarifa de R$ 13,78. Ao
+     verificar esse lançamento no arquivo OFX, será exibido um único
+     lançamento com o valor líquido de R$ 516,72. E ao fazer a vinculação, o
+     sistema já atribuirá automaticamente o status de reconciliado para os
+     lançamentos de despesa.
+Obs.: Será exibido o valor líquido na reconciliação, pois o depósito
+disponibilizado pelas administradoras de cartão é feito já debitando as
+taxas.
+4. Possibilidade de filtrar Crédito ou Débito no "Extrato LBC" para ser
+   vinculado a um lançamento OFX.
+
+     Agora é possível filtrar os lançamentos que serão exibidos na tabela
+     "Extrato LBC". Na parte superior, é possível selecionar se a listagem
+     exibirá somente lançamentos de Crédito, Débito, Todos ou Padrão. Ao
+     selecionar "Padrão", quando o usuário clicar em um lançamento de
+     crédito no extrato bancário, o sistema filtrará automaticamente os
+     lançamentos de crédito no extrato LBC. O mesmo ocorrerá para
+     lançamentos de débito.
+
+
+
+
+     Obs.: Caso o usuário aplique o filtro, ele se manterá independente do
+     lançamento selecionado na tabela do Extrato bancário. Ou seja, caso
+     seja aplicado o filtro somente para crédito e o usuário selecione um
+     lançamento de débito no extrato bancário, devido a esse filtro serão
+     exibidos apenas lançamentos de crédito na tabela Extrato LBC. O
+     mesmo se aplicará para débito ou todos.
+5. Configuração para estabelecer o horário limite para a coleta de
+   valores.
+
+     Em Utilitários > Configurações > Coleta de valores, foi disponibilizada a
+     função "Habilitar horário de corte para recebimento de coleta de
+     valores". O intuito dessa configuração é permitir que os clientes que
+     possuem um cofre inteligente possam estabelecer um horário de corte
+     para o recebimento das coletas de valores.
+
+     Exemplo: Temos um cofre inteligente onde são realizadas as coletas de
+     valores. Acontece que as coletas feitas após as 15:00 horas são
+     disponibilizadas apenas no dia seguinte. O mesmo ocorre quando uma
+     coleta é feita no final de semana, o valor é depositado na conta somente
+     na segunda-feira. Dessa forma, ocorria de termos a informação da coleta
+     no sistema da LBC, porém, essa coleta ainda não era depositada na
+     conta bancária, o que acarretava em diferença na hora da reconciliação.
+
+     Com essa configuração, é possível estabelecer um horário de corte e,
+     dessa maneira, o recebimento da coleta estará de acordo com o
+     recebimento no banco.
+

@@ -1,0 +1,23 @@
+      LBCPDV - INCLUSÃO DA COLUNA “BANCO EMISSOR” NO
+                RELATÓRIO FATURAS A RECEBER
+
+
+      A partir da versão 10.35k Develop do LBCGAS, foi incluída a coluna
+“Banco Emissor” no relatório Faturas a receber (em Rede).
+A nova coluna irá apresentar o banco emissor utilizado na emissão do boleto
+bancário.
+
+      Para utilização, no LBCGAS, gere o relatório em Relatórios da rede >
+Faturas a receber – Todas.
+
+
+
+
+                                     1
+
+
+
+
+1
+    Versão do documento: MAR/2026
+

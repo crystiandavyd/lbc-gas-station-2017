@@ -1,0 +1,28 @@
+   LBCGAS - ENVIO DE E-MAIL DE CONSUMO PARA NOTAS
+                 EMITIDAS VIA CTRL+N
+        A partir da versão 10.15a Develop do LBCGAS, implementamos o envio
+automático de e-mails das notas fiscais de substituição de cupons emitidas a
+partir do CTRL+N no PDV. O objetivo é disponibilizar para o cliente o arquivo
+XML da NFE logo que ocorra a substituição do seu cupom.
+
+Para utilização deste recurso, configure o endereço de e-mail no cadastro do
+Cliente, na aba “7. Contatos”, e marque as opções referentes ao envio do
+DANFE e do arquivo XML da NFE.
+
+
+
+
+OBS: Os demais documentos disponíveis nesta tela, para envio por e-mail, não
+são aplicáveis para este processo em específico.
+
+Nas configurações de e-mail, em Utilitários > Configurações > Conta de E-mail,
+marque a opção “Enviar E-MAIL de consumos realizados no PDV para os
+clientes cadastrados”.
+
+
+
+
+Após ajustar o cadastro dos clientes e a configuração de envio de e-mail,
+exporte os dados e os sincronize no PDV para concluir a ativação deste novo
+recurso.
+

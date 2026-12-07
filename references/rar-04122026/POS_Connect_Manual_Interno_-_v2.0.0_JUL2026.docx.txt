@@ -1,0 +1,362 @@
+MANUAL INTERNO
+
+ POS Connect
+
+
+
+
+    Versão 2.0.0
+    JULHO/2026
+CONTROLE DE VERSÃO
+
+Versão   Responsável     Data           Atualizações
+
+ 2.0.0   Yam Santana   31/07/2026   Criação do documento.
+SUMÁRIO
+1. OBJETIVO....................................................................................................... 4
+2. O QUE MUDOU?.............................................................................................4
+3. PRÉ-REQUISITOS.......................................................................................... 4
+    3.1. Sistema Operacional............................................................................... 4
+          3.1.1. WINDOWS 32 BITS...................................................................................5
+    3.2. Firebird.................................................................................................... 5
+    3.3. Permissões..............................................................................................5
+    3.4. Comunicação...........................................................................................5
+    3.5. XAMPP.................................................................................................... 5
+4. MIGRAÇÃO DO XAMPP................................................................................. 6
+5. INSTALAÇÃO.................................................................................................. 6
+     5.1. Status do Servidor............................................................................................ 10
+6. GERENCIADOR DO LBCPOS SERVER.......................................................11
+   6.1. Configurar..............................................................................................12
+         6.1.1. CONFIGURAÇÃO INICIAL...................................................................... 12
+         6.1.2. DIAGNÓSTICO COMPLETO...................................................................13
+     6.2. Server-pos........................................................................................................ 13
+    6.3. Dispositivos........................................................................................... 14
+    6.4. Transações............................................................................................ 14
+    6.5. Diagnóstico............................................................................................15
+7. DESINSTALAÇÃO......................................................................................... 15
+8. SOLUÇÃO DE PROBLEMAS........................................................................ 16
+ 1.​   OBJETIVO
+     Este documento apresenta o procedimento de implantação do POS LBC
+a partir do LBCPOS Setup, responsável por instalar e configurar
+automaticamente o ambiente de execução do LBCPOS.
+
+      A partir desta versão, não é mais necessária a instalação do XAMPP,
+tornando o processo de implantação mais ágil, simples e seguro.
+
+ 2.​   O QUE MUDOU?
+      Nas versões anteriores, a implantação do LBCPOS exigia diversas
+configurações manuais, como:
+   ●​ Instalação do XAMPP;
+   ●​ Configuração do Apache;
+   ●​ Configuração do PHP;
+   ●​ Cópia dos arquivos htdocs;
+   ●​ Inicialização manual de serviços.
+
+Com o LBCPOS Setup, todas essas etapas não são mais necessárias.
+
+Dentre os principais benefícios na utilização do Setup, podemos destacar:
+  ●​ Processo de instalação simplificado;
+  ●​ Eliminação da dependência do XAMPP;
+  ●​ Ambiente padronizado;
+  ●​ Redução de erros de configuração;
+  ●​ Menor tempo de implantação.
+
+ 3.​   PRÉ-REQUISITOS
+       Antes de iniciar a instalação do LBCPOS Setup - versão miníma 1.3.0 -
+verifique se o ambiente atende aos requisitos apresentados a seguir.
+
+       3.1.​   Sistema Operacional
+      O LBCPOS é compatível com os seguintes sistemas operacionais
+Microsoft Windows:
+          ●​ Windows 10 (64 bits);
+          ●​ Windows 11 (64 bits);
+             Windows Server compatível com aplicações 64 bits.
+
+ATENÇÃO! Recomenda-se a utilização de sistemas operacionais 64 bits para
+garantir melhor desempenho e compatibilidade com os componentes da
+aplicação.
+         3.1.1.​   WINDOWS 32 BITS
+      Para a utilização em ambientes Windows 32 bits são necessários alguns
+passos adicionais, conforme descrito abaixo:
+   ●​ Passo 1 > Após concluir a instalação do LBCPOS Setup, deve ser
+      criada manualmente a pasta “FB” na raiz da instalação do LBCPOS.
+      Exemplo: C:\D\Arquivos de programas\POSServer\FB.
+   ●​ Passo 2 > Copie o arquivo FBCLIENT.DLL, localizado na pasta bin da
+      instalação do Firebird.
+   ●​ Passo 3 > Cole o arquivo copiado dentro da pasta FB criada na
+      instalação do LBCPOS.
+
+ATENÇÃO! Caso estes passos não sejam realizados o LBCPOS não
+conseguirá estabelecer a comunicação com o banco de dados do Firebird.
+
+     3.2.​   Firebird
+       Assim como para os demais módulos da LBC, é preciso que Firebird
+esteja instalado e em execução no computador onde o LBCPOS será instalado.
+
+OBS! O Firebird deve estar instalado conforme a arquitetura do Windows, ou
+seja, Firebird 64 bits/Windows 64 bits e Firebird 32 bits/Windows 32 bits.
+
+Recomenda-se que o Firebird esteja na versão mais recente homologada pela
+LBC Sistemas, conforme exe disponibilizado no FTP de versões.
+
+     3.3.​   Permissões
+        A instalação do LBCPOS deve ser realizada utilizando usuário com
+privilégios de Administrador do Windows. Caso contrário, alguns
+componentes poderão não ser configurados corretamente.
+
+     3.4.​   Comunicação
+       Verifique a disponibilidade da porta 8088, a mesma será utilizada pelo
+servidor interno do LBCPOS.
+
+ATENÇÃO! Caso essa porta já esteja em uso por alguma outra aplicação,
+verifique junto ao TI do estabelecimento para sua liberação.
+
+     3.5.​   XAMPP
+      Como o LBCPOS Setup substitui a utilização do XAMPP, é
+necessário garantir que este último não esteja em execução no computador.
+ATENÇÃO! É preciso garantir que não exista nenhuma outra aplicação no
+computador que utilize o XAMP, antes que seu serviço seja interrompido.
+
+ 4.​   MIGRAÇÃO DO XAMPP
+      Para estabelecimentos que já utilizam o LBCPOS via XAMPP,
+recomenda-se a realização dos seguintes passos, para a instalação do
+LBCPOS Setup em substituição ao mesmo:
+   ●​ Desabilitar a inicialização automática do XAMP no Windows;
+   ●​ Fechar completamente o Painel de Controle do XAMPP;
+   ●​ Certificar-se de que os serviços Apache e MySQL estejam parados
+      (caso instalados).
+
+OBS! Caso o XAMPP permaneça em execução em paralelo com o LBCPOS,
+poderão ocorrer conflitos na utilização da porta 8088, comprometendo o
+funcionamento do LBCPOS Setup.
+
+ 5.​   INSTALAÇÃO
+      Após observar os requisitos citados a cima, para a instação do LBCPOS
+Setup, siga os seguintes passos:
+
+   ●​ Passo 1 > Execute o instalador
+
+Localize o arquivo lbcpos-setup-1.3.0.exe, clique com o botão direito e em
+seguida clique em Executar como Administrador.
+
+OBS! O instalador será disponibilizado no FTP de versões.
+   ●​ Passo 2 > Tela inicial
+
+Logo que o aplicativo seja executado, será apresentada a tela de boas-vindas.
+Clique em Próximo.
+
+
+
+
+   ●​ Passo 3 > Diretório de instalação
+
+Informe o diretório onde o sistema será instalado e clique em Próximo para
+avançar.
+    ●​ Passo 4 > Comunicação do servidor
+
+Mantenha a porta 80881, a menos que o estabelecimento em questão utilize
+outra porta (APACHE_PORTA), e clique em Próximo
+
+
+
+
+    ●​ Passo 5 > Licença
+
+Para prosseguir, selecione o arquivo LICENCA.LBC do estabelecimento, na
+raiz de qualquer outro módulo LBC do estabelecimento e clique em Instalar.
+
+
+
+
+1
+ Caso a porta 8088 esteja sendo utilizando em outra aplicação, poderá ser utilizada outra
+porta, desde que, a porta utilizada corresponda a que foi configurada no LBCGAS.
+   ●​ Passo 6 > Instalação
+
+Durante esta etapa o instalador realizará automaticamente a Instalação dos
+arquivos do LBCPOS: a Configuração do ambiente de execução; a Configuração
+do servidor local e a Configuração dos componentes internos do sistema. É
+preciso aguardar o término do processo.
+
+
+
+
+   ●​ Passo 7 > Conclusão
+
+Ao final será apresentada a mensagem de conclusão, clique em Concluir para
+finalizar a instalação e iniciar a execução do serviço LBCPOS Server.
+     5.1.​   Status do Servidor
+      Ao concluir a instalação, será apresentado no navegador o status do
+servidor (http://localhost:8088/server-pos). A tela, denominada Status do
+Agente, é dividida em três painéis principais, cada um responsável por exibir
+uma etapa do funcionamento.
+
+
+
+
+   ➔​ Conexão
+
+Exibe o status da comunicação entre o agente e o Hub (Server POS).
+Informações apresentadas:
+   ●​ Se o agente (serviço) está ligado;
+   ●​ Se foi iniciado corretamente;
+   ●​ URL do Hub ao qual está conectado;
+   ●​ Tempo de atividade (Uptime);
+   ●​ Último erro registrado (caso exista).
+
+Seu principal objetivo é possibilitar verificar rapidamente se o agente está em
+execução e conseguindo se comunicar com o servidor.
+
+   ➔​ Licença
+
+Apresenta as informações da licença de uso configurada para o LBCPOS.
+Informações apresentadas:
+   ●​ Status da leitura da licença;
+   ●​ Existência do segredo (token) embutido;
+   ●​ IBM da licença;
+   ●​ CNPJ da empresa;
+   ●​ Nome da empresa;
+   ●​ Grupo/Rede ao qual pertence;
+   ●​ Possível erro de licença.
+Seu principal objetivo é validar que a licença foi carregada corretamente e que
+o agente está identificado para a empresa e rede corretas.
+
+      ➔​ Enroll & Heartbeat
+
+Mostra o status do registro do agente no Hub e do envio periódico de
+informações. Informações apresentadas:
+    ●​ Identificador da loja (ibm);
+    ●​ Situação do cadastro (Enroll);
+    ●​ Quantidade de heartbeats2 enviados;
+    ●​ Data e hora do último heartbeat;
+    ●​ Intervalo configurado entre os envios.
+
+Seu principal objetivo é garantir que o agente está devidamente registrado no
+Hub e enviando sinais periódicos, permitindo ao servidor monitorar sua
+disponibilidade e funcionamento em tempo real.
+
+    6.​   GERENCIADOR DO LBCPOS SERVER
+      Após concluir a instalação, acesse o endereço http://localhost:8088/ no
+navegador, caso a implantação tenha sido realizada corretamente, será exibida
+a página inicial do LBC POS Server contendo os seguintes módulos:
+   ●​ Configurar (http://localhost:8088/configurar);
+   ●​ Server-POS (http://localhost:8088/server-pos);
+   ●​ Dispositivos (http://localhost:8088/dispositivos);
+   ●​ Transações (http://localhost:8088/transacoes);
+   ●​ Diagnóstico (http://localhost:8088/lbcpos_verificar.php).
+
+
+
+
+2
+ Heartbeat é basicamente uma mensagem periódica enviada de um componente para outro
+(ou para um monitor) em intervalos regulares.Se a “mensagem” parar de chegar dentro de um
+tempo limite (timeout), o receptor assume que o emissor está inativo ou com problemas.
+     6.1.​   Configurar
+     Este módulo é utilizado para configurar os parâmetros de comunicação
+do LBC POS Server.
+
+
+
+
+Na parte superior são exibidos os indicadores de validação do ambiente:
+
+   ●​ LBCPDV TCP – Verifica a comunicação com o servidor LBCPDV;
+   ●​ Firebird TCP – Verifica a comunicação com o banco de dados Firebird;
+   ●​ Arquivo .FDB – Verifica se o arquivo do banco de dados foi localizado.
+
+          6.1.1.​   CONFIGURAÇÃO INICIAL
+      Na primeira instalação, o instalador identifica automaticamente o IP do
+servidor LBCPDV, sendo necessário apenas informar o caminho do banco
+de dados Firebird, caso ele não esteja no diretório padrão.
+
+Após realizar a configuração, clique em Salvar, no final da página, para gravar
+as alterações.
+         6.1.2.​   DIAGNÓSTICO COMPLETO
+      Nessa mesma tela existe o botão Diagnóstico completo, que permite
+acessar a página de diagnóstico do ambiente e validar os status da
+comunicação do PDV com o LBCPOS, a partir das seguintes informações:
+   ●​ Configurações atuais do servidor;
+   ●​ Comunicação com o LBCPDV;
+   ●​ Comunicação com o Firebird;
+   ●​ Localização do arquivo .FDB;
+   ●​ Driver do Firebird;
+   ●​ Testes de leitura e gravação no banco de dados.
+
+
+
+
+     6.2.​   Server-pos
+     Exibe a tela Status do Agente, responsável por exibir o estado da
+conexão do agente com o Hub.
+
+Esta é a mesma tela apresentada ao final da instalação do LBC POS Server,
+subitem Status do Servidor.
+     6.3.​   Dispositivos
+     Exibe o monitoramento em tempo real dos dispositivos conectados ao
+LBC POS Server. São apresentadas as seguintes informações:
+  ●​ Lista de dispositivos ativos;
+  ●​ IP do dispositivo;
+  ●​ Tipo de dispositivo;
+  ●​ Quantidade de requisições;
+  ●​ Última atividade;
+  ●​ Última URL acessada;
+  ●​ Código de resposta (HTTP);
+  ●​ User-Agent.
+
+Na parte inferior também são listadas as últimas requisições recebidas pelo
+servidor, facilitando o acompanhamento da comunicação entre os terminais e o
+LBC POS Server.
+
+
+
+
+     6.4.​   Transações
+     Apresenta o log persistente das transações executadas pelos terminais
+POS. Para cada transação são exibidas informações como:
+  ●​ Data e hora;
+  ●​ Endereço IP;
+  ●​ Tipo da transação;
+  ●​ Fluxo executado;
+  ●​ Ação realizada;
+  ●​ Método HTTP;
+  ●​ URL acessada.
+Esta tela auxilia na análise e rastreamento das operações executadas pelos
+dispositivos.
+
+
+
+
+       6.5.​   Diagnóstico
+      Apresenta a tela Diagnóstico completo, utilizada para validar a
+configuração e o funcionamento do ambiente.
+
+      Esta é a mesma tela acessada pelo botão Diagnóstico completo
+disponível na opção Configurar, subitem DIAGNÓSTICO COMPLETO.
+
+ 7.​   DESINSTALAÇÃO
+      Caso seja necessário remover o LBCPOS, acesse a pasta onde o
+sistema foi instalado e, na raiz da instalação, execute o arquivo uninstall.exe.
+ 8.​   SOLUÇÃO DE PROBLEMAS
+     Abaixo segue orientações a respeito dos principais problemas que
+podem ocorrer durante a instalação e execução do LBCPOS Server.
+
+   ●​ O instalador não inicia
+         ○​ Possível causa: Usuário sem privilégios administrativos.
+         ○​ Solução: Executar o instalador como Administrador.
+
+   ●​ A página http://localhost:8088/ não abre
+         ○​ Possível causa: Porta 8088 ocupada por outra aplicação.
+         ○​ Solução: Verificar qual aplicação está utilizando a porta e
+            encerrá-la.
+
+   ●​ Conflito durante a instalação
+        ○​ Possível causa: XAMPP ou Apache em execução.
+        ○​ Solução: Encerrar o XAMPP, parar o serviço Apache e executar
+             novamente a instalação.
+
+   ●​ Erro de conexão com Firebird em Windows 32 bits
+         ○​ Possível causa: Pasta FB ou FBCLIENT.DLL ausente.
+         ○​ Solução: Criar a pasta FB na raiz da instalação e copiar a
+            FBCLIENT.DLL conforme orientado neste guia.
+

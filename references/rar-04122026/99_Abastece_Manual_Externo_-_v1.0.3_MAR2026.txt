@@ -1,0 +1,344 @@
+        MANUAL
+
+INTEGRAÇÃO 99 ABASTECE
+
+
+                        ​
+              ​
+              ​
+              ​
+              ​
+              ​
+              ​
+
+
+
+
+         Versão 1.0.3
+         MARÇO/2026
+SUMÁRIO
+
+1. INTRODUÇÃO.................................................................................................4
+2. PRÉ-REQUISITOS.......................................................................................... 4
+3. UTILIZAÇÃO................................................................................................... 4
+    3.1. Registrando venda com desconto no PDV..............................................4
+       3.1.1. REGISTRAR DESCONTO NO PDV PELO ÍCONE DE ATALHO... 5
+    3.2. Cancelamento de venda..........................................................................7
+    3.3. Cancelamento de código por desistência do motorista...........................7
+    3.4. Código invalido ou expirado.................................................................... 8
+4. LBCPOS (Getnet)........................................................................................... 9
+5. ANTIFRAUDE................................................................................................10
+    5.1. Ativação.................................................................................................10
+    5.2. Abastecimentos com tempo execedido................................................. 11
+6. RELATÓRIOS................................................................................................13
+    6.1. Descontos e acréscimos nos caixas..................................................... 13
+    6.2. 99 Abastece...........................................................................................14
+       6.2.1. DETALHAMENTO DAS COLUNAS DO RELATÓRIO.................. 15
+CONTROLE DE VERSÃO
+
+Versão   Responsável       Data                   Atualizações
+
+ 1.0.0    Vitor Marum    26/03/2024   Criação do documento.
+
+ 1.0.1    Vitor Marum    25/07/2024   Inclusão de novas configurações a
+                                      partir das versões 9.97m do LBCGAS e
+                                      45.61 do LBCDV:​
+                                      - Restringir resgate de desconto para
+                                      formas de pagamento especificas.​
+                                      - Restringir resgaste de desconto para
+                                      apenas um abastecimento por cupom
+                                      fiscal.
+
+ 1.0.2   Anderson José   03/11/2025   - LBCGAS 10.01v: Implementado
+                                      relatório exclusivo da integração.
+                                      - LBCGAS 10.17f e LBCPDV 49.25:
+                                      Implementada utilização no LBC POS.
+
+ 1.03    Anderson José   30/03/2026   - LBCPDV 49.79: Recurso Antifraude.
+                                      - LBCGAS 10.35b e LBCPDV 49.92:
+                                      Utilização de atalho para informar
+                                      código de desconto.
+ 1.​   INTRODUÇÃO
+       O 99 Abastece é um programa de benefícios destinado a motoristas
+parceiros da 99. Através da integração com a LBC Sistemas, os descontos
+oferecidos pelo programa podem ser resgatados no LBCPDV e no LBCPOS
+para compra de combustível em postos de combustíveis parceiros.
+
+ 2.​   PRÉ-REQUISITOS
+      Para configuração da integração é preciso que sejam observados os
+seguintes requisitos:
+   ●​ Versão 9.93a ou superior do LBCGAS.
+   ●​ Versão 45.27 ou superior do LBCPDV.
+   ●​ Ativar a integração no LBCGAS.
+
+ 3.​   UTILIZAÇÃO
+
+       3.1.​   Registrando venda com desconto no PDV
+        Para realizar baixa de abastecimento utilizando o desconto da 99
+Abastece, o operador deve iniciar a venda selecionando o(s) abastecimento(s)
+na listagem de abastecimentos pendentes, registrar o pagamento (F11) e ao
+pressionar a tecla ENTER para finalizar, será exibido a tela do programa de
+fidelidade da 99 solicitando que seja informado o código de desconto.
+Após informar o código, pressione a tecla F4 ou clique no botão REGISTRAR
+para ser realizada a consulta do mesmo. Caso queira finalizar a venda sem
+utilizar a integração pressione ESC ou clique no botão CANCELAR.
+
+      Ao consultar o código, o sistema irá retornar a mensagem confirmando o
+desconto concedido, recalculando os valores do cupom e solicitando que a
+forma de pagamento seja registrada novamente para finalizar a venda.
+
+
+
+
+OBS! O valor do desconto obtido no abastecimento será destacado no cupom
+fiscal caso esteja configurado no LBCGAS, em Utilitários > Configurações >
+Módulo PDV/DFe > Geral > Imprimir o valor do desconto no cupom fiscal para
+clientes que possuírem tabela de preço especial previamente definida.
+
+          3.1.1.​   REGISTRAR DESCONTO NO PDV PELO ÍCONE
+                    DE ATALHO
+       A partir das versões 10.35b do LBCGAS e 49.92 Develop do LBCPDV,
+está disponível a utilização da integração 99 Abastece por meio de atalho na
+tela de vendas do PDV.
+
+Este processo otimiza o fluxo de aplicação dos descontos da integração, uma
+vez que possibilita ao estabelecimento configurar a tela da 99 para ser exibida
+somente para os abastecimentos em que for solicitado informar o código
+de desconto. Além disso, neste novo fluxo, ocorre a apresentação automática
+da tela de forma de pagamento (F11), logo que o desconto é aplicado.
+ATENÇÃO! A possibilidade de utilização do atalho estará disponível logo que o
+PDV tenha sido atualizado, porém, ainda estará mantido o funcionamento
+padrão da integração (solicitação do código de desconto ao final das vendas).
+
+Para informar o Código de desconto da 99 pelo atalho, o operador deve iniciar
+a venda (1), clicar no ícone 99 Abastece (2) para exibição da tela da
+integração, digitar o código informado pelo cliente (3) e registrá-lo (F4).
+
+
+
+
+ATENÇÃO! Importante destacar que, se utilizado o atalho para uma
+determinada venda, não haverá exibição da tela da 99 ao final da venda.
+
+       A partir do momento em que o estabelecimento decida por utilizar a
+integração exclusivamente pelo atalho, poderá suprimir a exibição da tela da 99
+ao final da venda, ativando a configuração de “Não exibir automaticamente a
+tela da 99 Abastece ao finalizar as vendas”, no LBCGAS, em Utilitários >
+Configurações > Integrações > 99 Abastece.
+
+OBS! Tendo sido suprimida a tela da 99, caberá ao operador identificar a
+nesseciddade de exibição da tela para digitação do código de desconto.
+     3.2.​   Cancelamento de venda
+​      Caso seja realizado o cancelamento do cupom (F2/F3), também é
+realizado o comando de cancelamento junto a 99. Após a impressão do cupom
+de cancelamento, o PDV irá realizar a comunicação com a 99 realizando o
+procedimento. É possível identificar essa etapa pela mensagem exibida na
+parte inferior da tela de vendas do LBCPDV.
+
+
+
+
+     3.3.​   Cancelamento de código por desistência do
+             motorista
+​      Em ocasiões em que o motorista desistir da utilização do desconto antes
+de finalizar a venda, ou seja, durante a confirmação da forma de pagamento
+após a consulta do desconto, será exibida mensagem ao operador informando
+que TODO o lançamento do cupom será cancelado.
+     3.4.​   Código invalido ou expirado
+​      Existem situações em que o código informado pelo motorista pode estar
+inválido ou o tempo de utilização ter expirado, para ambas as situações, o
+PDV irá apresentar a informação ao usuário.
+
+   ●​ Código inválido
+
+
+
+
+   ●​ Código expirado
+ 4.​   LBCPOS (Getnet)
+      A partir das versões 10.17f Develop do LBCGAS e 49.25 do LBCPDV é
+possível habilitar o POS para aplicação de descontos da 99 Abastece.
+
+  ATENÇÃO! Disponível no LBC POS da GETNET, exceto terminais mSitef.
+
+OBS! É necessário habilitar a opção de “Solicitar código de desconto da 99
+Abastece no LBCPOS” no LBCGAS, exportar os dados e reiniciar o servidor
+do LBCPOS.
+
+No POS, após selecionar o(s) abastecimento(s), na tela de selecionar a
+modalidade de pagamento, utilize a opção “Verificar desconto 99 Abastece”,
+informe o código e utilize o botão “Verificar”. O aplicativo recalculará o valor da
+venda conforme o valor do desconto.
+
+
+
+
+Selecione a modalidade de pagamento e conclua o recebimento.
+
+OBS! No PDV o abastecimento ficará destacado em azul e será emitido assim
+como ocorre com os demais abastecimentos de POS. O desconto será
+destacado no cupom, independente de configuração.
+ 5.​   ANTIFRAUDE
+​      A partir da versão 49.79 Develop do LBCPDV, está disponível o recurso
+Antifraude na integração 99 Abastece, baseado na autenticação de dois fatores
+(2FA), ou seja, a verificação em duas etapas.
+
+Este recurso possibilita ao gestor do posto/Rede definir o tempo máximo
+permitido para utilização dos códigos de descontos da 99 nos
+abastecimentos, ou seja, quanto tempo o operador terá para informar o código
+de desconto no abastecimento, depois do mesmo ter sido concluído, e
+autorizar exceções por meio do Google Authenticator, como segundo
+fator de verificação.
+
+       5.1.​   Ativação
+        Para utilização do recurso, o gestor do posto/Rede deve solicitar à LBC
+sua ativação, informando os dados do estabelecimento, indicando se a
+solicitação será referente a um posto específico ou para toda a Rede e o tempo
+máximo a ser configurado para utilização dos códigos de descontos da 99.
+
+OBS! A ativação poderá ser feita posto a posto ou para toda a Rede,
+dependendo da forma como o gestor distribui os responsáveis pela integração
+em suas empresas (um responsável por posto ou um para a Rede).
+
+Em seguida, a LBC enviará um QR code para o gestor/proprietário e, assim
+que confirmado seu recebimento, realizará a ativação do QR code e a
+configuração do tempo.
+
+ATENÇÃO! O QR code é enviado somente ao gestor/proprietário, e este é
+quem decidirá se o código será compartilhado com outros colaboradores.
+
+O QR code recebido deve ser lido através do aplicativo Google Authenticator e,
+a partir desse momento, ficará vinculado a conta de usuário do Google que
+foi utilizada.
+     5.2.​   Abastecimentos com tempo execedido
+        Com a ativação do recurso, nas situações em que houver necessidade
+de utilização do código de desconto da 99, em abastecimentos que tenham
+sido realizados há mais tempo do que o configurado, o gestor ou responsável
+poderá autorizar sua utilização por meio do Google Authenticator.
+
+ATENÇÃO! O código de autorização poderá ser gerado por TODOS que
+tenham recebido o QR code e tenham feito sua vinculação no aplicativo.
+
+Neste cenário, a seleção do abastecimento e a digitação do código da 99
+ocorrem normalmente, porém, ao registrar o código (F4) o PDV alertará que o
+abastecimento excedeu o tempo configurado para aplicação de desconto.
+
+
+
+
+Para este caso, após clicar em “Ok”, dois caminhos podem ser seguidos:
+   ●​ Utilizar o ESC - Cancelar para prosseguir com o cupom sem aplicação
+      do código de desconto da 99;
+   ●​ Informar o código de autorização gerado pelo Google Authenticator,
+      como segunda etapa de verificação, após o código da 99, separado-os
+      por dois pontos (:). Por exemplo:
+          ○​ Código 99 = 1A2B3;
+          ○​ Código de autorização
+              conforme imagem;
+         ○​ Código informado na tela da 99 = “1A2B3:456789”, conforme
+            demonstrado abaixo. É preciso registrar (F4) para avançar.
+
+
+
+
+     5.3.​   Informações complementares
+​      Abaixo, seguem informações referentes às principais dúvidas sobre o
+processo:
+   ●​ Alteração no tempo configurado para solicitação do código de
+       autorização.
+A solicitação deve ser feita à LBC informando os dados da empresa e o novo
+tempo. A alteração entrará em vigor logo após sua efetivação.
+
+   ●​ Dispositivo utilizado para geração do código perdido/trocado.
+No caso de perda do dispositivo utilizado para geração do código de
+autorização, ou outro motivo que impossibilite seu uso, o gestor/proprietário
+deve informar à LBC imediatamente para habilitação de um novo.
+
+  ●​ Desligamento do gestor/responsável pela geração do código de
+      autorização.
+Deve-se comunicar à LBC imediatamente para as devidas atualizações.
+ 6.​   RELATÓRIOS
+​     Todos os descontos registrados através da integração serão detalhados
+no fechamento de caixa na aba “Descontos e acréscimos”.
+
+
+
+
+Para analisar informações detalhadas em um determinado período, poderá ser
+utilizado o relatório de Descontos e acréscimos nos caixas e o relatório 99
+Abastece.
+
+       6.1.​   Descontos e acréscimos nos caixas
+       Em Relatórios > Descontos e acréscimos nos caixas, selecione o tipo
+“Analítico” e marque a opção de “Exportar dados para Excel”. Disponível
+também em REDE.
+
+
+
+
+O relatório apresentará a identificação “99 Abastece” na coluna “Tipo”, para as
+vendas que tiverem tido concluídas com aplicação do desconto pela
+integração.
+      6.2.​    99 Abastece
+        A partir da versão 10.01v Develop do LBCGAS, está disponível o
+relatório 99 Abastece, disponível no menu Relatórios. Informe o e-mail para o
+qual o relatório será enviado e o período de origem das informações.
+
+
+
+
+O e-mail será enviado com o assunto “Histórico das transações realizadas
+pela integração 99 entre (período solicitado)”, em seu conteúdo, além dos
+dados da empresa, serão discriminados os totais do relatório solicitado, assim
+como o link do arquivo Excel para download (disponível por 72hs).
+
+
+
+
+O relatório fornece informações detalhadas das transações, apresentando de
+forma analítica os valores brutos e líquidos de cada operação, além dos
+códigos utilizados, números dos cupons e etc.
+
+
+
+
+A imagem acima apresenta apenas algumas informações do relatório.
+         6.2.1.​   DETALHAMENTO             DAS       COLUNAS          DO
+                   RELATÓRIO
+​      Abaixo segue detalhado as informações apresentadas em cada coluna
+do relatório, para facilitar a interpretação dos dados fornecidos:
+
+Gas Station ID: Código de identificação da empresa junto à 99.
+Company Name: Nome da empresa.
+Company Legal Name: Razão social.
+Cnpj: CNPJ da empresa.
+Attendant Name: Nome do vendedor.
+99 Bill Id: Código da transação na 99.
+Bill Time: Data e hora da emissão do cupom.
+Order Status: Status da solicitação.
+Invoice number: Número do cupom (Disponível apenas a partir da versão do
+45.80 LBCPDV).
+99 Discount Code: Código do desconto 99 utilizado no PDV.
+Total Order Amount R$: Valor total do abastecimento.
+Total Discounted Order Amount R$: Valor total com o desconto 99.
+Total Discount R$: Valor total do desconto concedido no abastecimento
+(empresa + 99).
+Total Station Discount R$: Valor do desconto concedido pela empresa
+Total 99 Discount R$: Valor do desconto concedido pela 99.
+Verify time: Data e hora da consulta do desconto.
+Verify Trace Id: Código de consulta do desconto 99.
+Confirm time: Data e hora da confirmação do desconto.
+Confirm Trace Id: Código de confirmação da utilização do desconto.
+Cancel time: Data e hora do cancelamento (caso o cupom venha a ser
+cancelado).
+* Para cupons com 2 ou mais itens, as informações acima serão apresentadas
+para a quantidade de itens vinculados ao
+cupom.
+Item Product Code: Código do combustível
+Item Total Amount R$: valor total do combustível
+Item Quantity: Volume do combustível
+Item Unit Price R$: Preço unitário
+Item Discount Amount R$: Total de desconto do item.
+Item Station Discount R$: Total de desconto do item concedido pela empresa.
+Item 99 Discount R$: Total de desconto do item concedido pela 99.
+

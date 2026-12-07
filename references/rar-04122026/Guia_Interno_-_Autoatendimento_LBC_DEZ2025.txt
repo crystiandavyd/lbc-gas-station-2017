@@ -1,0 +1,262 @@
+            FOOD SERVICE: AUTOATENDIMENTO LBC
+     A partir das versões 10.27 Develop do LBCGAS e 49.56 Develop do
+LBCPDV, está disponível o Autoatendimento da LBC.
+
+Este recurso possibilita a utilização de terminais totem de autoatendimento
+para realização do pagamento pelo consumidor e sua liberação automática nas
+catracas, dispensando a necessidade do mesmo precisar se dirigir aos caixas
+do estabelecimento para pagamento e liberação.
+
+ATENÇÃO! O Autoatendimento é um módulo adicional que visa
+melhorar o fluxo de pagamentos em estabelecimentos de Food
+service (restaurantes, lojas de conveniência, padarias, etc).
+
+   ➔​Sua contratação é feita pela Área Comercial.
+
+Este documento reflete apenas em âmbito operacional,
+apresentando informações quanto a sua utilização, uma vez que o
+módulo já tenha sido devidamente instalado e configurado.
+
+
+
+
+A seguir, são apresentadas orientações para a utilização do módulo de
+Autoatendimento. Também está disponível neste documento o FAQ do módulo,
+com informações pertinentes as principais dúvidas relacionadas ao mesmo.
+ 1.​   Requisitos mínimos para operação
+Para a utilização do módulo de Autoatendimento, são necessários observar os
+seguintes pontos:
+          ●​ LBCPOS configurado (mSitef) no terminal conectado ao totem;
+          ●​ Ativação da emissão automática do Self Checkout, no LBCGAS,
+              em Utilitários > Configurações > Módulo PDV > Módulo Food
+              Service.
+                 ○​ O PDV deve estar no modo Pré-venda (CTRL+F) para que
+                     a emissão automática seja realizada.
+          ●​ Arquivo W6169917IBC.DAT na DATA do PDV;
+                 ○​ Executado na abertura do sistema, seu processo pode ser
+                     verificado no Gerenciador de tarefas.
+                 ○​ Sua execução é indispensável.
+          ●​ Os pagamentos de Carteira digital são pelo PIX LBC (QR code
+              exibido no termina de autoatendimento);
+                 ○​ Sua utilização não depende da configuração LBCGAS,
+                     sendo     realizada   pelo    Portal  Administrativo do
+                     Autoatendimento (será documentado posteriormente).
+
+ 2.​   POS
+O terminal de autoatendimento possui um POS (maquininha de cartão)
+conectado para a realização dos pagamentos com cartões de crédito/débito.
+No POS, execute o aplicativo LBCPOS e acesse o menu Outras opções >
+Modo Totem > Iniciar Modo Totem. O POS deve exibir a tela abaixo.
+
+
+
+
+OBS! Para sair do Modo Totem, na tela “Aguardando comanda”, no canto
+superior esquerdo, pressione e mantenha por alguns segundos para que o
+POS retorne a tela anterior.
+ 3.​   Terminal de autoatendimento
+      Após iniciar o aplicativo LBC no terminal de autoatendimento siga os
+passos abaixo para utilização.
+
+       3.1.​   Leitura da comanda
+Após realização do consumo, o consumidor deve se dirigir ao terminal de
+autoatendimento e aproximar a comanda no leitor do equipamento.
+
+
+
+
+OBS! Após realizar a leitura da comanda no terminal de autoatendimento, a
+mesma será bloqueada no PDV por 1 minuto. Caso o consumidor desista do
+pagamento pelo autoatendimento, será preciso aguardar este tempo para que
+a mesma possa ser recebida no caixa (PDV).
+     3.2.​   Detalhes da comanda
+Em seguida, serão exibidos os dados da comanda para conferência e
+pagamento.
+
+
+
+
+Caso o consumidor queira fazer o pagamento de mais de uma comanda na
+mesma operação, poderá utilizar o botão “Adicionar comanda” para que os
+consumos sejam adicionados a comanda lida inicialmente.
+
+
+
+
+Após a leitura das comandas deve ser utilizado o botão “Prosseguir” para
+avançar.
+     3.3.​   CPF/CNPJ no cupom fiscal
+O consumidor poderá informar, se desejar, seu CPF/CNPJ para exibição no
+cupom fiscal.
+
+
+
+
+Informe o CPF/CNPJ e clique em “Confirmar” ou utilize o botão “Não desejo
+informar”.
+     3.4.​   Seleção da modalidade de pagamento
+Após informar o CPF/CNPJ, será apresentada a tela para seleção da
+modalidade de pagamento. Atualmente disponíveis as modalidades Débito,
+Crédito e PIX.
+
+
+
+
+No caso do pagamento ser realizado via PIX, o QR code será exibido na tela
+do terminal totem para pagamento.
+     3.5.​   Pagamento
+Após ter sido selecionada a modalidade de pagamento, o terminal conectado
+ao totem irá solicitar a realização do pagamento, para as operações de cartão
+de crédito/débito.
+
+
+
+
+O terminal deve imprimir o comprovante da transação e em seguida retornará
+ao status de “Aguardando comanda”, durante o qual ficará buscando por
+novas comandas para pagamento.
+     3.6.​   Cupom fiscal
+O cupom fiscal será emitido pelo PDV, logo que o pagamento seja concluído,
+permitindo que o consumidor possa imprimi-lo no próprio terminal de
+autoatendimento ou realizar seu envio por e-mail.
+
+
+
+
+O usuário terá 15 segundos para escolher uma opção. Ao selecionar a opção
+“E-mail”, uma nova tela será apresentada para que o endereço seja informado.
+ 4.​   PDV
+
+       4.1.​   Emissão automática do cupom
+No PDV configurado para emissão automática, dentro da tela de vendas, pode
+ser observado que as comandas pagas pelo autoatendimento serão exibidas
+destacadas em azul. Observa-se ainda a contagem para a emissão automática
+do cupom, que ocorrerá para todas as comandas recebidas pelo terminal.
+
+
+
+
+OBS! A partir do momento que a comanda esteja destacada em azul, a mesma
+já terá sido desbloqueada na catraca.
+
+       4.2.​   Relatório de vendas do autoatendimento
+Também no PDV, é possível gerar relatório específico das vendas realizadas
+pelo autoatendimento, em Relatórios > Vendas Totem. O relatório apresentará
+o número do cupom, sua data de emissão, a bandeira, a modalidade de
+pagamento e o valor das transações, conforme o modelo selecionado.
+
+Informe o período para pesquisar o caixa desejado, selecione o modelo
+(Sintético ou Analítico) e utilize o botão “(F4) Emitir relatório”.
+
+
+
+
+OBS! A opção para “Imprimir relatório em impressora ‘Não fiscal’” está
+disponível somente para o modelo Sintético.
+FAQ – TOTEM DE AUTOATENDIMENTO
+SUMÁRIO
+1. O que é o Totem de autoatendimento?........................................................3
+2. Como abrir o MENU do totem de autoatendimento?................................. 4
+3. A tela não está respondendo ao toque. O que faço?................................. 5
+4. O totem emite o cupom fiscal?.....................................................................6
+5. O LBCPDV responsável pela emissão automática do cupom do totem
+travou. O que fazer?.......................................................................................... 7
+6. O cupom fiscal não foi impresso no totem. É possível reimprimir?........ 8
+7. O cupom fiscal impresso pelo totem é diferente do cupom impresso
+pelo LBCPDV?....................................................................................................9
+8. O que acontece se o cliente sair antes de finalizar o pagamento pelo
+totem?................................................................................................................. 9
+9. O totem travou na tela “Aguardando pagamento”. O que fazer?........... 11
+1. O que é o Totem de autoatendimento?
+       É uma forma prática de realizar o pagamento da comanda de maneira
+rápida e sem fila. Ele foi pensado para ser simples, basta seguir as orientações
+da tela.
+
+
+
+
+Por padrão, o totem permanece exibindo a orientação para que o cliente realize
+a leitura da comanda, enquanto o POS fica em estado de espera até que essa
+leitura seja efetuada.
+2. Como abrir o MENU do totem de autoatendimento?
+       Pressione o canto superior esquerdo da tela por 3 segundos. Você será
+direcionado ao menu do totem, onde é possível acessar as configurações,
+registrar o equipamento, sincronizar dados e realizar testes de impressão e de
+scanner.
+3. A tela não está respondendo ao toque. O que faço?
+      Toque apenas uma vez e aguarde alguns segundos. Caso não haja
+resposta, pode ser uma lentidão momentânea. Se o problema persistir, reinicie
+o equipamento utilizando o botão localizado na parte traseira.
+4. O totem emite o cupom fiscal?
+      Não, o totem apenas imprimi o cupom fiscal. A emissão ocorrer
+automaticamente pelo LBCPDV, após a emissão o cupom será impresso
+automaticamente. Impressão ocorre em média de 30 segundos. Na tela do
+PDV é possível ver quando uma comanda é paga pelo TOTEM ela fica na
+coloração AZUL.
+5. O LBCPDV responsável pela emissão automática do cupom do
+totem travou. O que fazer?
+       Se for identificado um acúmulo de comandas na cor azul (indicando
+pagamento realizado pelo totem), isso pode ser um indício de que a emissão
+automática não está ocorrendo. Verifique se existe alguma mensagem exibida
+na tela do PDV.
+
+
+
+
+Caso seja uma mensagem informativa, basta clicar em OK. Se houver algum
+item travado no lado esquerdo da tela, cancele esse item para que o PDV
+retome a emissão automática dos cupons.
+
+      É muito importante que ocorra a emissão do cupom fiscal no LBCPDV
+para que ele seja impresso no TOTEM caso o cliente deseje.
+6. O cupom fiscal não foi impresso no totem. É possível reimprimir?
+       Se o cupom não for impresso pelo totem, primeiro verifique se o
+LBCPDV está funcionando corretamente e realizando as emissões
+automáticas. Estando tudo ok, a reimpressão pode ser feita diretamente pelo
+LBCPDV utilizando o atalho CTRL + ALT + F3. Essa reimpressão pode ser
+realizada a partir de qualquer PDV.
+7. O cupom fiscal impresso pelo totem é diferente do cupom
+impresso pelo LBCPDV?
+       Sim. O cupom impresso pelo totem é um modelo resumido, contendo o
+valor total pago, a forma de pagamento e a identificação do consumidor. Já o
+cupom impresso pelo LBCPDV apresenta o detalhamento dos itens.
+
+
+
+
+Caso o cliente queira consultar os itens do cupom, basta realizar a leitura do
+QR code impresso, que o direciona diretamente para a página da SEFAZ com
+todas as informações do cupom fiscal.
+8. O que acontece se o cliente sair antes de finalizar o pagamento
+pelo totem?
+       Após iniciar o processo de pagamento no totem de autoatendimento, o
+cliente tem até 30 segundos para selecionar o meio de pagamento. Caso não
+faça a seleção dentro desse prazo, será exibido um alerta na tela informando:
+“Seu tempo acabou. Por favor, inicie novamente o pagamento.”
+
+
+
+
+Se o meio de pagamento for selecionado dentro do tempo, o totem
+permanecerá aguardando a conclusão do pagamento.
+9. O totem travou na tela “Aguardando pagamento”. O que fazer?
+      Esse comportamento pode ocorrer por uma instabilidade momentânea
+de comunicação entre o totem e o POS. Para restabelecer a conexão, é
+necessário reiniciar tanto o totem quanto o POS.
+
+
+
+
+Antes de reiniciar, verifique se o pagamento foi concluído no POS. Caso não
+tenha sido finalizado, prossiga com o reinício dos equipamentos. Após a
+reinicialização, o totem retornará à tela inicial e o cliente deverá iniciar
+novamente o processo de pagamento.
+
+      Se o problema ocorrer com frequência, verifique a estabilidade da rede,
+o funcionamento do POS e se o LBCPDV está ativo e sem mensagens
+pendentes. Persistindo, acione o suporte técnico.1
+
+
+1
+    Versão do documento: 2-DEZ/2025
+

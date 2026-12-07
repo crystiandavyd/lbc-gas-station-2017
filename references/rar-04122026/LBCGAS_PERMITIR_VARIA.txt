@@ -1,0 +1,21 @@
+LBCGAS – PERMITIR VARIAÇÃO DO PREÇO DE CUSTO
+ENTRE PEDIDO DE COMPRA E NOTA FISCAL
+
+
+       A partir da versão 9.81J do LBCGAS, foi criada uma configuração que
+permite habilitar uma variação do preço de custo entre o pedido de compra e a
+nota fiscal emitida pelo fornecedor.
+
+        Por padrão, essa configuração estará desabilitada, para ativa-la acesse,
+Utilitários > Configurações > Movimentações > Entrada de notas, na aba
+Pedido de compra, habilite a configuração, informe o percentual permitido para
+a variação do preço de custo e para qual tipo de mercadoria a regra será
+aplicada (combustíveis, produtos, serviços ou todos).
+
+
+
+
+      Quando a variação de preço for maior que o percentual configurado, o
+sistema irá cancelar a entrada da nota exibindo a mensagem conforme o
+exemplo abaixo:
+

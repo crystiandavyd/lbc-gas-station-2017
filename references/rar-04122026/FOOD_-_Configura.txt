@@ -1,0 +1,27 @@
+FOOD – CONFIGURAÇÃO PARA BLOQUEAR MESA/COMANDA
+                  NA CATRACA
+      A partir da versão 10.35a Develop do LBCGAS, foi disponibilizada uma
+nova opção de configuração para bloqueio de comandas restritas na catraca.
+
+A configuração pode ser acessada em: LBCGAS > Utilitários > Configurações >
+Módulo Food Service > Restrição mesa/comanda.
+
+
+
+
+Com essa funcionalidade, ao iniciar o servidor do PDV, o sistema verifica a
+existência de comandas restritas e, caso existam, envia automaticamente o
+bloqueio para a catraca.
+
+Durante a execução, a cada 15 minutos, é realizada nova verificação e,
+havendo alterações, o bloqueio é reenviado.
+
+
+                                     1
+
+
+
+
+1
+    Versão do documento: MAR/2026
+

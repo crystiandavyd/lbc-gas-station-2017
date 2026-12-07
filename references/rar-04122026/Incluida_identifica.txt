@@ -1,0 +1,9 @@
+  LBCGAS - EXIBIR MOTORISTA E FROTA NO RELATÓRIO DE
+    VALE DOS CLIENTES DO TIPO DÉBITOS DETALHADOS
+       A partir da versão 10.09d Develop do LBCGAS, no relatório de Débitos
+detalhados, localizado no menu Relatórios > Vales dos clientes (Nota à prazo),
+foram incluídas duas novas colunas para exibição do Motorista e da Frota do
+veículo identificados no cupom.
+
+As informações serão exibidas no relatório gerado em Excel.
+

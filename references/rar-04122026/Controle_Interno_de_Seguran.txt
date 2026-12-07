@@ -1,0 +1,47 @@
+Controle Interno de Segurança para Versões Beta
+       Foi implementado um controle de segurança nos sistemas LBC com o
+objetivo de evitar a remoção indevida de versões beta em ambientes
+controlados.
+
+Funcionamento do Controle
+
+   •   Ao ser instalada uma versão beta do sistema, um arquivo chamado
+       VersaoBeta.lbc será criado na pasta raiz do sistema (ex:
+       C:\D\ARQUIVOS DE PROGRAMAS\LBCGAS\, C:\...\..\LBCPDV\ e
+       C:\...\..\LBCAUTOMACAO\).
+   •   Esse arquivo identifica que o sistema está rodando uma versão beta,
+       habilitando o uso controlado.
+
+Bloqueio de atualização Indevida
+
+   •   Caso o sistema seja atualizado para uma versão Develop (sem remoção
+       do arquivo VersaoBeta.lbc), será exibida uma mensagem de erro ao
+       iniciar o sistema, informando que a versão instalada está incorreta.
+
+
+
+
+   •   Essa medida impede o uso de versões Develop sobre ambientes
+       configurados especificamente para testes de versão beta.
+Como Atualizar os Sistemas
+
+Para que seja possível atualizar para uma nova versão Develop do sistema:
+
+   1. Acesse a pasta raiz da aplicação.
+   2. Localize e remova o arquivo VersaoBeta.lbc.
+   3. Em seguida, a atualização do sistema poderá ser feita normalmente.
+
+Observações Importantes
+
+   •   Esse controle não impacta os usuários finais que estão utilizando versões
+       Develop.
+   •   O arquivo VersaoBeta.lbc será sempre incluído automaticamente durante
+       a instalação de uma versão beta.
+   •   Reforçamos que versões beta devem ser utilizadas somente em
+       ambientes de homologação ou testes controlados.
+
+
+Importante: Essa orientação é estritamente interna e não deve ser repassada
+aos clientes. Em situações de suporte ou dúvida, escale para o time técnico
+responsável.
+

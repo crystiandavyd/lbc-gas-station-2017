@@ -1,0 +1,29 @@
+NT 2026.010 - NOVO LEIAUTE DO DANFE DA NF-E REFERENTE
+                 A REFORMA TRIBUTÁRIA
+      A partir das versões 10.55j Develop do LBCGAS e 53.56 Develop do
+LBCPDV, está disponível o novo leiaute de impressão da DANFE da NF-e
+(mod. 55), conforme as definições da NT 2026.010. O novo leiaute atende ao
+modelo de documento elaborado para a Reforma Tributária do Consumo.
+
+             ATENÇÃO! Vigência em produção a partir de 01/12/2026.
+
+
+
+
+Em resumo, o novo leiaute possui as seguintes novidades, conforme destaques
+na imagem acima:
+   ●​ Incluídos os campos de Código do Regime Tributário e Tipo de
+      Regime de Apuração do IBS da CBS, nos dados de identificação do
+      emitente;
+   ●​ Incluídos os campos das informações monofásicas, quando houver,
+      no bloco de Total do ICMS/IPI.
+   ●​ Incluído o bloco Total do IBS/CBS/IS para centralizar os valores dos
+      tributos da Reforma Tributária.
+   ●​ Incuído detalhamento dos itens da nota em Dados dos produtos /
+      serviços.
+   ●​ Este novo leiaute também exibirá o QR code, em produção, no espaço
+      “Reservado ao fisco” .1
+
+1
+    Versão do documento: NOV/2026
+

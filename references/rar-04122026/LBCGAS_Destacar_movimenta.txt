@@ -1,0 +1,19 @@
+   LBCGAS – DESTACAR MOVIMENTAÇÃO FISICA PARA
+    PRODUTOS DE USO E CONSUMO NO SPED FISCAL
+
+      A partir da versão 9.99e, foi incluída uma nova configuração na geração
+do SPED Fiscal, que altera a informação o campo 9 (IND_MOV) do registro C170
+(ITENS DO DOCUMENTO) para notas com produtos vinculados ao grupo de uso
+e consumo, informando a movimentação física do produto.
+
+      Para utilizar a configuração, clique no botão CONFIGURAÇÕES na tela
+de geração do SPED Fiscal, e na aba Registro específicos, marque o item
+conforme mostra a imagem abaixo. Esta configuração é de uso opcional, para
+as demais notas, o indicador de movimentação será informado como NÃO.
+
+
+
+
+      Para verificar o grupo de produtos de configurado como Uso e Consumo,
+acesse Utilitários > Configurações > Produtos.
+

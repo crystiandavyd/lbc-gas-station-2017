@@ -1,0 +1,38 @@
+  LBCGAS – SPED Fiscal – LAYOUT 018/2024 - Resoluções n°
+              5.726 e n° 5.727 da SEFAZ/MG
+
+       A partir da versão v9.89n – DEVELOP do LBCGAS, está disponível na geração
+do arquivo SPED Fiscal a inclusão do novo registro "0221 – Correlação entre Códigos
+de Itens Comercializados."
+
+       O intuito dessa inclusão é atender as Resoluções n° 5.726 e n° 5.727 da
+SEFAZ/MG, publicado na página do Sistema Público de Escrituração Digital (SPED) -
+versão 3.1.0 Guia Prático da EFD ICMS/IPI, com vigência a partir de janeiro/2024.
+
+        O objetivo do registro é realizar uma correlação de itens “atômicos” (que
+representam a menor unidade de comercialização praticada pelo estabelecimento) para
+os itens que estiverem informados como “Mercadorias para Revenda” no registro 0200:
+Tabela de identificação do item.
+
+   •   Exemplo: se o estabelecimento vende lata de refrigerante X com 350ml, então
+       além da lata estar no cadastro de item (registro 0200 com tipo “00 – Mercadoria
+       para Revenda”), também deverá informar um registro correlacionado (registro
+       0221) com mesmo código do item, e quantidade contida igual a “1”.
+
+              |0200|M0030|LATA DE REFRI 350ML|||UN|00|||||||
+              |0221|M0030|1|
+
+       Disponível em > Módulos: Após a atualização da versão do LBCGAS, basta
+gerar o SPED Fiscal no sistema e o registro será apurado e incluso no arquivo de
+validação automaticamente.
+       Observação: A legislação obriga a escrituração do registro 0221 apenas no
+estado de Minas Gerais, mas este registro não está na lista de despensa dos demais
+estados.
+
+        Para atender todas as UFs foi criado uma configuração para que o usuário possa
+habilitar a geração do registro caso necessário.
+
+       Disponível em > Módulos > Sped Fiscal > Configurações > aba "Registros
+Específicos > Marque a opção “Registro 0221 – correlação entre códigos de itens
+comercializados.”
+

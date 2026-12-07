@@ -1,0 +1,42 @@
+       LBCGAS – CONCILIAÇÃO DE TRANSAÇÕES PIX DO
+                       SANTANDER
+
+
+       A partir da versão 10.43a do LBCGAS, foi disponibilizada a
+funcionalidade de conciliar as transações do Pix passado avulso na maquininha
+da Getnet.
+
+Para utilizar essa funcionalidade, é necessário realizar as seguintes
+configurações:
+1. Configurar a administradora em: Utilitários > Configurações > Financeiro >
+Cartões de cédito/débito.
+
+
+
+
+     O campo “Código do ponto de venda” precisa ser preenchido com o
+      código do estabelecimento e precisa estar separado por vírgula, caso
+      seja necessário preencher mais de um código.
+     O código do estabelecimento pode ser encontrado no arquivo de
+      pagamento na linha 2, posição do 16 ao 21.
+2. Configurar a forma de pagamento em: Cadastros > Formas de pagamento.
+
+
+
+
+Em seguida, acesse Movimentações > Fechamento de caixa > Cartões >
+Conciliar cartões com dados das administradoras.
+
+
+
+
+OBS! A conciliação foi implementada com base no layout 750 do Santander,
+versão 2.
+                                    1
+
+
+
+
+1
+    Versão do documento: JUL/2026
+

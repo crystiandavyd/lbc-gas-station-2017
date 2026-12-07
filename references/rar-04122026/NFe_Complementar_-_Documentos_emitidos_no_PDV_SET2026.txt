@@ -1,0 +1,26 @@
+    LBCGAS: NFE COMPLEMENTAR A PARTIR DE DOCUMENTOS
+                  FISCAIS EMITIDOS NO PDV
+​     A partir da versão 10.49t Develop do LBCGAS, está disponivel a
+possibilidade de emissão de Nota Fiscal Complementar a partir dos
+documentos fiscais emitidos no PDV (NFCe/NFe).
+
+Após a importação do caixa, em Movimentações > Emissão de notas, utilize o
+botão Nota fiscal complementar, marque a opção LBCPDV - Documentos
+fiscais emitidos no PDV, informe o número do documento, selecione seu
+modelo (NFCe /NFe) e informe o Mês/Ano de emissão do mesmo (no formato
+MM/AAAA). Em seguida, clique em Próximo para continuar.
+
+
+
+
+A partir da identificação do documento os demais passos devem ser realizados
+de acordo com o fluxo já conhecido (identificação do destinatário e da
+finalidade da nota, assim como a seleção dos itens) para geração e emissão da
+nota.1
+
+
+
+
+1
+    Versão do documento: SET/2026
+

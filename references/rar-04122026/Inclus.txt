@@ -1,0 +1,17 @@
+       LBCGAS - INCLUSÃO DE DESPESAS AVULSAS NO
+        RELATÓRIO DE POSIÇÃO DE FORNECEDORES
+      A partir da versão 10.13m Develop do LBCGAS, está disponível a
+possibilidade de exibir no relatório de Posição de fornecedores as despesas
+lançadas diretamente no menu de Contas a pagar (despesas). O objetivo é
+agregar as informações do relatório, apresentando também débitos dos
+fornecedores que não tenham sido lançados pela Entrada de notas.
+
+Disponível em Relatórios > Posição de clientes/fornecedores > Fornecedores,
+marcar a opção parar “Processar despesas vinculadas ao fornecedor”.
+
+
+
+
+No relatório, esses lançamentos serão identificados com a origem “DESPESA”,
+tanto no PDF quanto no Excel.
+

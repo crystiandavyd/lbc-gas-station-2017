@@ -1,0 +1,38 @@
+                 INTEGRAÇÃO IPIRANGA - JET OIL
+       A partir da versão 49.38 Develop do LBCPDV está disponível a
+integração com o Ipiranga Jet Oil, para ordens de serviços registradas através
+do aplicativo Indicar.
+
+
+
+
+Após ter registrado a OS, no PDV, no campo “Código”, informe JET e, na tela
+que for apresentada, a placa do veículo e o número da ordem de serviço.
+Em seguida, os itens da OS serão lançados automaticamente para venda.
+
+
+
+
+OBS! O PDV da troca de óleo deve estar cadastrado no LBCGAS, nas
+configurações da integração Ipiranga.
+   ❖​Produtos não homologados
+      É importante ressaltar que produtos não homologados com a Ipiranga
+não serão exibidos no Indicar, assim como produtos homologados, mas sem
+estoque, por tanto, não é possível adicioná-los na OS.
+
+
+
+
+        *Produtos homologados Ipiranga em SET/2025. Imagem fornecida pela Ipiranga.
+Neste caso, a Ordem de serviço deve ser registrada com os produtos Ipiranga
+e, no PDV, após a OS ter sido importada, o produto não homologado poderá
+ser adicionado ao cupom.
+OBS! Observe que o produto não homologado deve estar conciliado no
+Cadastro Ipiranga e com estoque positivo.1
+
+
+
+
+1
+    Versão do documento: DEZ/2025
+

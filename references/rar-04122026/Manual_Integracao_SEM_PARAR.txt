@@ -1,0 +1,105 @@
+      MANUAL
+
+
+INTEGRAÇÃO SEM PARAR
+
+
+
+
+       VERSÃO: 1.0.0
+
+      Setembro de 2023
+                        SUMÁRIO
+
+
+
+1. INTRODUÇÃO
+2. PRÉ-REQUISITOS
+3. CONFIGURAÇÃO
+4. PROCESSO DE UTILIZAÇÃO
+         Controle de versão
+Versão    Responsável    Data atualização   Alterações
+
+1.0.0     Yam Santana    14/09/2023         Criação do documento
+                                1. Introdução
+     Este documento descreve os procedimentos necessários para configurar e
+utilizar a integração com o SEM PARAR.
+
+    O objetivo de utilizar a função de abastecimento do Sem Parar é agilizar o
+processo de pagamento no posto de gasolina, oferecendo aos clientes uma
+opção rápida e conveniente para pagar pelo combustível, economizando tempo
+e simplificando a experiência de abastecimento.
+
+                              2. Pré-requisitos
+   Para realizar esse processo é preciso que o estabelecimento contenha os
+seguintes requisitos.
+
+         ● Versão do LBCGAS superior a v.9.83x Develop;
+
+         ● Versão do LBCAUTOMAÇÃO superior a v.35.80;
+
+         ● Versão do LBCPDV superior a v.43.78 Develop
+
+         ● Licença de uso 5910 – SEM PARA.
+                               3. Configuração
+       Para realizar a ativação da integração é preciso que as configurações a
+seguir sejam realizadas.
+
+      No LBCGAS vamos habilitar a integração acessando a aba de Utilitários
+> Configurações > Integrações > Sem parar.
+
+   Após habilitar a configuração é preciso preencher campos:
+
+   1. Código do estabelecimento: Nessa campos vamos informar o código
+de identificação do estabelecimento.
+
+   2. Endereço do servidor (web service): Nessa campo vamos informar o
+IP da máquina onde o serviço do SEM PARAR está instalado seguido da porta
+TCP liberada no firewall. (Exemplo: 192.168.0.103:12346)
+
+   3. Forma de pagamento utilizada para baixa dos abastecimentos:
+Nessa campo vamos informar qual a forma de pagamento que será utilizada
+para identificar os abastecimentos realizados pelo SEM PARAR.
+
+   4.Bicos de abastecimento integrados ao SEM PARAR: Nessa campos
+vamos selecionar quais os bicos estão habilitados para realizar os
+abastecimentos através da integração SEM PARAR.
+
+
+
+
+      Após seguir os passos acima é necessário realizar a exportação de
+dados para o PDV.
+       No LBCPDV é necessário ter instalado o serviço do SEMPARA que
+realiza a comunicação com o LBCAUTOMAÇÃO e realiza o registro do
+abastecimento.
+
+        No LBCAUTOMAÇÃO temos a opção “Integração com SEM PARAR”, ao
+utilizar essa opção o usuário tem a possibilidade de monitorar o funcionamento
+da integração.
+                         4. Processo de utilização
+     Abaixo seguem as orientações para a correta utilização da integração
+SEM PARAR no LBCPDV.
+
+      Após ativar o serviço, basta o cliente seguir os passos abaixo:
+
+       1 – O cliente deverá ir a uma bomba sinalizada com o Sem Parar e
+avisar o frentista que vai pagar com o Sem Parar.
+
+      2- O cliente pode acompanhar o abastecimento na tela interativa ao lado
+da bomba.
+
+        Assim que abastecimento for finalizado o cliente receberá uma
+notificação no celular com os detalhes do seu abastecimento
+
+       Na tela de vendas do LBCPDV os abastecimentos ficarão destacados na
+tela na cor vermelha para posterior emissão do cupom, assim como ocorre com
+abastecimentos recebidos pelo POS LBC.
+
+
+
+
+        Quando selecionados para baixa, serão enviados para o lado direito da
+tela e imediatamente emitidos no cupom fiscal, com a forma de pagamento
+configurada no LBCGAS para utilização da integração.
+

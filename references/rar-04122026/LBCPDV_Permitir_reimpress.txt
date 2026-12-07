@@ -1,0 +1,21 @@
+ LBCPDV – NÃO SOLICITAR SENHA PARA REIMPRESSÃO DE
+   DOCUMENTO FISCAL EMITIDO A MAIS DE 30 MINUTOS
+
+
+     A partir da versão 41.56 do LBCPDV, foi incluída uma nova configuração
+que permite definir a solicitação de autorização para reimpressão de
+documentos fiscais eletrônicos emitidos no PDV a mais de 30 min.
+
+      Por padrão, toda reimpressão de documento com mais de 30 minutos de
+emissão solicita a senha do responsável pelo caixa.
+
+
+
+
+       Para alterar essa definição, é necessário iniciar o LBCPDV em modo de
+configuração (através do parâmetro /CONFIG). Após informar o usuário e
+senha, selecione a opção “**Editar configurações**” no menu lateral.
+       Em seguida, procure pelo tópico Sistema – Opções de Acessibilidade, e
+altere o trecho “Pedir senha para reimpressão de cupons emitidos a mais de 30
+min” alterando a configuração para N, conforme a imagem a seguir.
+

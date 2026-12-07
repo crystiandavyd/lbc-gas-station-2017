@@ -1,0 +1,16 @@
+  LBCGAS – EXCLUSÃO EM LOTE DE E-MAILS DA CAIXA DE
+                      SAÍDA
+      A partir da versão 10.09q Develop do LBCGAS, foram adicionadas
+novas funcionalidades para o gerenciamento de e-mails na Caixa de saída.
+Agora é possível realizar a exclusão em lote ou limpar todas as mensagens
+pendentes de maneira rápida e eficiente.
+
+Para realizar a exclusão em lote, utilize a letra S para selecionar os e-mails e
+em seguida clique no botão “Excluir selecionados”.
+
+
+
+
+Para realizar a exclusão de TODOS os e-mails da Caixa de saída, utilize o
+botão “Limpar caixa de saída”.
+

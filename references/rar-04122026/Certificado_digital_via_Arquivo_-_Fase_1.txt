@@ -1,0 +1,25 @@
+     LBCGAS - UTILIZAÇÃO DO CERTIFICADO DIGITAL VIA
+                       ARQUIVO
+      Para conhecimento, está disponível para ambientes de Nuvem a
+possibilidade de seleção do certificado digital no LBCGAS sem que o mesmo
+tenha sido instalado.
+
+OBS: Neste primeiro momento, ainda é necessário o envio do arquivo A1 para
+a equipe de Sustentação.
+
+Após retorno da Sustentação, no menu Utilitários, o usuário deve acessar
+Configurações > Nota fiscal eletrônica > Certificado em arquivo, marcar a
+opção correspondente a ativação da configuração, informar a senha do
+certificado e clicar no botão “Selecionar” para escolher o certificado que será
+utilizado.
+
+ATENÇÃO: A senha informada será validada para exibição dos certificados na
+tela, ou seja, a senha deve corresponder ao certificado que vai ser utilizado.
+Caso esteja incorreta, nenhum certificado será apresentado para seleção.
+
+
+
+
+OBS: Se necessário, é possível a realização do Teste de conexão com o
+Webservice, em NFE - Configurações > aba 2. Webservice.
+

@@ -1,0 +1,377 @@
+     MANUAL INTERNO
+
+INTEGRAÇÃO BR PREMMIA
+
+
+
+
+         Versão1.0.6
+         MARÇO/2026
+SUMÁRIO
+
+1. INTRODUÇÃO.................................................................................................4
+2. OBJETIVO.......................................................................................................4
+3. PRÉ-REQUISITOS.......................................................................................... 4
+4. CONFIGURAÇÃO........................................................................................... 5
+    4.1. Ativação e configuração no LBCGAS......................................................5
+    4.2. Ativação no LBCPDV.............................................................................. 6
+    4.3. Ativação no LBCAUTOMACAO...............................................................7
+5. UTILIZAÇÃO................................................................................................... 7
+    5.1. Pagamento automatizado........................................................................7
+       5.1.1. LBCAUTOMACAO.......................................................................... 8
+       5.1.2. PREMMIA....................................................................................... 8
+       5.1.3. LBCPDV........................................................................................12
+           5.1.3.1. Pagamento com Vale Premmia............................................ 13
+           5.1.3.2. Desconto do posto................................................................13
+    5.2. Pontuação através das vendas no LBCPDV.........................................14
+6. ENVIO DE CUPONS EMITIDOS................................................................... 15
+7. LOG............................................................................................................... 15
+8. ERROS CONHECIDOS.................................................................................16
+    8.1. Ativação da Integração não verificada no Servidor de Módulos.......... 16
+    8.2. Abastecimentos não são enviados para a API da BR...........................17
+    8.3. Pagamento não sincronizado no LBCPDV............................................17
+    8.4. Cadastro das Formas de pagamento.................................................... 18
+    8.5. Exceções............................................................................................... 18
+CONTROLE DE VERSÃO
+
+Versão    Responsável          Data                 Atualizações
+
+ 1.0.0    Anderson José     26/12/2022 Criação do documento.
+
+ 1.0.1    Anderson José     10/01/2023 Incluído o envio de abastecimentos
+                                       para BR.
+
+ 1.0.2   Vitor Marum Cruz 26/09/2023 Alteração na listagem de formas de
+                                     pagamento Premmia.
+
+ 1.0.3   Vitor Marum Cruz   11/10/2023 Atualização na descrição de
+                                       pré-requisitos do estabelecimento.
+
+ 1.0.4    Anderson José     20/03/2024 Identificação de descontos aplicados
+                                       pelo Premmia no PDV.
+                                       Incluída orientação de utilização no
+                                       aplicativo Premmia.
+                                       Incluída orientações para erros
+                                       conhecidos.
+
+ 1.0.5    Yam Santana       09/07/2025 Substituição do envio do nome do
+                                       colaborador (employee) pelo CPF do
+                                       vendedor (attendantCpf) nas
+                                       informações de abastecimento.
+
+ 1.0.6    Anderson José     20/03/2026 LBCPDV 49.84: Alterado fluxo para
+                                       aplicação de pontuação pelo PDV, item
+                                       5.2 Pontuação através das vendas no
+                                       LBCPDV
+ 1.​   INTRODUÇÃO
+       A integração BR Premmia possibilita agilidade na emissão do cupom do
+abastecimento, por meio da baixa automática no PDV, quando o cliente utiliza o
+aplicativo Premmia para pagamento do seu consumo, e a aplicação de
+pontuação no programa para pagamentos feitos diretamente com o frentista no
+PDV, neste caso sem a utilização do aplicativo Premmia.
+
+ 2.​   OBJETIVO
+       Este manual apresenta orientações sobre os passos necessários para a
+configuração e utilização da integração.
+
+ 3.​   PRÉ-REQUISITOS
+       Para que a integração possa ser configurada conforme o esperado são
+necessárias algumas informações e ações prévias:
+Estabelecimento
+   ●​ Código ID do cliente (mesmo código de acesso dos clientes utilizado
+       para o canal de negócios junto a Vibra BR).
+   ●​ Solicitar à LBC a liberação do módulo 5944 - BR PREMMIA na licença
+       de uso.
+   ●​ Revisar o cadastro de Combustíveis, quanto ao Tipo selecionado.
+LBC Sistemas
+   ●​ LBCGAS versão 9.85k Develop, ou superior.
+   ●​ LBCPDV versão 45.18 Develop, ou superior.
+   ●​ LBCAUTOMACAO versão 35.81 Develop, ou superior.
+   ●​ Criar o arquivo BRPREMMIA.ON no diretório raiz do LBCAUTOMACAO
+       e do LBCPDV.
+   ●​ Incluir o parâmetro /BRAPI no atalho do LBCAUTOMACAO.
+ 4.​   CONFIGURAÇÃO
+       Para realizar a ativação da integração é preciso que as configurações a
+seguir sejam realizadas.
+
+       4.1.​   Ativação e configuração no LBCGAS
+       No LBCGAS acesse o menu Utilitários > Configurações > Integrações >
+BR Premmia e ative a integração.
+
+
+
+
+Ao marcar a opção para ativar a integração (1) será exibida a mensagem
+“Arquivo com as credenciais da Integração BR criado com sucesso em
+[diretório raiz do LBCGAS]”, informando que as credenciais da integração
+foram criadas com sucesso. Essas credenciais serão           criptografadas e
+exportadas, no arquivo WC6169116.LBC, para o LBCPDV para garantir a
+comunicação com a API BR Premmia.
+       No campo Gas station ID (2), informe o código de identificação da
+empresa junto à BR Premmia.
+      Para registrar o pagamento automático de abastecimentos realizados
+através do app Premmia iremos configurar as formas de pagamento a serem
+utilizadas. No campo configurações gerais (3), inclua a forma de pagamento
+padrão que será utilizada para registrar pagamentos realizados pelo app. Essa
+forma de pagamento é obrigatória e será utilizada caso a relação de meios de
+pagamento Premmia e LBC não esteja preenchida.
+Para detalhamento das formas de pagamento, de acordo com o tipo utilizado
+pelo usuário no app, utilize o campo (4) para relacionar cada forma de
+pagamento da LBC ao meio de pagamento correspondente da Premmia.
+
+     4.2.​   Ativação no LBCPDV
+      No LBCPDV é necessário criar o arquivo BRPREMMIA.ON e que os
+dados exportados pelo LBCGAS tenham sido sincronizados. Ao reiniciar o
+LBCPDV, no Servidor de Módulos, verifique se a exportação de cupons e o
+recebimento de abastecimentos estão em execução.
+Para validar a exportação das configurações, se necessário, verifique a
+existência do arquivo WC6169116.LBC na pasta DATA do LBCPDV (se houver
+sido configurada a relação das formas de pagamento LBC com Premmia,
+também deve existir o arquivo WC6169116FPGDP).
+       4.3.​   Ativação no LBCAUTOMACAO
+       No LBCAUTOMACAO será preciso configurar o parâmetro /BRAPI e
+criar o arquivo BRPREMMIA.ON na raiz da instalação. Essas configurações
+são necessárias para que o sistema possa enviar os abastecimentos realizados
+para a API BR Premmia.
+
+
+
+
+ 5.​   UTILIZAÇÃO
+       Neste tópico iremos demonstrar as funcionalidades da integração no
+LBCPDV. As principais funções são o registro automático das formas de
+pagamento utilizadas no aplicativo para emissão do cupom e a pontuação para
+pagamentos registrados diretamente ao frentista no PDV.
+                Fluxo de jornada de pagamento automatizado
+
+
+
+
+       5.1.​   Pagamento automatizado
+       Através da integração os abastecimentos realizados serão localizados
+no Premmia e sincronizados com o PDV, após pagamento, para emissão
+automática do cupom.
+          5.1.1.​   LBCAUTOMACAO
+      Identificar o abastecimento realizado da placa de automação para que o
+mesmo seja enviado para a API BR Premmia e seja pago no aplicativo. Deve
+existir conexão de internet para que o envio do abastecimento seja realizado.
+
+
+          5.1.2.​   PREMMIA
+      No aplicativo, após realização do abastecimento, devem ser realizados
+os seguintes passos:
+   ●​ Abrir o aplicativo Premmia, utilizar a opção “Pagar” e identificar o
+      posto na tela que for apresentada.
+
+
+
+
+NOTA: Caso o cliente tenha definido algum posto favorito no aplicativo ele será
+apresentado sempre em destaque, na parte superior da tela. Os demais postos
+podem ser verificados na parte inferior.
+   ●​ Confirmar a identificação do posto e utilizar o botão “Pagar”, em
+       seguida informar o código do bico em que o abastecimento foi
+       realizado.
+
+NOTA: A informação “Pagamento automatizado” apresentada logo abaixo do
+botão, indica que o posto selecionado está habilitado para a realização do
+pagamento automatizado, ou seja, identificação automática do abastecimento
+que foi realizado.
+   ●​ Conferir os dados do abastecimento localizado de forma
+      automática e avançar para o pagamento.
+Na tela de “Finalizar pagamento”, caso o cliente não tenha, ou não queira,
+utilizar o cartão cadastrado no aplicativo, utilizar a opção “Selecionar meio de
+pagamento” para que o aplicativo apresente as modalidades disponíveis (Pix,
+Mercado Pago, Pay Pal e Cartão, por exemplo).
+
+
+
+
+NOTA: Se o cliente possuir saldo no aplicativo, poderá optar por realizar o
+pagamento total ou parcial com a modalidade Vale-Premmia, basta ativar a
+opção.
+    ●​ Utilizar o botão “Pagar” para concluir o pagamento e aguardar
+       confirmação do Premmia.
+​      Após   confirmação   do   pagamento,   o   aplicativo   irá atualizar o
+abastecimento na API e apresentará um resumo para o cliente. A partir deste
+momento o abastecimento já deve ser atualizado na tela de vendas do PDV.
+          5.1.3.​   LBCPDV
+​     Após realização do pagamento no Premmia, o PDV sincronizará o
+abastecimento na tela de vendas destacando em azul aqueles que tiverem sido
+pagos pelo aplicativo. Ao pressionar o ENTER sobre abastecimentos
+destacados, seu envio para o lado direito e emissão do cupom serão
+automáticos, não sendo necessário ao operador realizar nenhuma nova ação.
+
+NOTA: É recomendado que seja esteja habilitada a Emissão automática de
+cupons no LBCGAS, marcando a opção de “Impressão automática será
+realizada somente para abastecimentos pagos via POS”, em Utilitários >
+Configurações > Módulo PDV > Emissão automática, para que os
+abastecimentos pagos no Premmia sejam emitidos ainda mais rapidamente.
+
+
+
+
+      Os cupons emitidos, cujo pagamento tenha sido realizado pelo
+aplicativo, irão exibir a forma de pagamento que foi configurada no LBCGAS.
+ATENÇÃO! Caso tenha sido utilizada no aplicativo forma de pagamento não
+configurada no LBCGAS, será assumida a forma de pagamento genérica que
+foi definida nas configurações.
+
+               5.1.3.1.​    Pagamento com Vale Premmia
+​       Pagamentos realizados no aplicativo em que tenha sido habilitada a
+utilização do Vale-Premmia, serão identificados com a forma de pagamento
+configurado como Vale no LBCGAS para emissão do cupom.
+
+
+
+
+               5.1.3.2.​    Desconto do posto
+​       Pagamentos que tenham sido realizados no aplicativo, com aplicação do
+Desconto do posto, podem apresentar necessidade de pequenos ajustes
+automáticos no volume do abastecimento para fechar o valor efetivamente
+pago pelo cliente.
+
+NOTA:     Desconto   do    posto   é   o   desconto   configurado   pelo   próprio
+estabelecimento no portal do aplicativo.
+O desconto será exibido no cupom se ativada a configuração de “Imprimir o
+valor do desconto no cupom fiscal para clientes que possuírem tabela de
+preço especial previamente definida” no LBCGAS, em Utilitários >
+Configurações > Módulo PDV > Módulo PDV/DFe. Este desconto também
+poderá ser identificado também no fechamento do caixa no LBCGAS, na aba
+Descontos e acréscimos, com a descrição Premmia MeuPosto.
+
+      5.2.​   Pontuação através das vendas no LBCPDV
+       A partir da versão 49.84 do LBCPDV, não será mais realizado o
+acúmulo de pontos a partir do CPF informado na na tela de identificação
+do consumidor (F10). Para realizar a pontuação para pagamentos realizados
+no PDV, diretamente com o frentista (fora do aplicativo), é necessário iniciar a
+venda (1), clicar no ícone Premmia (2), informar o CPF do cliente (3) e
+registrá-lo (F4).
+
+
+
+
+ATENÇÃO! Mesmo que o CPF do consumidor seja informado na identificação
+do cliente (F10), é necessário utilizar o ícone do Premmia para registrar o
+CPF na integração, através do botão F4 - Registrar, caso seja solicitado o
+Acúmulo de pontos.
+ 6.​   ENVIO DE CUPONS EMITIDOS
+       O envio de cupons emitidos (SellOut) é o processo pelo qual o PDV,
+através da integração LBC Premmia, realiza o envio das vendas realizadas no
+LBCPDV, independente do pagamento ter sido realizado pelo app. Este
+processo é automatizado e ocorre logo após a emissão dos cupons. Sua
+ativação pode ser verificada através do Servidor de Módulos.
+
+
+
+
+ 7.​   LOG
+
+       Para análise de transações e comunicações entre o PDV e API, é
+possível   utilizar   o    LOG   BR_PREMMIA_Exceptions         MM-AAAA.LOG,
+localizado no disco local (…\LBC\PDV).
+       Para validar o envio das vendas (Sellout) para a BR Premmia realize a
+criação do arquivo BRPREMMIA_LOG_DEBUG.ON na raiz do LBCPDV e
+realize a emissão de cupom. Em seguida acesse o diretório padrão onde são
+gravados   os    logs     do sistema e verifique se foi criado o arquivo
+BR_PREMMIA_CuponsSellOut MM-AAAA.LOG (o log será atualizado de 5
+em 5 minutos). Ao abrir o arquivo será possível perceber informações como
+data de envio, número do cupom, data e hora, valor, combustível, quantidade,
+forma de pagamento e etc.
+
+ATENÇÃO:          Não        é    recomendado       manter       o   arquivo
+BRPREMMIA_LOG_DEBUG.ON ativado nos estabelecimentos se não houver
+situações para serem analisadas. Este arquivo ativa a gravação das
+informações de todas as vendas realizadas e, por isso, logo ocupará grande
+espaço em disco.
+ 8.​   ERROS CONHECIDOS
+       Abaixo são descritas algumas situações que foram identificadas durante
+a homologação e que podem gerar demandas de suporte.
+
+       8.1.​   Ativação da Integração não verificada no Servidor
+               de Módulos
+
+
+
+
+Conforme destacado na imagem, no Servidor de módulos deve ser exibido o
+status de ativação da integração, tanto para a exportação de cupons quanto
+para o recebimento dos abastecimentos.
+
+   ➔​ Deve existir o arquivo WC6169116 na pasta DATA do LBCPDV, sua
+       primeira linha deve estar como OP116_IntegracaoBR_Ativada=T.
+
+A ausência desse arquivo ou preenchimento da primeira linha diferente do que
+é informado acima indicam que a integração não está habilitada no LBCGAS
+ou que os dados ainda não foram sincronizados no LBCPDV.
+
+Poderá ser identificado também o arquivo WC6169116FPGDP, porém este se
+refere a configuração do DE-PARA das demais formas de pagamento, não
+sendo essencial para ativação da integração.
+   ➔​ Na     pasta   raiz   do   LBCAUTOMACAO         deve    existir   o   arquivo
+      BRPREMMIA.ON.
+
+A ausência do arquivo não habilitará o envio dos abastecimentos para a API da
+BR e, por consequência, não permitirá a realização dos pagamentos
+automatizados* no aplicativo Premmia.
+
+*Pagamentos automatizados são aqueles em que o cliente/frentista não precisa
+preencher os dados do abastecimento para realizar seu pagamento. O
+abastecimento    é   identificado   automaticamente    após     identificação   da
+bomba/bico no aplicativo.
+
+     8.2.​    Abastecimentos não são enviados para a API da BR
+
+   ➔​ No atalho do LBCAUTOMACAO deve existir o parâmetro /BRAPI.
+
+A ausência de configuração do parâmetro não ativará o envio dos
+abastecimentos do LBCAUTOMACAO para a API da BR, mesmo que o envio
+esteja habilitado no Servidor de módulos.
+
+É importante verificar se existe algum outro atalho configurado sem o
+parâmetro, no inicializar do Windows ou na pasta Iniciar da raiz do LBCPDV.
+
+     8.3.​    Pagamento não sincronizado no LBCPDV
+
+   ➔​ No servidor do LBCAUTOMACAO o horário deve estar atualizado.
+
+A exibição dos abastecimentos no aplicativo, assim como seus pagamentos,
+são verificados de acordo com sua data e hora de envio para a API da BR.
+
+Caso o horário do computador esteja incorreto, o abastecimento não será
+exibido no aplicativo para pagamento, podendo também não sincronizar os
+pagamentos dos abastecimentos na tela do PDV (destaque em azul), caso o
+pagamento ocorra.
+     ➔​ O Servidor de módulos deve estar em execução
+
+O Servidor de módulos é o responsável pela sincronização das informações de
+pagamentos realizados através do aplicativo. Caso o mesmo não esteja em
+execução ou apresente travamentos, o funcionamento da integração não
+ocorrerá conforme esperado.
+
+       8.4.​    Cadastro das Formas de pagamento
+
+     ➔​ Observar a configuração correta das formas de pagamento utilizadas
+        para integração.
+
+A forma de pagamento principal não deve estar configurada como Carteira
+Digital e também não deve estar com prazo de recebimento variável. A
+propósito, o prazo de recebimento variável não deve estar selecionado para
+nenhuma das formas de pagamento que serão configuradas no DE-PARA.
+
+O cadastro incorreto das formas de pagamento pode ocasionar erros na baixa
+do cupom no PDV, como gerar valor de troco inexistente ou preenchimento de
+forma de pagamento em branco.
+
+       8.5.​    Exceções
+
+     ➔​ No diretório padrão do sistema serão gravados logs de problemas que
+        podem ocorrer na utilização da integração.
+
+Os logs são identificados como BR_PREMMIA_Exceptions MM-AAAA, não
+necessitam de ativação, e devem ser interpretados caso a caso.
+Os    logs     gravados    para a Automação são referentes ao envio de
+abastecimentos para a API da BR e sobre a sincronização de abastecimentos
+pagos pelo aplicativo. Os logs gravados para o PDV são referentes ao envio
+das vendas para a BR.
+

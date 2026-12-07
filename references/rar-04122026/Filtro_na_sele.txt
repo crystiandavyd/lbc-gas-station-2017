@@ -1,0 +1,43 @@
+ LBCGAS – NOVO FILTRO PARA LOCALIZAÇÃO DE CUPONS
+             NA SAÍDA DE MERCADORIAS
+A partir da versão 9.71b Develop do LBCGAS, estará disponível a nova opção
+que permite ao usuário localizar documentos específicos, na listagem de
+cupons para saída de mercadoria, através da data de emissão, número ou
+valor.
+
+
+
+
+      Para acessar essa opção, a partir da tela de criação da saída de
+mercadorias, clique na opção CUPONS (disponível para saídas com CFOP
+5929/6929).
+      Em seguida, clique no botão AVANÇADO.
+
+
+
+
+      Informe o intervalo do período que deseja pesquisar, os demais filtros
+são opcionais. Clique em PROCESSAR para prosseguir.
+
+
+
+
+        Será apresentada a lista de cupons dentro do intervalo informado. A
+partir dessa tela podemos selecionar os cupons através das opções de
+desmarcar todos os itens da lista (Ctrl + D), marcar todos (Ctrl + T), selecionar
+apenas um documento (Barra de espaço), visualizar dados do cupom (ENTER)
+e utilizar a nova opção LOCALIZAR (Ctrl + F).
+   Com o botão Localizar, é possível buscar documentos através das
+seguintes informações:
+
+  •   Data de emissão - Utilizando essa informação o cursor será posicionado
+      no primeiro cupom da data solicitada, ou caso não seja localizado
+      nenhum documento com a data informada, será posicionado no registro
+      anterior a data solicitada)
+  •   Nº do cupom – Utilizando essa informação o cursor será posicionado
+      sobre o cupom com numero igual ao solicitado.
+  •   Valor R$ - Utilizando essa informação o cursor será posicionado sobre o
+      cupom com valor igual ao solicitado. Clicando novamente sobre o botão
+      localizar, será pesquisado o proximo cupom da lista com o mesmo valor
+      solicitado.
+

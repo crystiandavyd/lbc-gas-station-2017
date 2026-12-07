@@ -1,0 +1,48 @@
+             INTEGRAÇÃO IPIRANGA - PRÓ-FROTAS
+     A partir das versões 10.19o Develop do LBCGAS e 49.54 Develop do
+LBCPDV está disponível a integração com o Ipiranga Pró-Frotas.
+
+
+
+
+Para utilização, além de ter ativada a integração Ipiranga, é preciso ser
+cadastrada forma de pagamento com o TIPO “PRO FROTAS”.
+   ❖​LBCPDV
+       No PDV, no momento da baixa do cupom, deve ser utilizada a forma de
+pagamento configurada no LBCGAS. Utilizando-a o PDV irá apresentar a tela
+da integração, solicitando que sejam informados o “Numero do pedido” e o
+“Código do abastecimento” fornecidos pelo cliente.
+
+
+
+
+Ao final do processo será realizada a emissão do cupom e a impressão do
+comprovante da transação.
+OBS! Para a venda do Arla, junto do Diesel, será permitido a inclusão do Arla
+pelo PDV, mesmo este não sendo apresentado para seleção no aplicativo
+Pró-frotas.
+
+      ❖​LBCPOS
+​     No POS, após ter sido selecionado o abastecimento, no momento de
+informar a modalidade de pagamento, selecione a opção “Pró-frotas” e em
+seguida informe, no mesmo campo, o “Numero do pedido” e o “Código do
+abastecimento” fornecidos pelo consumidor.
+
+OBS! O Número do pedido e o Código do abastecimento devem ser informados
+juntos, no mesmo campo. Por exemplo:
+    ●​ Pedido 17214797 e Abastecimento 285314 - Informar 17214797285314
+
+
+
+
+Após o pagamento será impresso o slip do pagamento e a operação será
+finalizada. O abastecimento ficará destacado no PDV para emissão do cupom.
+
+OBS! É recomendada a utilização da baixa automática dos abastecimentos
+pagos no LBCPOS, para que o cupom seja impresso pelo POS logo que for
+emitido no PDV.1
+
+
+1
+    Versão do documento: DEZ/2025
+

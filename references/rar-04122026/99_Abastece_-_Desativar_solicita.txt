@@ -1,0 +1,16 @@
+   LBCPDV - 99 ABASTECE - DESATIVAR SOLICITAÇÃO DO
+                 CÓDIGO DE DESCONTO
+      A partir da versão 47.93 Develop do LBCPDV foi implementada a
+possibilidade de desativar a solicitação do código da 99 Abastece em PDVs
+específicos.
+
+O objetivo é suprimir a exibição da tela de solicitação nos terminais da loja,
+uma vez que não realizam a venda de abastecimentos e, portanto, não estão
+aptos para aplicação dos descontos da integração em suas vendas.
+
+
+
+
+Para ativação deste recurso é preciso criar o arquivo 99ABASTECE.NOME
+MAQUINA.OFF na raiz do PDV e reiniciar o sistema.
+

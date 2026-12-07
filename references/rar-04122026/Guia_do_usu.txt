@@ -1,0 +1,125 @@
+             FOOD SERVICE: AUTOATENDIMENTO LBC
+     A partir das versões 10.27 Develop do LBCGAS e 49.56 Develop do
+LBCPDV, está disponível o Autoatendimento da LBC.
+
+Este recurso possibilita a utilização de terminais totem de autoatendimento
+para realização do pagamento pelo consumidor e sua liberação automática nas
+catracas, dispensando a necessidade do mesmo precisar se dirigir aos caixas
+do estabelecimento para pagamento e liberação.
+
+
+
+
+Com o módulo devidamente configurado e pronto para uso, após iniciar o
+aplicativo LBC no terminal, siga os passos abaixo para utilização.
+
+ 1.​   POS
+O terminal de autoatendimento possui um POS (maquininha de cartão)
+conectado para a realização dos pagamentos com cartões de crédito/débito.
+No POS, execute o aplicativo LBCPOS e realize login informando o código de
+usuário (com 3 dígitos) junto da senha do mesmo, por exemplo:
+   ●​ Código do usuário 2, senha 1234 > informar 0021234;
+   ●​ Código do usuário 321, senha 3333 > informar 3213333.
+
+Em seguida, acessar o menu Outras opções > Modo Totem > Iniciar Modo
+Totem. O POS deve exibir a tela abaixo.
+ 2.​    Terminal de autoatendimento
+      Após iniciar o aplicativo LBC no terminal de autoatendimento siga os
+passos abaixo para utilização.
+
+       2.1.​ Identificação da comanda lançada no PDV
+Após realização do consumo, o consumidor deve se dirigir ao terminal de
+Autoatendimento e aproximar a comanda no leitor do equipamento.
+
+
+
+
+OBS! Após realizar a leitura da comanda no terminal de autoatendimento, a
+mesma será bloqueada no PDV por 1 minuto.
+     2.2.​   Detalhes da comanda
+Em seguida, serão exibidos os dados da comanda para conferência e
+pagamento.
+
+
+
+
+Caso o consumidor queira fazer o pagamento de mais de uma comanda na
+mesma operação, poderá utilizar o botão “Adicionar comanda” para que os
+consumos sejam adicionados a comanda lida inicialmente.
+
+
+
+
+Após a leitura das comandas deve ser utilizado o botão “Prosseguir” para
+avançar.
+     2.3.​   CPF/CNPJ no cupom fiscal
+O consumidor poderá informar, se desejar, seu CPF/CNPJ para exibição no
+cupom fiscal.
+
+
+
+
+Informe o CPF/CNPJ e clique em “Confirmar” ou utilize o botão “Não desejo
+informar”.
+     2.4.​   Seleção da modalidade de pagamento
+Após informar o CPF/CNPJ, será apresentada a tela para seleção da
+modalidade de pagamento. Atualmente disponíveis as modalidades Débito,
+Crédito e PIX.
+
+
+
+
+No caso do pagamento ser realizado via PIX, o QR code será exibido na tela
+do terminal Totem para pagamento.
+     2.5.​   Pagamento
+Após ter sido selecionada a modalidade de pagamento, o terminal conectado
+ao Totem irá solicitar a realização do pagamento, para as operações de cartão
+de crédito/débito.
+
+
+
+
+O terminal deve imprimir o comprovante da transação e em seguida retornará
+ao status de “Aguardando comanda”, durante o qual ficará buscando por
+novas comandas para pagamento.
+     2.6.​   Cupom fiscal
+O cupom fiscal será emitido pelo PDV, logo que o pagamento seja concluído,
+permitindo que o consumidor possa imprimi-lo no próprio terminal de
+Autoatendimento ou realizar seu envio por e-mail.
+
+
+
+
+O usuário terá 15 segundos para escolher uma opção. Ao selecionar a opção
+“E-mail”, uma nova tela será apresentada para que o endereço seja informado.
+    3.​   PDV
+
+          3.1.​   Emissão automática do cupom
+No PDV configurado para emissão automática, dentro da tela de vendas, pode
+ser observado que as comandas pagas pelo autoatendimento serão exibidas
+destacadas em azul. Observa-se ainda a contagem para a emissão automática
+do cupom, que ocorrerá para todas as comandas recebidas pelo terminal.
+
+
+
+
+OBS! A partir do momento que a comanda esteja destacada em azul, a mesma
+já terá sido desbloqueada na catraca.
+
+          3.2.​   Relatório de vendas do autoatendimento
+Também no PDV, é possível gerar relatório específico das vendas realizadas
+pelo autoatendimento, em Relatórios > Vendas Totem. O relatório apresentará
+o número do cupom, sua data de emissão, a bandeira, a modalidade de
+pagamento e o valor das transações, conforme o modelo selecionado.
+
+Informe o período para pesquisar o caixa desejado, selecione o modelo
+(Sintético ou Analítico) e utilize o botão “(F4) Emitir relatório”.
+
+
+
+
+OBS! A opção para “Imprimir relatório em impressora ‘Não fiscal’” está
+disponível somente para o modelo Sintético.1
+1
+    Versão do documento: 2-DEZ/2025
+

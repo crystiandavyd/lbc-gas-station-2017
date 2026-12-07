@@ -1,0 +1,22 @@
+    LBCGAS: ENVIO DO DANFE DA NFCE (MOD 65) NO EMAIL DE
+                      FATURAMENTO
+      A partir da versão 10.35b Develop do LBCGAS, está disponivel a
+possibilidade de enviar o DANFE do cupom de NFCe no e-mail de faturamento.
+
+Para ativar envio do documento, no cadastro do Cliente > aba 7.Contatos,
+selecione o contato desejado e marque a opção de “Nota fiscal do
+consumidor eletrônica - DANFE”.
+
+
+
+
+Com a opção habilitada, o e-mail enviado - tanto pela tela de Faturamento
+quanto pela tela de Emissão de Notas - apresentará um arquivo compactado
+com as DANFEs correspondentes aos cupons de NFCe da fatura selecionada.1
+
+
+
+
+1
+    Versão do documento: ABR/2026
+

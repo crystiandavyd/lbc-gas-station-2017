@@ -1,0 +1,43 @@
+    SOLICITAR NOME E RG NO TERMO DE CONFISSÃO DE
+    DÍVIDAS E NO COMPROVANTE DE CONSUMO À PRAZO
+      A partir das versões 10.11e Develop do LBCGAS e 47.22 Develop do
+LBCPDV, está disponível a possibilidade de solicitar que seja informado o
+Nome e o RG no Termo de confissão de dívidas dos consumos à prazo, tanto
+no documento impresso no PDV, quanto no documento gerado no LBCGAS.
+
+   ●​ LBCGAS
+Para utilização no LBCGAS, em Utilitários > Configurações > Financeiro >
+Faturamento, habilite a configuração de “Alterar legenda do campo de aceite
+para “Nome legível e RG” no termo de confissão de dívida.”
+
+
+
+
+Após habilitada, ao acessar o menu Financeiro > Faturamento e selecionar a
+impressão do documento Termo de confissão de dívida, será possível
+visualizar a nova identificação do campo de assinatura do cliente.
+
+
+
+
+   ●​ LBCPDV
+Para utilização no LBCPDV, (no LBCGAS) em Utilitários > Configurações >
+Módulo PDV > Geral, habilite a configuração de “Alterar legenda do campo
+assinatura para “Nome legível e RG” na via adicional do vale cliente.”
+
+Neste mesmo menu, é possível habilitar também a configuração para “Habilitar
+impressão dos combustíveis na via adicional do vale cliente".
+Após habilitadas as configurações e sincronizados os dados no PDV, ao
+realizar a emissão de cupom com a forma de pagamento “999 - Vale
+Cliente”, será possível visualizar, na impressão do Comprovante do consumo
+à prazo, a descrição e a quantidade/volume do item vendido e a nova
+identificação do campo de assinatura do cliente.
+
+
+
+
+ATENÇÃO: No LBCPDV, é preciso que esteja ativada a configuração de
+“Imprimir comprovante não fiscal ao fim do cupom quando o cliente realizar
+pagamento com “Vale”, em Utilitários > Configuração > Módulo de vendas >
+Clientes cadastrados”.
+

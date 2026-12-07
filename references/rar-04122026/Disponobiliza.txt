@@ -1,0 +1,43 @@
+Disponibilização do LBCPOS na Google Play
+
+O que é o LBCPOS na Google Play?
+
+        O LBCPOS está agora disponível para download na Google Play,
+oferecendo uma solução completa para operação de pista com foco no uso do
+PIX LBC e outras formas de pagamento que não envolvam cartões ou carteiras
+digitais.
+
+       A aplicação é compatível com smartphones e tablets Android, permitindo
+mobilidade e agilidade no atendimento sem necessidade de equipamentos
+dedicados.
+
+Funcionalidades disponíveis
+
+       O aplicativo oferece todas as funcionalidades operacionais e de
+segurança do LBCPOS, com exceção do pagamento com cartões (crédito,
+débito) e carteiras digitais, e não realiza impressão.
+
+Principais recursos:
+
+   •   Integração total com o sistema do PDV
+   •   Identificação de clientes avulsos
+   •   Preset com PIX LBC
+   •   Identificação automática de bandeiras
+   •   Sistema antifraude
+   •   Fluxo inteligente na pista
+   •   Eliminação de erros de digitação
+
+Formas de pagamento aceitas
+
+   •   PIX LBC
+   •   Dinheiro
+   •   Vale-cliente
+
+Benefícios comerciais
+
+   •   Sem custo com aluguel de equipamento: pode ser utilizado em
+       dispositivos próprios
+   •   Mais autonomia para os frentistas: atendimento direto pelo celular ou
+       tablet
+   •   Agilidade no atendimento: ideal para pistas com grande fluxo
+

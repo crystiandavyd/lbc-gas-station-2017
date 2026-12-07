@@ -1,0 +1,74 @@
+LBCPDV: VENDA DE PRODUTOS - ALTERAÇÃO DO VALOR DA
+          VENDA NO FECHAMENTO DO CUPOM
+​     A partir das versões 10.55g1 Develop do LBCGAS e 53.55 Develop do
+LBCPDV, está disponivel a possibilidade de alteração manual do valor da
+venda de produtos, com aplicação de descontos ou acréscimos no fechamento
+do cupom. O objetivo é possibilitar ao operador alterar o valor final da venda
+conforme necessidade do estabelecimento.
+
+Exemplo de aplicação: Vendas via plataformas de delivery, em que o preço
+ofertado, normalmente, não condiz com os preços dos cadastros e exige ao
+operador calcular manualmente o preço dos itens para lançamento no cupom.
+
+      Para utilização desta funcionalidade, primeiro é preciso que o perfil do
+usuário seja habilitado para o lançamento condicional do acréscimo e/ou
+do desconto, em Cadastros > Usuários > Perfil de acesso > PDV Fiscal > Aba
+Permitir.
+
+
+
+
+Em seguida, exporte os dados e aguarde a sincronização das informações no
+PDV.
+
+​      No PDV, após lançamento dos itens, ao utilizar o F11, utilize o atalho
+CTRL+C no campo destinadado a informar a forma de pagamento, para que
+seja apresentada a tela para informar o novo valor da venda.
+
+1
+    O lançamento de acréscimos está disponivel desde a versão 10.51l do LBCGAS e 53.10 do LBCPDV.
+Identifique o operador autorizado a realizar a alteração do valor da venda e
+informe o Novo total R$ (Valor MENOR para desconto ou Valor MAIOR para
+acréscimo). Observe que o sistema exibirá o valor percentual do desconto/
+acréscimo que será aplicado à venda.
+
+
+
+
+Após registrar, o sistema informará o valor do desconto/acréscimo aplicado a
+venda e realizará o rateio nos itens do cupom, alterando seu preço unitário.
+
+
+
+
+OBS! Emitido o cupom, o desconto/acréscimo aplicado será destacado no
+cupom fiscal se habilitada a configuração de Imprimir o valor do desconto/
+acréscimo no cupom fiscal para clientes que possuírem tabela de preço
+especial no LBCGAS, em Utilitários > Configurações > Módulo PDV > Módulo
+PDV/DFe > Geral.
+
+        Após fechamento e importação do caixa para o LBCGAS, será possível
+identificar os cupons que tiveram seu preço de venda alterado através deste
+recurso. No fechamento de caixa, na aba Descontos e acréscimos, os
+lançamentos estarão identificados como Cesta de produtos - Valor final.
+
+
+
+
+Ainda no Fechamento de caixa, é possivel verificar o preço de tabela do
+produto (preço de venda cadastrado), o preço de venda utilizado no cupom e o
+valor do desconto/acréscimo aplicado.
+
+ATENÇÃO!
+  ●​ Este recurso não está disponivel para venda de combustíveis, venda de
+     Mix ou Kit de produtos;
+  ●​ O valor da venda não poderá ser alterado se já houver aplicação de
+     desconto/acréscimo em algum item do cupo.
+  ●​ Não há percentual máximo para o desconto/acréscimo.2
+
+
+
+
+2
+    Versão do documento: NOV/2026
+

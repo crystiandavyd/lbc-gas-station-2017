@@ -1,0 +1,17 @@
+   LBCGAS - FILTRAR FORMAS DE PAGAMENTO ATIVAS NO
+               RECEBIMENTO DE CARTÕES
+       A partir da versão 9.97o Develop do LBCGAS, está disponível o recurso
+para processar somente as formas de pagamento ativas ao realizar novo
+recebimento de cartões e na geração de relatórios através do menu Cartões de
+crédito.
+
+Acesse o menu Financeiro > Cartões de crédito > Novo recebimento ou utilize
+o atalho ALT+I (Impressora), para geração de relatórios a partir dos
+lançamentos da tela, e clique na descrição do filtro na parte superior da tela, do
+lado direito, para alterar a exibição das formas de pagamento:
+   ●​ Descrição “Ativos e Inativos” - são apresentadas todas as formas de
+       pagamento do cadastro.
+   ●​ Descrição “Somente Ativos” - são apresentadas as formas de
+       pagamento ativas, as formas de pagamento inativas deixam de ser
+       exibidas para processamento.
+

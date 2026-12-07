@@ -1,0 +1,259 @@
+  MANUAL INTERNO
+
+
+     GASWAY PAY
+INTEGRAÇÃO COM O PDV
+
+
+
+
+       VERSÃO: 1.0.0
+
+       Julho de 2022
+                                                           SUMÁRIO
+
+
+1.      INTRODUÇÃO .................................................................................................................... 4
+     1.1 Objetivo .............................................................................................................. 4
+2.      PRÉ-REQUISITOS ................................................................................................................... 4
+3.      IMPLANTAÇÃO ...................................................................................................................... 5
+     3.1       Cadastros dos Postos liberação do GasWay Pay ...................................... 5
+     3.2       Atualizar versão do LBCGAS ....................................................................... 5
+     3.3       Atualizar versão do LBCPDV ....................................................................... 5
+     3.4       Atualizar versão da Automação................................................................... 5
+        3.4.1         Pacote LBC AutConnector: ................................................................................... 6
+4.      CONFIGURAÇÕES .................................................................................................................. 6
+     4.1       Cadastrar forma de pagamento ................................................................... 6
+     4.2       Configuração técnica arquivo “config_gasway.json”................................ 7
+     4.3       Exporte os dados.......................................................................................... 7
+5.      PROCESSO DE UTILIZAÇÃO ................................................................................................... 8
+     5.1       LBCPDV: Baixa de abastecimento .............................................................. 8
+     5.2       LBCGAS: Configurar emissão automática ................................................. 9
+     5.3       LBCGAS: Fechamento de caixa .................................................................. 9
+     5.4       LBCGAS: Movimentação Bancária ............................................................ 11
+Controle de versão
+
+  Versão     Responsável   Data atualização               Alterações
+   1.0.0     Bruna Alves     26/07/2022       Criação do documento
+                               1. INTRODUÇÃO
+
+       Este documento descreve os procedimentos necessários para instalar,
+configurar e utilizar o aplicativo GasWay Pay integrado ao LBCPDV.
+
+       1.1 Objetivo
+
+      GasWay Pay é um aplicativo desenvolvido exclusivamente pela LBC
+Sistemas, que oferece aos estabelecimentos um jeito inteligente e simples, de
+receber PIX de forma rápida e segura.
+
+       O objetivo desta integração é permitir aos nossos clientes, facilidade e
+comodidade na baixa dos abastecimentos recebidos no GasWay Pay,
+vinculando as informações do recebimento diretamente no PDV.
+
+      Assim o cliente terá uma praticidade maior na conferência dos caixas, e
+na baixa automática destes recebimentos no gerencial.
+
+                             2. PRÉ-REQUISITOS
+   Para realizar esta integração, é preciso que o estabelecimento contenha e
+atenda os seguintes requisitos.
+
+   •   O estabelecimento deverá estar cadastrado junto ao GasWay Pay;
+          o Link: https://gasway.com.br/
+
+   •   Liberação do GasWayPay junto a LBC Sistemas;
+
+          o O usuário deverá fazer o download do aplicativo nas plataformas
+            Android ou IOS. Ao efetuar login no aplicativo ele deverá estar
+            disponível para realizar recebimentos dos combustíveis.
+
+          o Informações técnicas:
+
+                ▪     O estabelecimento deverá possuir o GasWay Pay,
+                      instalado, ativo e habilitado.
+                ▪     Versão do LBCGAS superior à v.9.71l Develop;
+                ▪     Versão do LBCPDV superior à v.41.44 Develop;
+                ▪     Versão do LBCAutomação superior à v.35.64;
+                ▪     Arquivo “config_gasway.json” dentro da pasta raiz do
+                      LBCAutomação;
+                ▪     LBC AutConnector atualizado e em execução;
+                ▪     Windows 64 bits.
+                              3. IMPLANTAÇÃO
+
+  Para concluir o processo de implantação desta integração o usuário (técnico
+LBC) deverá seguir os seguintes passos:
+
+      3.1 Cadastros dos Postos liberação do GasWay Pay
+
+              Após o cliente aderir o cadastro junto ao GasWay Pay no link:
+      https://gasway.com.br/, o nosso setor comercial deverá liberar o cadastro
+      da rede de postos do cliente.
+
+            Após a liberação do GasWay Pay, o estabelecimento estará
+      disponível para recebimentos via PIX direto pelo aplicativo.
+
+      3.2 Atualizar versão do LBCGAS
+
+             O técnico LBC, responsável pela implantação do módulo junto ao
+      cliente, deverá efetuar a atualização de versão do módulo LBCGAS de
+      todos os postos cadastrados.
+
+                ▪   Verifique se o cliente possui o módulo POS LBC WIFI
+                    (5911), vinculado a sua licença e se o módulo está habilitado
+                    nas configurações. (Se não estiver solicite a liberação do
+                    módulo e atualize a licença).
+
+
+
+
+      3.3 Atualizar versão do LBCPDV
+
+             O técnico LBC, responsável pela implantação do módulo junto ao
+      cliente, deverá efetuar a atualização de versão do módulo LBCPDV de
+      todos os postos cadastrados.
+
+      3.4 Atualizar versão da Automação
+
+             O técnico LBC, responsável pela implantação do módulo junto ao
+      cliente, deverá efetuar a atualização de versão do módulo LBCAutomação
+      de todos os postos cadastrados.
+         3.4.1 Pacote LBC AutConnector:
+
+                O técnico LBC deverá baixar o pacote LBC AutConnector que
+                deverá conter também o arquivo config_gasway.json”,
+                extraia o executável dentro da pasta raiz do LBCAUTOMACAO.
+
+            3.4.1.1    Arquivo “config_gasway.json”:
+
+                       O técnico LBC deverá verificar se o arquivo está dentro
+                       da pasta raiz do LBCAUTOMACAO. Caso o arquivo não
+                       esteja na pasta o mesmo deverá ser criado.
+
+      ATENÇÃO: Ao executar o LBCAutomacao.exe verifique se o LBC
+      AutConnector foi executado, ele será responsável por sincronizar os
+      dados entre o aplicativo GasWay Pay e o sistema LBC automação e PDV.
+
+                ▪   Certifique se o executável do AutConnector está atualizado.
+
+
+
+                           4. CONFIGURAÇÕES
+   Para que o sistema faça a integração dos recebimentos, é muito importante
+que as devidas configurações abaixo sejam realizadas.
+
+      4.1 Cadastrar forma de pagamento
+
+         O usuário deverá cadastrar as formas de pagamento para baixa dos
+      recebimentos efetuados no GasWay Pay no PDV. O cadastro da forma de
+      pagamento deverá seguir os seguintes padrões:
+
+         o Exp. PDV = Sim;
+         o Situação = Ativo;
+         o Despesa PADRÃO para as taxa administrativas = Vincule uma
+            despesa; (Cadastratre uma despesa a ser vinculada ao cadastro.)
+         o Tipo = Carteira digital;
+         o Tx/Trans.R$ = Informe o valor da taxa por transação.
+
+      Observação: Caso o estabelecimento queira ter o controle dos
+      recebimentos via PIX avulso separadamente, sugira a ele o cadastro de
+      duas formas de pagamento.
+    4.2 Configuração técnica arquivo “config_gasway.json”
+
+       O técnico LBC deverá verificar o código INDEXFIELD da forma de
+    pagamento cadastrada no LBCGAS.
+
+•   Abrir o arquivo “config_gasway.json” que deverá estar na pasta raiz da
+    AUTOMACAO, informe o código da forma de pagamento no arquivo
+    conforme a imagem abaixo.
+
+       o Salve o arquivo e execute o sistema de automação novamente.
+
+
+
+
+    4.3 Exporte os dados
+
+       Exporte os dados para o PDV, atualize os dados, feche o sistema PDV
+    e Automação e execute novamente.
+                     5. PROCESSO DE UTILIZAÇÃO
+
+   Ao realizar o recebimento de um ou mais abastecimentos no aplicativo
+GasWay Pay, eles serão identificados como pagos na tela do LBCPDV
+automaticamente.
+
+
+
+
+   •   Venda com desconto:
+
+          o Caso o abastecimento receba desconto no GasWay Pay, após o
+            seu recebimento, ele será identificado como pago na tela do PDV
+            e o seu valor será ajustado de acordo com o valor recebido.
+
+
+       5.1 LBCPDV: Baixa de abastecimento
+
+          Após a identificação basta o usuário selecionar o abastecimento e
+          teclar “ENTER” para emissão do cupom.
+
+                ▪   Neste momento o sistema fára a emissão automatica,
+                    registrando a baixa do cupom com a forma de pagamento
+                    cadastrada e definida no sistema.
+5.2 LBCGAS: Configurar emissão automática
+
+     Para facilitar a operação do usuário no PDV, faça a configuração
+de emissão automática no LBCGAS. Disponível em Configurações >
+Módulo PDV > Emissão automática.
+
+         ▪   Habilite a emissão automática;
+         ▪   Defina o numero máximo de abastecimentos por cupom;
+         ▪   Limite o intervalo entre emissões a 60 segundos.
+         ▪   Informe o nome da máquina que fará a emissão automática.
+
+
+
+
+5.3 LBCGAS: Fechamento de caixa
+
+   Ao finalizar o caixa no PDV e importá-lo no LBCGás as informações
+de recebimentos estarão lançadas no fechamento de caixa.
+   o Para visualizar as transações de maneira detalhada, o usuário
+     deverá selecionar o caixa desejado e clicar na opção cartões.
+      ATENÇÃO: Ao realizar a conferência das transações realizadas via
+      GasWay Pay, o usuário deverá se atentar ao lançamento das transações
+      do lote, pois as tarifas deste meio de pagamento são cobradas por
+      transação.
+         o Caso o usuário precise intervir nos lançamentos importados
+           pelo caixa, os ajustes deverão ser aplicados apenas sobre as
+           transações desejadas.
+
+LBCGAS: Crédito automático ao bloquear o caixa
+         Pensando em praticidade e agilidade, faça a configuração para ao
+      BLOQUEAR um fechamento de caixa, efetuar AUTOMATICAMENTE o
+      crédito em conta para esta forma de pagamento.
+         Disponível em Utilitários > Configurações > Financeiro > Geral >
+      Marque a opção “Definir o crédito em conta automático, pata a(s) forma(s)
+      de pagamento(s) selecionadas abaixo:” > Em seguida marque a forma de
+      pagamento cadastrada como PIX GasWay. > Salve a configuração.
+
+
+         Atenção: Para o funcionamento, é imprescindível que o campo
+      “Despesa para taxa administrativa”, esteja configurado no cadastro da
+      forma de pagamento.
+5.4 LBCGAS: Movimentação Bancária
+
+   Após conferência das transações no “Fechamento de caixa” efetue o
+“Bloqueio”, e o sistema aplicará automaticamente a baixa das transações
+PIX relacionadas ao turno.
+
+
+
+
+   Na movimentação bancária será possível visualizar o crédito dos
+recebimentos e o débito da despesa referente a taxa administrativa,
+   o A baixa será aplicada em lote na conta bancária vinculada a forma
+     de pagamento PIX Gasway.
+      Caso o seja necessário aplicar o ESTORNO da baixa automática,
+o usuário deverá realizar esta operação no menu de Financeiro > Cartões
+de crédito > Histórico de recebimentos já efetivados.
+         ▪   Selecione o lote desejado e clique na opção “Estornar”.
+

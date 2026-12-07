@@ -1,0 +1,22 @@
+         BIOMETRIA: LEITOR BIOMÉTRICO SECUGEN HU20-A
+       A partir da versão 49.59 Develop do LBCPDV está disponível a
+integração com o leitor biométrico SecuGen HU20-A, para a coleta de
+impressão digital e identificação do consumidor a partir da sua biometria.
+
+
+
+
+Para sua utilização, no PDV, acesse o menu Utilitários > Configurações >
+Configurações gerais > Biometria > Modelo do leitor biométrico conectado à
+máquina e selecione a opção HU20-A.
+
+
+
+
+Todo o processo de coleta, identificação do consumidor e aprovação das
+novas biometrias coletadas, continuam sendo executados sem alterações.1
+
+
+1
+    Versão do documento: JAN/2026
+

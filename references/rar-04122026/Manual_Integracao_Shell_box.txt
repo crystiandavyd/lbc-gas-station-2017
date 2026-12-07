@@ -1,0 +1,133 @@
+       MANUAL
+
+
+INTEGRAÇÃO SHELL BOX
+
+
+
+
+        VERSÃO: 1.0.2
+
+        Março de 2024
+                            SUMÁRIO
+
+
+
+1. INTRODUÇÃO
+2. PRÉ-REQUISITOS
+3. CONFIGURAÇÃO
+4. PROCESSO DE UTILIZAÇÃO
+            Controle de versão
+Versão   Responsável   Data atualização   Alterações
+1.0.0    Yam Santana   06/04/2023         Criação do documento
+1.0.1    Yam Santana   08/02/2024         Adição do arquivo “HUB_PAG.ON”
+1.0.2    Yam Santana   04/03/2024         Orientação para cadastro do PDV na API.
+                                1. Introdução
+        Este documento descreve os procedimentos necessários para configurar
+e utilizar a integração com a Shell box.
+
+      O Shell Box é um app disponível para usuários dos sistemas operacionais
+Android e iOS, que possibilita a realização de pagamentos de compras e
+abastecimentos diretamente pelo smartphone. Com essa solução, os clientes
+têm um atendimento mais ágil e a espera nas filas dos caixas é reduzida.
+
+      A integração Shell Box com a LBC Sistemas LTDA, é possível identificar
+e registrar os pagamentos realizados pelo app, além de baixá-los
+automaticamente utilizando as formas de pagamento previamente configuradas.
+Adicionalmente, o número de autorização é armazenado para eventuais
+reconciliações de pagamentos no futuro.
+
+
+
+                              2. Pré-requisitos
+      Para realizar esse processo é preciso que o estabelecimento contenha os
+seguintes requisitos.
+
+         ● Versão do LBCGAS superior a v.9.75m Develop;
+
+         ● Inserir o arquivo “HUB_PAG.ON” na raiz do LBCGAS.
+
+         ● Inserir o arquivo “HUB_PAG.ON” na raiz do LBCPDV (Esse arquivo
+           deverá estar no servidor do PDV e na estância que realizará a
+           operação.).
+
+         ● Token da loja que é disponibilizado pela Shell; (Cada PDV que for
+           realizar a venda pela Shell box deverá receber um token.)
+
+         ● Encaminhar para o Fernando o "Token" e o "Nome da máquina"
+           que irá realizar o processo de vendas da Shell box, a fim de realizar
+           o cadastramento na API. Se a loja tiver mais de um PDV para a
+           venda com Shell box, é necessário encaminhar todos os tokens e
+           nomes de máquina para o cadastro na API.
+                              3. Configuração
+      Para começar a utilizar a integração é necessário que seja criado uma
+forma de pagamento com o tipo “CARTEIRA DIGITAL” para realizar o processo.
+Essa forma de pagamento será responsável por iniciar o pagamento com a
+Shellbox no LBC PDV.
+
+     A criação da forma de pagamento é feita na aba Cadastros > Formas de
+pagamento.
+
+
+
+
+       IMPORTANTE: Para que essa forma de pagamento inicie o processo junto a
+Shellbox o “Tipo de comunicação” NÃO pode ser P.O.S ou TEF Dedicado.
+      Também é necessário que seja configurado uma forma de pagamento que
+será responsável de identificar o desconto quando aplicado pela Shellbox.
+Abaixo segue um modelo de como deve ser essa forma de pagamento.
+
+
+
+
+       IMPORTANTE: Essa forma de pagamento pode ser criada com o nome que o
+usuário deseja, o objetivo da mesma e apenas para identificação quando houver desconto.
+       Após a criação da forma de pagamento para identificação dos descontos,
+vamos realizar a configuração que é feita na aba Utilitários > Configurações >
+Integrações > Pagamentos digitais.
+
+
+
+
+        IMPORTANTE: Essa forma de pagamento é diferente da que criamos
+anteriormente, ela servirá apenas para a identificação do desconto aplicado pela Shellbox.
+                         4. Processo de utilização.
+       Para iniciar o processo, dentro da tela de vendas do LBC PDV o frentista
+deverá selecionar os produtos comprados pelo cliente e apertar a tecla F11 para
+ir para o pagamento. Nessa tela o frentista deverá informar a forma de
+pagamento que criamos com o tipo “CARTEIRA DIGITAL” para que seja feita a
+comunicação com a Shellbox.
+
+
+
+
+      Após isso o cliente deverá realizar o pagamento através do app.
+
+      O pagamento pelo Aplicativo SHELL BOX tem a possibilidade de ser feita
+com cartão de crédito/Débito ou Dinheiro.
+
+      Para os pagamentos com cartões o cliente precisa ter o cadastro dos
+cartões realizados no APP.
+No App pressione o campo "Digite para pagar".
+1 - Selecionar o tipo do pagamento (Cartão Crédito, Débito ou Dinheiro).
+
+2 - Digite o Cód. que fica destacado no PDV.
+
+
+
+
+Após informar o Código aguarde registrar o produto e finalizar a compra.
+       Quando o meio de pegamento for Dinheiro, será exibida uma mensagem
+na tela do LBC PDV informando o valor que o frentista deverá receber.
+       Após o frentista confirmar o recebimento será emitido o cupom fiscal
+destacando o valor que foi recebido em dinheiro e o valor do desconto que foi
+aplicado.
+
+
+
+
+       Obs.: Caso o pagamento seja feito via cartão de crédito/débito, não
+aparecerá valor de desconto no cupom fiscal, será possível visualizar essa
+informação no LBC GAS ao realizar a conciliação de cartões, onde terá uma
+parte do pagamento realizado pela cliente e outra pela Shelbox.
+

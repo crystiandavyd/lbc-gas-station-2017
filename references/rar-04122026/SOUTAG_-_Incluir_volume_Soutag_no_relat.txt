@@ -1,0 +1,28 @@
+        SOUTAG - INCLUIR VOLUME SOUTAG NO RELATÓRIO
+                        RESUMO DO DIA
+​     A partir da versão 10.27g do LBCGAS está disponível a visualização de
+dados SOUTAG no relatório de Resumo do dia.
+
+
+
+
+Ao marcar a opção de “Destacar volume SOUTAG” o relatório apresentará as
+seguintes informações:
+   ●​ o volume vendido dos abastecimentos de origem SOUTAG;
+   ●​ o percentual do volume SOUTAG em relação ao volume vendido por
+      combustível;
+   ●​ o valor total dos descontos concedidos pela integração.
+
+
+
+
+​
+OBS! O volume SOUTAG apresentado no relatório é obtido a partir da mesma
+origem utilizada para os relatórios de Abastecimentos via SOUTAG.1
+
+
+
+
+1
+    Versão do documento: DEZ/2025.
+

@@ -1,0 +1,18 @@
+LBCGAS: Opção de selecionar Grupos, Sub-grupos e Famílias
+no filtro das definições da tabela de PREÇO ESPECIAL do tipo
+PRODUTO
+A partir da versão 9.73s Develop do LBCGAS está disponível a opção de
+selecionar Grupos, Sub-grupos e Famílias no filtro das definições da tabela de
+PREÇO ESPECIAL do tipo PRODUTO.
+
+O objetivo dessa opção é otimizar a rotina da criação de uma tabela de preço
+especial, podendo realizar a buscar dos produtos em um filtro avançado.
+
+Disponível em Cadastros > Preços especiais > Definições(f12) > Tipo:
+PRODUTO > Filtrar por grupo, sub-grupo, família.
+Também está disponível a função de Salvar e Abrir uma Seleção. Com essa
+opção é possível salvar o modelo de seleção de um determinado filtro e aplicar
+em uma outra tabela de preço especial, sendo possível salvar esse modelo
+para ser usado apenas pelo usuário que criou ou salvar o modelo público onde
+será permitido a utilização por outros usuários.
+

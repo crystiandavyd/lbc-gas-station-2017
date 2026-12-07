@@ -1,0 +1,21 @@
+LBCGGAS – CORREÇÃO NA EXIBIÇÃO DE TÍTULOS DA
+CENTRAL DE PAGAMENTOS RELACIONADOS A NF DE
+ENTRADA COM DESPESAS PROVISIONADAS
+
+
+       A partir da versão 9.85u do LBCGGAS, foi realizar uma correção na
+exibição de títulos relacionados a notas fiscais de entrada que possuem
+despesas provisionadas.
+
+        Para utilizar o recurso, é necessário ativar a opção disponível em
+Utilitários > Configurações > Financeiro > Contas a pagar.
+
+
+
+
+      A partir da ativação, o campo data de vencimento será exibido no
+lançamento de despesas relacionadas a nota fiscal de entrada.
+      Com a correção realizada, a Central de pagamentos irá exibir os títulos
+conforme constam no contas a pagar, respeitando a data de vencimento
+informada na despesa vinculada a nota de entrada.
+

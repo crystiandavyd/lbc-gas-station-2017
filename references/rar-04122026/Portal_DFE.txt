@@ -1,0 +1,263 @@
+PORTAL DF-e CLOUD
+
+
+
+
+       Versão 1.0.0
+Sumário
+1.     O que é o Portal DF-e? .................................................................................................... 4
+2.     Como acessar o portal .................................................................................................... 4
+3.     Estrutura de navegação.................................................................................................. 5
+4.     Painel ................................................................................................................................... 6
+5.     Notas .................................................................................................................................... 7
+     5.1      Relatório — Extrato de Notas................................................................................ 9
+6.     Exportar Notas ................................................................................................................ 10
+     6.1      Ações disponíveis na listagem ........................................................................... 11
+     6.2      Solicitar nova exportação .................................................................................... 12
+7.     Usuários e perfis de acesso ........................................................................................ 13
+8. Perguntas frequentes ....................................................................................................... 14
+Controle de versão
+
+Versão   Responsável   Data         Atualizações
+
+1.0.0    Yam Santana   26/03/2026   Criação do documento.
+   1. O que é o Portal DF-e?
+
+       O Portal DF-e Online é uma plataforma web da LBC destinada ao
+armazenamento e gerenciamento centralizado dos arquivos XML de
+documentos fiscais eletrônicos emitidos pelo PDV. A plataforma suporta os
+modelos NFe (Nota Fiscal Eletrônica) e NFCe (Nota Fiscal de Consumidor
+Eletrônica).
+       Toda nota fiscal emitida pelo caixa é automaticamente armazenada no
+portal, permitindo ao usuário consultar, visualizar, baixar e exportar os
+documentos de forma organizada, segura e acessível por qualquer navegador,
+sem necessidade de intervenção da LBC.
+
+
+
+   2. Como acessar o portal
+
+      Para acessar o Portal DF-e, abra qualquer navegador e acesse o
+endereço:
+                      https://portaldfe.lbc.app.br/login
+
+
+      Login e senha: utilize o mesmo e-mail e senha já cadastrados no Portal
+LBC (https://portal.lbc.app.br). Não é necessário criar uma nova conta.
+       Observação: Clientes que ainda não utilizam a nuvem LBC precisam
+criar um cadastro em https://portal.lbc.app.br antes de acessar o Portal DF-e.
+Após o cadastro, o acesso ao portal é imediato.
+
+      Licença necessária: para utilizar o Portal DF-e, o estabelecimento deve
+possuir a licença 5915 — LICENCA DF-E ONLINE — LBC ativa. Em caso de
+dúvidas, entre em contato com o seu representante comercial da LBC.
+   3. Estrutura de navegação
+
+       Ao acessar o portal, o menu de navegação é exibido na lateral esquerda
+da tela, contendo quatro seções principais:
+
+
+
+                                      •   Painel: Exibe o resumo de notas
+                                          emitidas por período e por empresa.
+
+                                      •   Notas: Lista todas as notas fiscais
+                                          com filtros e ações individuais.
+
+                                      •   Exportar   Notas:    Permite  a
+                                          exportação    manual     e    o
+                                          agendamento    automático    de
+                                          exportações em lote de arquivos
+                                          XML.
+
+                                      •   Usuários:        Gerencia        os
+                                          colaboradores e perfis de acesso ao
+                                          portal.
+   4. Painel
+
+       O Painel é a tela inicial do portal e apresenta uma visão consolidada das
+notas fiscais emitidas no período selecionado. As informações são atualizadas
+conforme os filtros aplicados pelo usuário.
+Na parte superior da tela, o usuário pode:
+   •   Selecionar o período de consulta (data inicial e data final), respeitando o
+       limite de até 90 dias retroativos em relação à data atual.
+   •   Filtrar por empresa — útil para estabelecimentos com mais de uma filial
+       ou loja.
+A tela exibe três indicadores principais:
+   •   Total de NFCe emitidas no período, com percentual sobre o total geral.
+   •   Total de NFe emitidas no período, com percentual sobre o total geral.
+   •   Total geral de notas, somando todos os modelos.
+Abaixo dos indicadores, é apresentado um gráfico de pizza que demonstra a
+proporção entre os modelos de notas emitidos no período.
+   5. Notas
+
+       A tela de Notas apresenta a listagem completa dos documentos fiscais
+emitidos pelo estabelecimento. O acesso aos dados é feito por meio de filtros e
+campos de pesquisa disponíveis na parte superior da tela.
+
+
+
+Filtros disponíveis:
+   •   Período: seleção de data inicial e data final (mês atual).
+   •   Empresa: seleção da empresa emissora.
+   •   Modelo de documento: NFe, NFCe ou todos os modelos.
+   •   Campo de pesquisa: busca livre para localizar notas específicas.
+
+
+      A listagem exibe as seguintes informações para cada nota: data e hora de
+emissão, chave de acesso, CNPJ emissor, CPF/CNPJ do consumidor, nome do
+consumidor, modelo, número, natureza da operação, série e valor.
+Na coluna Ações, à direita de cada registro, estão disponíveis três operações:
+   1. Download do XML: realiza o download do arquivo XML daquela nota para
+      o dispositivo do usuário.
+   2. Visualização do PDF: exibe o DANFE da nota em formato PDF
+      diretamente no navegador.
+   3. Envio por e-mail: encaminha o arquivo XML para um endereço de e-mail
+      informado pelo usuário.
+   5.1 Relatório — Extrato de Notas
+
+
+       O botão RELATÓRIO, localizado no canto superior direito da tela, permite
+gerar um extrato das notas com base nos filtros ativos. Ao clicar no botão, é
+exibida uma janela com as seguintes opções:
+   •   Período: preenchido automaticamente conforme o filtro aplicado na tela.
+   •   Modelo de documento: seleção do tipo de nota a ser incluído no
+       relatório.
+   •   Tipo de relatório: Extrato de Notas — arquivo exportado no formato CSV.
+   6. Exportar Notas
+
+      A tela de Exportar Notas centraliza todo o gerenciamento de exportações
+de arquivos XML. Ao acessá-la, o usuário visualiza o histórico completo de
+exportações solicitadas, com as seguintes informações por registro:
+
+   •   Data/hora da solicitação: Data e hora em que a exportação foi solicitada
+   •   Período (De / Até): Intervalo de competência dos XMLs exportados
+
+   •   Status: Situação do processamento: Pendente ou Completo
+
+   •   Recorrência: Indica se a exportação é recorrente e o dia do mês
+       configurado para envio automático (ex.: Sim, dia 5)
+
+   •   E-mails de destino: Endereços de e-mail que receberão cópia do link
+       para download dos arquivos XMLs.
+   •   Gerado em: Data e hora em que o arquivo foi gerado e disponibilizado
+       para download
+
+   •   Quantidade de documentos: Total de XMLs incluídos no arquivo
+       exportado
+
+   •   Tamanho (MB): Tamanho do arquivo gerado
+
+   •   Ações: Opções disponíveis para o registro: download do arquivo ou
+       exclusão do agendamento
+   6.1 Ações disponíveis na listagem
+
+
+      Para cada exportação listada, o usuário dispõe de duas ações na coluna
+Ações:
+   •   Download: disponível para exportações com status Completo. Permite
+       baixar o arquivo com os XMLs diretamente da listagem, sem necessidade
+       de acessar o e-mail.
+   •   Excluir agendamento: remove o registro da exportação. Para
+       exportações recorrentes, a exclusão cancela também os envios
+       automáticos futuros.
+   6.2 Solicitar nova exportação
+
+
+       Para iniciar uma nova exportação, o usuário clica no botão
+EXPORTAÇÃO DE NOTAS, localizado no canto superior direito da tela. Uma
+janela de configuração é exibida com os seguintes campos:
+
+
+                                             •   Empresa: Seleção da empresa
+                                                 cujos XMLs serão exportados
+
+                                             •   Período: Data de início e fim do
+                                                 intervalo de exportação
+
+                                             •   E-mails em cópia: Endereços
+                                                 que receberão o link de
+                                                 download, permitindo múltiplos
+                                                 destinatários
+
+                                             •   Modelo de documento: Filtro
+                                                 por tipo de nota (NFCe, NFe, SAT
+                                                 ou todos)
+
+                                             •   Recorrente:     Define se   a
+                                                 exportação será automática
+                                                 mensalmente, com configuração
+                                                 do dia do envio
+
+
+
+      O tempo de processamento pode levar vários minutos, variando conforme
+a quantidade de documentos no período selecionado.
+
+       Observação: Quando configurada como recorrente, a exportação é
+executada automaticamente todo mês na data definida, sem necessidade de
+nova solicitação. O histórico de cada envio fica registrado na listagem e o arquivo
+pode ser baixado novamente a qualquer momento enquanto o registro não for
+excluído.
+   7. Usuários e perfis de acesso
+
+      A tela de Usuários permite ao administrador gerenciar quem tem acesso
+ao portal do estabelecimento, sem necessidade de intervenção da LBC. É
+possível conceder acesso a colaboradores da empresa ou à equipe de
+contabilidade.
+     A listagem exibe, para cada usuário cadastrado: e-mail, perfil de acesso,
+quem realizou a autorização e a data de autorização.
+Para convidar um novo usuário, o administrador clica em ADICIONAR
+USUÁRIO. A janela exibida solicita as seguintes informações:
+   •   E-mail do usuário a ser convidado.
+   •   Perfil de acesso: Administrador ou Contador.
+       o Administrador: Acesso completo ao portal, podendo consultar notas,
+         exportar XMLs e gerenciar usuários, incluindo adicionar ou remover
+         acessos sem necessidade de contato com a LBC
+       o Contador: Acesso restrito à consulta e download dos XMLs, sem
+         permissão para gerenciar usuários ou alterar configurações do portal
+   •   Opção de enviar notificação por e-mail ao usuário convidado.
+8. Perguntas frequentes
+O Portal DF-e substitui o armazenamento local dos XMLs?
+       Sim. O portal centraliza todos os XMLs emitidos pelo PDV em ambiente seguro
+na nuvem, eliminando a necessidade de manter arquivos dispersos em pastas locais ou
+servidores internos.
+
+Com qual frequência os XMLs ficam disponíveis no portal?
+      Os arquivos são enviados automaticamente a cada nota emitida pelo caixa. Não
+há necessidade de sincronização manual — o portal sempre reflete as notas emitidas
+em tempo real.
+
+Posso consultar notas de períodos anteriores?
+        Sim. O portal mantém o histórico completo das notas armazenadas. Basta
+ajustar o filtro de período na tela de Notas ou no Painel para acessar qualquer intervalo
+de datas.
+
+Existe limitação de período para Exportação dos XMLs?
+        Não há limitação de período para a exportação dos XMLs. No entanto, cada
+solicitação permite a exportação de, no máximo, 1 mês (até 31 dias de movimentação).
+
+Como faço para entregar os XMLs para a minha contabilidade?
+       Existem duas formas: (1) conceder acesso ao portal com o perfil Contador,
+permitindo que a contabilidade consulte e baixe os arquivos diretamente; ou (2)
+configurar uma exportação recorrente na tela de Exportar Notas, incluindo o e-mail da
+contabilidade no campo de cópia — o sistema enviará os XMLs automaticamente todo
+mês na data configurada.
+
+O download dos XMLs em lote é imediato?
+        Não, o download dos XMLs em lote não é imediato. Ao realizar a solicitação, o
+DFE inicia o processamento do lote conforme o período informado e o tempo de
+conclusão varia de acordo com o volume de notas. Assim que o processamento é
+finalizado, o usuário e os e-mails configurados para cópia recebem um link para
+download dos documentos.
+
+É possível dar acesso ao portal para mais de uma pessoa?
+        Sim. O administrador pode convidar quantos usuários forem necessários pela
+tela de Usuários, atribuindo a cada um o perfil adequado (Administrador ou Contador).
+O acesso pode ser revogado a qualquer momento.
+
+O que acontece se um funcionário com acesso sair da empresa?
+       O administrador pode remover o acesso desse usuário diretamente na tela de
+Usuários, sem necessidade de contato com a LBC. O acesso é cancelado
+imediatamente após a exclusão.
+

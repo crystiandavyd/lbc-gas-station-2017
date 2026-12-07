@@ -1,0 +1,203 @@
+          MANUAL INTERNO
+
+
+             GETNOTA
+RECOLHA AUTÔNOMA DAS NOTAS FISCAIS
+
+
+
+
+               v1.0.0
+SUMÁRIO
+
+1. INTRODUÇÃO.................................................................................................4
+2. OBJETIVO.......................................................................................................4
+3. PRÉ-REQUISITOS.......................................................................................... 4
+4. CONFIGURAÇÃO........................................................................................... 5
+5. RECOLHA DAS NOTAS................................................................................. 6
+    5.1. Consulta das transações...................................................................... 6
+       5.1.1. Consulta automática....................................................................... 6
+       5.1.2. Consulta manual............................................................................. 6
+    5.2. Emissão do cupom................................................................................8
+       5.2.1. Identificação do cliente e emissão da NF-e.................................... 8
+       5.2.2. Cadastro de cliente e emissão da NF-e..........................................8
+    5.3. Upload da NF-e...................................................................................... 9
+6. RELATÓRIO.................................................................................................. 10
+7. INFORMAÇÕES COMPLEMENTARES........................................................10
+8. LINKS ÚTEIS.................................................................................................10
+CONTROLE DE VERSÃO
+Versão   Responsável       Data                 Alterações
+
+ 1.0.0   Anderson José   17/01/2025 Criação do documento.
+1.​ INTRODUÇÃO
+​     A integração GetNota possibilita a utilização do serviço de Recolha
+Autônoma das notas fiscais para os clientes que tenham o serviço contratado
+junto à mesma e realizem o consumo no LBCPDV. Ao ativá-la, quando o
+pagamento dos abastecimentos for realizado via cartão combustível Ticket Log
+ou eFleet, será realizada a identificação automática do consumidor e o envio
+automatizado das notas fiscais (mod. 55) para a GetNota.
+
+Com a automatização do processo de identificação dos clientes e do envio da
+NF-e, para transações Ticket Log e eFleet que tenham sido recolhidas no PDV,
+não será necessário ao estabelecimento gerar os documentos de saída
+através do LBCGAS.
+
+2.​ OBJETIVO
+      Este documento apresenta orientações sobre o processo de preparação,
+configuração e utilização da integração GetNota.
+
+3.​ PRÉ-REQUISITOS
+​     Para a implantação da integração são necessárias informações prévias
+enviadas pela GetNota e configurações específicas no sistema LBC.
+
+      ●​ Estabelecimento:
+         ◦​ Solicitar à GetNota as credenciais da API de Recolha de notas;
+         ◦​ Garantir conexão de internet para que seja estabelecida
+             comunicação do LBCPDV com à API da GetNota;
+         ◦​ Informar à LBC a série de NF-e (mod.55) que deve ser utilizada
+             para   a   emissão   das   notas   fiscais   no   LBCPDV   (se   o
+             estabelecimento já emitir NF-e no LBCPDV esta ação não será
+             necessária);
+         ◦​ Solicitar à GetNota a atualização da Inscrição Estadual dos
+             clientes sempre que identificar alteração desta informação em
+             seus clientes.
+      ●​ LBC Sistemas
+         ◦​ Atualizar os módulos LBCPDV e LBCGAS para as versões 47.04
+             DEVELOP e 10.05p DEVELOP ou superiores, respectivamente;
+         ◦​ Habilitar e configurar o módulo LBCPDV – NF-e para possibilitar
+             ao estabelecimento a emissão de NF-e (mod. 55) pelo LBCPDV;
+         ◦​ Realizar a ativação e configuração do Server TCP para
+             possibilitar o cadastro de novos clientes a partir do LBCPDV.
+
+4.​ CONFIGURAÇÃO
+​     Ative a integração no LBCGAS, em Utilitários > Configurações >
+Integrações > GetNota. A integração Ticket Log não deve estar ativada.
+
+
+
+
+Habilite o checkbox para ativação da integração, informe o login, a senha e o
+código do estabelecimento fornecidos pela GetNota. Selecione o grupo padrão
+para os novos clientes (cadastrados a partir do PDV) e as formas de
+pagamento que deverão ser utilizadas no LBCPDV para utilização da
+integração de forma manual.
+Exporte os dados, sincronize as informações e reinicie os módulos do LBCPDV.
+5.​ RECOLHA DAS NOTAS
+​      Com as configurações realizadas o sistema passará a consultar as
+transações Ticket Log e eFleet e realizará o upload automático das notas
+emitidas como NF-e.
+
+    5.1.​ Consulta das transações
+​      Com a integração ativa o sistema irá verificar as transações registradas
+para validá-las na API e então prosseguir com a emissão do cupom. A consulta
+poderá ocorrer de duas formas diferentes:
+
+       5.1.1.​Consulta automática
+​      Quando a transação ocorrer em terminal TEF integrado ao LBCPDV, o
+processo de consulta da transação será feito de forma imperceptível ao
+usuário, através dos dados retornados pelo TEF.
+    ●​ As transações Ticket Log serão identificadas para consulta se o código
+       da bandeira do cartão utilizado for 124, 10125 ou 20126.
+    ●​ As transações eFleet serão identificadas para consulta se o Bin do
+       cartão utilizado for 608679.
+
+OBSERVAÇÃO: Caso a consulta não possa ser realizada ou apresente algum
+erro, a emissão do cupom prosseguirá sem a identificação do cliente ou recolha
+do documento.
+
+       5.1.2.​Consulta manual
+​      Quando a transação ocorrer em terminal AVULSO, não integrado ao
+LBCPDV, o processo de consulta da transação será acionado após a
+identificação da forma de pagamento que foi configurada no LBCGAS, de
+acordo com a transação realizada.
+Informe o Código da autorização e a data informados no comprovante e
+pressione ENTER para que o sistema possa validar os dados da transação
+junto à GetNota.
+
+ATENÇÃO: De acordo com os dados informados, a GetNota poderá retornar os
+dados do cliente para emissão da NFe:
+   ●​ Caso a transação tenha sido realizada para cliente que NÃO POSSUA
+      dados de identificação para emissão do cupom a venda será emitida
+      em documento de NFC-e (modelo 65), sem a identificação do
+      cliente, sendo necessária a emissão posterior da NF-e pelo LBCGAS;
+
+   ●​ Caso a transação tenha sido realizada para cliente que POSSUA dados
+      de identificação para emissão do cupom a venda será emitida em
+      documento de NF-e (modelo 55), neste caso não sendo necessária a
+      substituição do cupom no LBCGAS.
+
+   ●​ Caso alguma informação esteja incorreta a transação não será
+      localizada e não haverá identificação ou recolha do documento emitido.
+    5.2.​ Emissão do cupom
+​     Após validada a transação, tendo sido retornados os dados de
+identificação do cliente pela GetNota, o LBCPDV verificará (pelo CNPJ) a
+existência do cadastro no sistema LBC. Novamente, o sistema poderá
+apresentar dois comportamentos diferentes:
+
+      5.2.1.​Identificação do cliente e emissão da NF-e
+      Quando o cliente retornado pela GetNota já estiver cadastrado no
+sistema LBC a identificação do cliente será registrada automaticamente, o
+modelo de emissão da nota será alterado para 55 e a nota será emitida;
+
+      5.2.2.​Cadastro de cliente e emissão da NF-e
+      Quando o cliente retornado pela GetNota NÃO for localizado no sistema
+LBC, o sistema informará ao usuário que o cliente não está cadastrado e
+exibirá a tela de cadastro já preenchida com os dados recebidos.
+
+
+
+
+Ao salvar o cadastro o sistema fará a identificação do cliente de forma
+automática e prosseguirá com a emissão da NF-e.
+
+OBSERVAÇÃO: Os dados do cliente não podem ser alterados pois são
+informações retornadas diretamente da API da GetNota. Na hipótese do
+usuário descartar o cadastro do cliente, o sistema solicitará confirmação e
+emitirá o cupom de NFC-e sem qualquer identificação do consumidor.
+
+ATENÇÃO: A NF-e será emitida de acordo com os dados do cliente
+cadastrado na GetNota (razão social, inscrição estadual e endereço), ou seja,
+é desejável que o cadastro do cliente no sistema LBC esteja de acordo com o
+cadastro da GetNota, para evitar equívocos quanto a identificação dos dados
+do cliente informados no sistema e aqueles apresentados na nota fiscal que
+será emitida pelo LBCPDV. Este comportamento ocorre com o objetivo de
+evitar que as notas emitidas via integração sejam rejeitadas pela API por
+possíveis divergências de informações, principalmente IE.
+
+    5.3.​ Upload da NF-e
+​     Após emitir a NF-e o sistema realizará o envio do XML do documento
+para a GetNota. Desta forma, como já informado anteriormente, para os
+clientes que possuem o serviço de recolha autônoma o estabelecimento não
+precisará emitir nota substitutiva de cupons pelo LBCGAS.
+6.​ RELATÓRIO
+      As notas emitidas via integração poderão ser identificadas no LBCGAS
+em Relatórios > Recolha Autônoma GetNota. A partir do relatório é possível
+identificar os documentos que foram recolhidos de forma automatizada no
+LBCPDV e identificar transações em que será preciso enviar os documentos a
+partir da substituição dos cupons no LBCGAS.
+
+
+
+
+O relatório será gerado em PDF, também disponível em Excel, e apresentará
+os dados da transação realizada (1), os dados do documento emitido pelo
+PDV(2), o status de envio da nota para a API da GetNota (3) e o total dos
+documentos que foram consultados com seus respectivos status (4).
+
+As informações dos cupons também podem ser consultadas em Fiscal >
+Documentos fiscais emitidos, mas neste caso é preciso o número do cupom,
+nome do cliente e/ou a data da venda.
+
+7.​ INFORMAÇÕES COMPLEMENTARES
+   Abaixo seguem algumas informações relevantes da integração:
+   ●​ No diretório padrão do sistema foi criado o log GetNota 01-2025.LOG
+      para registro de erros retornados da API.
+
+8.​ LINKS ÚTEIS
+   ●​ Configuração do Server TCP LBCGAS: CONTA ON-LINE VIA SERVER
+      TCP | Newsletter LBC Sistemas (wordpress.com)
+
+   ●​ Realização do cadastro de clientes via LBCPDV LBCPDV – CADASTRO
+      DE    CLIENTES      VIA    LBCPDV      |    Newsletter   LBC   Sistemas
+      (wordpress.com)
+

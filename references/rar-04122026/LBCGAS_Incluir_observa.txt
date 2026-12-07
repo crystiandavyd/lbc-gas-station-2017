@@ -1,0 +1,20 @@
+LBCGAS – CADASTRAR OBSERVAÇÕES NA TELA DE
+RECEBIMENTOS POR VENDEDOR NO FECHAMENTO DE
+CAIXA
+       A partir da versão 9.73s do LBCGAS, será possível incluir observações
+na tela de recebimentos por vendedor no fechamento do caixa. Este recurso
+deve ser utilizado em conjunto com a configuração de “Apuração de falta de
+caixa por vendedor”.
+
+       Acessando o fechamento de caixa, na tela de detalhamento dos
+recebimentos por vendedor(a), o novo campo está localizado na parte inferior
+da tela.
+
+
+
+
+       Para incluir a observação, o fechamento de caixa deve estar em modo
+de edição. Cada observação será vinculada ao vendedor em que o cursor
+estiver posicionado no momento de seu cadastro.
+Exemplos:
+

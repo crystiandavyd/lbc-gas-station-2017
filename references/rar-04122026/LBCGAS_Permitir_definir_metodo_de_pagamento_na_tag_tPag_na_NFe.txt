@@ -1,0 +1,24 @@
+LBCGAS - CONFIGURAÇÃO DO MÉTODO DE PAGAMENTO NO
+                   XML DA NF-E
+       A partir da versão 10.13m do LBCGAS, implementamos a configuração
+que permite o usuário definir o meio de pagamento a ser preenchido na tag
+<tPag> da Nota Fiscal Eletrônica (NF-e). Para ativar a opção, acesse “Cadastros
+> Clientes > Aba 3.Faturamento” e selecione o método de pagamento seguindo
+os passos abaixo:
+
+      Clicar no botão “Clique aqui para selecionar o método de pagamento da
+       fatura”.
+   Selecione um método de pagamento na tabela que será exibida.
+      Após realizar essa configuração e emitir a NF-e a partir do faturamento, a
+tag <tPag> do XML da NF-e será preenchida com o código do método de
+pagamento selecionado.
+
+
+
+
+       Caso essa configuração não seja realizada no cadastro do cliente, o
+método de pagamento no XML será preenchido com o código 99 e com a
+descrição FATURAMENTO.
+
+Obs: Apenas o método 99 é preenchido com a tag de descrição <xPag>.
+

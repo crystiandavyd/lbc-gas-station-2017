@@ -1,0 +1,45 @@
+   GESTOR TRIBUTÁRIO: INCLUÍDO REGIME ESPECIAL DE
+   TRIBUTAÇÃO E DESTAQUE DOS REGIMES TRIBUTÁRIOS
+        A partir da versão 10.25m Develop do LBCGAS, está disponível, nas
+configurações do Gestor tributário, a possibilidade de selecionar o Regime
+especial de tributação e o destaque dos regimes tributários configurados pelo
+estabelecimento.
+Para configurar acesse Utilitários > Configurações > Integrações > Gestor
+tributário.
+
+
+
+
+   ●​ Regime especial de tributação
+
+Quando selecionado, o Regime especial de tributação será enviado, conforme
+o seu código de identificação, na realização de novas consultas dos dados
+tributários dos produtos cadastrados.
+      ●​ Regime tributário e CRT - Regime tributário
+
+A apresentação destas opções no menu da integração visa otimizar o processo
+de ativação do Gestor tributário. Os campos referentes ao Regime tributário e
+CRT - Regime tributário estão vinculados a configurações já disponíveis no
+sistema, porém localizadas em menus diferentes.
+    ➔​ A opção Regime tributário refere-se a configuração disponível em
+       Utilitários > Configurações > Sistema > Regime tributário;
+
+
+
+
+      ➔​ A opção CRT - Regime tributário refere-se a configuração disponível
+         em Utilitários > Configurações > Nota fiscal eletrônica > NFe -
+         Configurações > Regime tribuário.
+
+
+
+
+ATENÇÃO! Alterações realizadas nos regimes tributários, a partir do menu do
+Gestor tributário, vão alterá-los nas configurações de origem.1
+
+
+
+
+1
+    Versão do documento: DEZ/2025
+

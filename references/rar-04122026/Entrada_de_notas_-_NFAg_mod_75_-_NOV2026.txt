@@ -1,0 +1,38 @@
+         LBCGAS: ENTRADA DE NOTAS MOD. 75 - NFAg
+      A partir da versão 10.55m Develop do LBCGAS, está disponível a
+possibilidade de realizar entrada de notas do Modelo 75 - Nota Fiscal de
+Água e Saneamento (NFAg).
+
+Na aba Movimentações > Entrada de notas, ao registrar uma nova nota, em
+Tipo de entrada, selecione a opção Nota Fiscal de Água e Saneamento
+(NFAg) - MOD.75 e informe os dados de identificação da nota, inclusive sua
+chave de acesso.
+
+
+
+
+Na aba 2. Detalhes do consumo, informe os demais dados da nota.
+
+
+
+
+OBS! Os dados tributários e demais informações de impostos devem ser
+verificados com a contabilidade do estabelecimento.
+Além disso, o MOD.75 também foi incluído na configuração de Aproveitar
+crédito de ICMS operação própria em ENTRADAS (modelos 6, 28, 29, 66,
+75 e 76) de consumo de energia elétrica, água e gás, disponível em Módulos
+> Sped Fiscal > Configurações gerais > Regras para apuração do ICMS (Bloco
+E).
+
+
+
+
+ATENÇÃO! Atualmente, a NFAg será escriturada no Sped Fiscal e no Sped
+Contribuições com o modelo 29, no registro C500, sem chave de acesso.1
+
+
+
+
+1
+    Versão do documento: NOV/2026
+

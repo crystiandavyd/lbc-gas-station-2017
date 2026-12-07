@@ -1,0 +1,25 @@
+       LBCGAS – INCLUSÃO DO VOLUME DA 99 ABASTECE NO
+                 RELATÓRIO DE RESUMO DO DIA
+
+
+       A partir da versão 10.39q Develop do LBCGAS, foi disponibilizado um
+novo filtro para exibição das informações da 99 Abastece no relatório Resumo
+do Dia.
+Quando selecionado, o relatório passa a exibir o volume vendido e o percentual
+de vendas provenientes da integração 99 Abastece.
+
+
+Para utilizá-lo, acesse o LBCGAS e gere o relatório em: Relatórios > Resumo
+do Dia.
+
+
+
+
+                                      1
+
+
+
+
+1
+    Versão do documento: JUN/2026
+

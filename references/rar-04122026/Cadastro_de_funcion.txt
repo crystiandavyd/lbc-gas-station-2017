@@ -1,0 +1,10 @@
+  LBCGAS - CADASTRAR FUNCIONÁRIO SEM INFORMAR PIS
+      A partir da versão 10.21t Develop do LBCGAS, não será solicitado o
+número do PIS no cadastro do funcionário que possua o controle de
+ponto habilitado. O objetivo é possibilitar que a identificação do funcionário,
+no controle de jornada, possa ser feita através do seu CPF.
+
+Nas versões anteriores o PIS do funcionário será solicitado quando habilitada a
+opção de “Habilitar controle de jornada para este (a) funcionário (a)”, em
+Cadastros > Funcionários > Aba 3. Controle de jornada.
+

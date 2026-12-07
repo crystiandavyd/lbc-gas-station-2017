@@ -1,0 +1,25 @@
+                     OTIMIZAÇÕES NO LBCPDV
+      A partir da versão 45.34 Develop do LBCPDV foram otimizados os
+processos de inicialização do sistema e de emissão do cupom.
+
+Na inicialização do PDV foi removida a verificação da estrutura de banco de
+dados a cada abertura do sistema. A estrutura passa a ser verificada apenas
+quando houver atualização da versão ou se utilizado o parâmetro /CHECKBD.
+
+       O processo de comunicação do PDV Estação (onde o cupom é
+registrado) com o PDV Server (que transmite o cupom) passa a ser realizado
+via TCP. Deste modo, ao invés de realizar repetidas requisições entre os
+módulos, será estabelecida conexão única que ficará ativa de forma
+permanente para a emissão e registro dos cupons.
+
+A partir desta implementação também será possível visualizar em tela as
+etapas de emissão e da comunicação do LBCPDV com a Sefaz. A exibição das
+etapas nem sempre será possível, devido ao ganho obtido com a otimização
+realizada.
+
+
+
+
+Também houve otimização no processo de atualização dos dados do cupom no
+Banco de dados.
+

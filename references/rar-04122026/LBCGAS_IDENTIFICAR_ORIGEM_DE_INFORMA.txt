@@ -1,0 +1,71 @@
+IDENTIFICAR ORIGEM DE INFORMAÇÃO DA CARGA
+TRIBUTÁRIA NO CADASTRO DE PRODUTOS E COMBUSTÍVEIS
+
+
+      A partir das versões 9.52k Master e 9.71e Develop do LBCGAS, será
+possível identificar se o valor da carga tributária presente no cadastro dos
+produtos e combustíveis foi preenchida de maneira manual ou automática com
+base nos valores da tabela do IBPT.
+
+       Por padrão, a carga tributária é preenchida de acordo com o código
+NCM, e os valores são atualizados de acordo com a tabela do IBPT (Instituto
+brasileiro de política tributária)
+
+       Acessando o cadastro do produto/combustível, no menu lateral
+esquerdo, incluímos um botão que irá informar como os valores da carga
+tributária foi preenchido.
+
+Exemplo de cadastro de produto com            carga   tributária   preenchida
+automaticamente com base na tabela IBPT:
+Exemplo de cadastro de combustível com carga tributária preenchida
+manualmente:
+
+
+
+
+Restaurando carga tributária do IBPT
+
+     Caso a carga tributária de um item tenha sido alterada manualmente,
+podemos restaurar os valores padrões segundo a tabela do IBPT.
+
+      Com o cadastro do produto/combustível em modo de edição, clique no
+botão de status de preenchimento da carga tributária no menu lateral.
+      Ao realizar o comando, será exibida a mensagem abaixo confirmando a
+restauração.
+
+
+
+
+       Para que o LBCGAS restaure os valores da carga tributária conforme a
+tabela do IBPT é necessário que o código NCM do produto esteja correto, caso
+contrário será retornada a mensagem abaixo e os valores permaneceram com
+os valores anteriores.
+     Caso o código NCM não esteja preenchido, a ação não será realizada e
+a mensagem abaixo será exibida ao clicar no botão “Carga tributária”
+
+
+
+
+       Para produtos/combustíveis em que o código NCM e a carga tributária
+não estão preenchidos, o botão não será exibido. Neste caso para preencher a
+carga tributária conforme o IBPT, deve ser informado o NCM, salvar o cadastro
+do produto e acessá-lo novamente para que os valores sejam carregados.
+
+
+
+
+        Este caso também ocorrerá quando o código NCM preenchido não
+existir na tabela do IBPT e a carga tributária estiver zerada.
+Verificando itens com carga tributária preenchida manualmente
+
+         Para facilitar a análise de produtos/combustíveis que tiveram a carga
+tributária preenchida manualmente, foi disponibilizada uma opção no menu
+Utilitários, que gera um relatório listando apenas os produtos/combustíveis que
+estiverem nessa situação.
+
+
+
+
+Exemplo do relatório de produtos e combustíveis com carga tributária
+cadastrada manualmente:
+

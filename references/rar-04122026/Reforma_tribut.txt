@@ -1,0 +1,790 @@
+REFORMA TRIBUTÁRIA
+  SOBRE CONSUMO
+
+Guia prático para os sistemas LBCGAS
+              e LBCPDV
+
+
+
+
+               Versão: 1.5
+
+              Publicado em:
+              Julho de 2026
+                        Controle de versão
+
+Versão    Data    Autor / Setor          Descrição das Alterações
+  1.0  31/10/2025 Vitor Marum      - Criação inicial do documento
+                     Cruz –
+                    Produtos
+  1.2  10/12/2025 Vitor Marum      - Atualização dos pré-requisitos
+                     Cruz -        incluindo a versão mínima do
+                    Produtos       LBCPDV.
+                                   - Inclusão da sessão “Outras
+                                   configurações e regimes especiais”.
+                                   - Inclusão de novos exemplos de XML.
+                                   - Atualização do FAQ.
+ 1.3    22/12/2025   Vitor Marum   - Atualização versão LBCPDV.
+                        Cruz -     - Atualização do método de ativação
+                      Produtos     do envio dos campos no XML.
+                                   - Atualização do FAQ.
+ 1.4    25/06/2026   Vitor Marum   - Atualização cronograma de
+                        Cruz –     implantação
+                      Produtos     - Detalhamento sobre a dispensa do
+                                   recolhimento do IBS e CBS em 2026.
+ 1.5    15/07/2026   Vitor Marum   - Atualização do layout dos campos
+                        Cruz –     dos impostos da reforma tributária no
+                      Produtos     cadastro de combustíveis, produtos e
+                                   serviços.
+
+
+
+
+                                                                           2
+                                                    ÍNDICE
+
+
+
+Controle de versão ............................................................................................. 2
+Introdução e objetivo .......................................................................................... 4
+Reforma tributária ............................................................................................... 5
+Cronograma de implantação .............................................................................. 6
+   Dispensa do recolhimento ............................................................................... 7
+Pré-requisitos ..................................................................................................... 8
+1. Entendendo os conceitos de CST e Classificação Tributária ......................... 9
+   1.1 Cadastro de Combustíveis ...................................................................... 10
+   1.2 Cadastro de Produtos ............................................................................. 12
+   1.3 Cadastro de Serviços .............................................................................. 16
+2. XML e DANFE .............................................................................................. 18
+3. FAQ .............................................................................................................. 21
+4. Outras configurações e regimes especiais .................................................. 24
+   4.1 Bares e restaurantes ............................................................................... 24
+5. Links e anexos ............................................................................................. 25
+
+
+
+
+                                                                                                                      3
+                         Introdução e objetivo
+
+       Este guia tem como objetivo apresentar de forma detalhada as principais
+mudanças trazidas pela Reforma Tributária do Consumo (RTC), com foco na
+criação e estruturação dos novos tributos IBS (Imposto sobre Bens e
+Serviços), CBS (Contribuição sobre Bens e Serviços) e IS (Imposto
+Seletivo) no sistemas LBCGAS e LBCPDV.
+
+      Esta documentação reúne informações sobre o cronograma oficial de
+implantação, conforme estabelecido pela Lei Complementar nº 214/2025 e pela
+Nota Técnica 2025.002, além de destacar as orientações aplicáveis a cada
+regime tributário e as respectivas fases de obrigatoriedade em ambiente de
+homologação e produção.
+
+       Além dos conceitos fiscais, este guia tem caráter prático e instrutivo:
+orienta o usuário quanto ao preenchimento correto dos novos campos nos
+cadastros de combustíveis, produtos e serviços, garantindo que as informações
+estejam em conformidade com os novos grupos e regras de validação definidos
+pela NT 2025.002.
+
+       Também são apresentados exemplos de preenchimento dos XMLs de NF-
+e (modelo 55) e NFC-e (modelo 65), já contendo os novos grupos de informações
+tributárias do IBS, CBS e IS, permitindo uma visão clara de como os dados
+devem ser estruturados para atender aos futuros layouts e validações da SEFAZ.
+
+       Com este material, a LBC Sistemas busca oferecer uma referência
+completa para que empresas, contadores e usuários do sistema, estejam
+devidamente preparados para a transição e adaptação às exigências da nova
+legislação tributária brasileira.
+
+
+
+
+                                                                            4
+                            Reforma tributária
+
+       A Reforma Tributária tem como principal objetivo simplificar o sistema de
+tributação brasileiro, tornando-o mais justo, transparente e menos complexo.
+
+      Para alcançar esse propósito, foi adotado o modelo tributário do IVA Dual,
+que unifica e moderniza a cobrança de tributos sobre o consumo. Esse modelo
+é composto por dois novos impostos:
+
+   •   Contribuição sobre Bens e Serviços (CBS) – de competência federal,
+       que substitui o PIS e a Cofins;
+   •   Imposto sobre Bens e Serviços (IBS) – de competência estadual e
+       municipal, que substitui o ICMS e o ISS.
+
+
+
+
+       Além desses dois tributos, foi criado o Imposto Seletivo (IS), de caráter
+regulatório e extrafiscal, destinado a desestimular o consumo de produtos
+considerados prejudiciais à saúde ou ao meio ambiente, e não tem finalidade
+arrecadatória.
+
+
+
+
+                                                                              5
+                       Cronograma de implantação
+
+        Conforme a Lei Complementar 214 de 2025, o ano de 2026 será
+ destinado à fase de testes e calibragem das alíquotas do novo modelo tributário.
+
+      Durante esse período, o IBS será aplicado com alíquota de 0,1%,
+ enquanto a CBS terá alíquota de 0,9%.
+
+         A implantação do IBS e da CBS para contribuintes do Regime Normal
+ ocorrerá de forma gradual, acompanhando a evolução das regras de validação
+ (RV) e da obrigatoriedade de preenchimento dos novos campos nos documentos
+ fiscais.
+
+          Homologação                   Produção
+01/2026   O preenchimento dos campos de O preenchimento dos campos de
+          IBS/CBS permanece facultativo.IBS/CBS não será exigido por regra
+          Caso sejam informados, as regras
+                                        de validação, porém permanece
+          de validação (RV) serão aplicadas.
+                                        obrigatório conforme a legislação
+                                        vigente. Para documentos que
+                                        contenham        informações      de
+                                        IBS/CBS, as regras de validação
+                                        (RV)      serão     aplicadas.    As
+                                        informações passam a ter valor
+                                        jurídico para os novos tributos a
+                                        partir de 01/01/2026.
+07/2026   O preenchimento dos campos de O preenchimento dos campos de
+          IBS/CBS torna-se obrigatório. IBS/CBS continua não sendo
+                                        exigido por regra de validação,
+                                        porém      permanece      obrigatório
+                                        conforme a legislação vigente. Para
+                                        documentos        que     contenham
+                                        informações de IBS/CBS, as regras
+                                        de validação (RV) serão aplicadas.
+                                        As informações possuem valor
+                                        jurídico para os novos tributos
+                                        desde 01/01/2026.
+08/2026   O preenchimento dos campos de Preenchimento dos campos
+          IBS/CBS é obrigatório.        IBS/CBS é obrigatório.
+
+
+        As orientações específicas para os contribuintes optantes pelo Simples
+ Nacional, MEI e para operações sujeitas à tributação monofásica serão
+ publicadas em Nota Técnica futura, uma vez que a incidência do IBS, CBS e IS
+ para esses regimes ocorrerá somente a partir de 2027, conforme previsto no art.
+ 348 da Lei Complementar nº 214/2025.
+
+
+
+
+                                                                               6
+                      Dispensa do recolhimento
+
+
+       Como 2026 será o ano de testes para a implantação da CBS e do IBS, o
+contribuinte que emitir documentos fiscais ou declarações de regimes
+específicos em conformidade com a legislação e as Notas Técnicas vigentes
+estará dispensado do recolhimento desses tributos durante esse período.
+
+       Também estarão dispensados do recolhimento do IBS e da CBS os
+contribuintes para os quais ainda não exista obrigação acessória definida pela
+legislação.
+
+
+
+
+                                                                            7
+                              Pré-requisitos
+
+
+   •   LBCGAS na versão 10.45 H ou superior.
+
+   •   LBCPDV na versão 51.47 ou superior.
+
+   •   Revisar o preenchimento dos campos CST de Entrada (CST.E) e CST
+       de Saída (CST.S) na seção Tributação RTC do cadastro de produtos.
+
+   •   Revisar o preenchimento do campo Classificação Tributária
+       (cClassTrib) na seção Tributação RTC dos cadastros de produtos,
+       combustíveis e serviços.
+
+   •   Revisar o preenchimento do campo Alíquota de IBS UF na seção
+       Tributação RTC dos cadastros de produtos, combustíveis e serviços.
+
+   •   Revisar o preenchimento do campo Alíquota de CBS na seção
+       Tributação RTC dos cadastros de produtos, combustíveis e serviços.
+
+Observação: Desde 01/01/2026, os valores informados nos campos da seção
+Tributação RTC dos cadastros de produtos, combustíveis e serviços são
+utilizados na geração do XML da NF-e e da NFC-e. Assim, se esses campos já
+foram preenchidos corretamente, as informações referentes ao IBS e à CBS já
+estão sendo enviadas automaticamente nos documentos fiscais emitidos.
+
+
+
+
+                                                                            8
+ 1. Entendendo os conceitos de CST e Classificação Tributária
+
+
+       Neste capítulo, serão apresentados os procedimentos para revisar os
+cadastros de combustíveis, produtos e serviços, com o objetivo de preencher
+corretamente os novos campos relacionados à Reforma Tributária sobre o
+Consumo (RTC).
+
+      Antes de iniciar o preenchimento desses campos, é importante
+compreender os conceitos de CST e Classificação Tributária (cClassTrib),
+pois essas informações são fundamentais para definir a tributação aplicada às
+operações e serão utilizadas em diversos momentos deste guia.
+
+
+
+
+       Para consultar a tabela oficial de CST e Classificação Tributária
+(cClassTrib), acesse o Portal da Conformidade da SVRS. O link para acesso
+está disponível na seção Links e Anexos deste manual.
+
+
+
+
+                                                                           9
+                     1.1 Cadastro de Combustíveis
+
+
+
+
+     Foi incluída uma nova seção no cadastro de combustíveis contendo os
+campos relacionados aos novos tributos, conforme destacado na imagem acima.
+
+      Esses campos definem como o combustível será tributado na emissão da
+NF-e e da NFC-e. Por esse motivo, recomendamos que as informações sejam
+preenchidas com o auxílio do responsável contábil da empresa, garantindo que
+os códigos e as alíquotas estejam de acordo com a legislação vigente.
+
+       As orientações para o preenchimento dos campos de combustíveis
+sujeitos à tributação monofásica serão publicadas futuramente, uma vez que
+a incidência do IBS, CBS e IS para essas operações ocorrerá somente a partir
+de 2027. Enquanto isso, consulte a tabela de combustíveis sujeitos à
+tributação monofásica disponível na seção Links e Anexos.
+
+CST.E - Informe o Código de Situação Tributária (CST) do IBS e da CBS
+utilizado nas operações de entrada/compra do combustível. Para consultar os
+códigos disponíveis, pressione a tecla de atalho F1 e selecione a opção desejada
+na tabela de CST do IBS/CBS.
+
+CST.S - Informe o Código de Situação Tributária (CST) do IBS e da CBS
+utilizado nas operações de saída/venda do combustível. Para consultar os
+
+
+
+                                                                             10
+códigos disponíveis, pressione a tecla de atalho F1 e selecione a opção desejada
+na tabela de CST do IBS/CBS.
+
+Classif. Tributária - Informe o Código de Classificação Tributária
+(cClassTrib) correspondente ao combustível. Esse código identifica a forma de
+tributação aplicada ao item. Para consultar a tabela de códigos disponíveis,
+pressione a tecla de atalho F1.
+
+
+
+
+                                                                             11
+                        1.2 Cadastro de Produtos
+
+
+
+
+       Os campos relacionados à tributação dos produtos foram reorganizados
+na aba Tributação e Estoque para facilitar a visualização e o preenchimento
+das informações.
+       Esses campos definem como o produto será tributado na emissão da NF-
+e e da NFC-e. Por esse motivo, recomendamos que as informações sejam
+preenchidas com o auxílio do responsável contábil da empresa, garantindo que
+os códigos e as alíquotas estejam de acordo com a legislação vigente.
+
+CST.E - Informe o Código de Situação Tributária (CST) do IBS e da CBS
+utilizado nas operações de entrada/compra do produto. Para consultar os
+códigos disponíveis, pressione a tecla de atalho F1 e selecione a opção desejada
+na tabela de CST do IBS/CBS.
+
+CST.S - Informe o Código de Situação Tributária (CST) do IBS e da CBS
+utilizado nas operações de saída/venda do produto. Para consultar os códigos
+disponíveis, pressione a tecla de atalho F1 e selecione a opção desejada na
+tabela de CST do IBS/CBS.
+
+Classif. Tributária - Informe o Código de Classificação Tributária
+(cClassTrib) correspondente ao produto. Esse código identifica a forma de
+
+
+
+
+                                                                             12
+tributação aplicada ao item. Para consultar a tabela de códigos disponíveis,
+pressione a tecla de atalho F1.
+
+Aliq. IBS UF. % - Informe a alíquota do IBS de competência dos Estados e do
+Distrito Federal (UF). Para os fatos geradores ocorridos entre 1º de janeiro e 31
+de dezembro de 2026, deverá ser utilizada a alíquota de 0,1%, conforme
+previsto no art. 343.
+
+Aliq. CBS % - Informe a alíquota da CBS. Para os fatos geradores ocorridos
+entre 1º de janeiro e 31 de dezembro de 2026, deverá ser utilizada a alíquota de
+0,9%, conforme previsto no art. 346.
+
+
+
+
+                                                                              13
+1.2.1 Atualização cadastral em lote
+
+Os novos campos referentes à reforma tributária já estão disponíveis na
+ferramenta da atualização cadastral em lote. Para diferenciá-los dos demais,
+eles estão precedidos da sigla RTC.
+
+
+
+
+1.2.2 Relatório de tributação
+
+Para auxiliar na conferência das informações preenchidas no cadastro dos
+produtos, incluímos no relatório de Tributação, uma opção que gera o PDF
+apenas com os impostos da Reforma tributária.
+
+
+
+
+                                                                         14
+1.2.3 Replicação dos dados na rede
+
+       Para redes de empresas que possuem o cadastro de produtos unificado,
+também é possível definir a não replicação de atualizações dos campos
+referentes à reforma tributária. Esta configuração esta localizada em Utilitários >
+Configurações > Cadastro unificado > Atualização dos campos.
+
+
+
+
+                                                                                15
+                        1.3 Cadastro de Serviços
+
+
+
+
+       Para o preenchimento correto dos campos, recomendamos que utilize
+como referência um responsável contábil pois as informações de CST,
+Classificação fiscal e alíquota, serão os dados utilizados para a tributação do
+item na NFe ou NFCe.
+
+CST.E - Informe o Código de Situação Tributária (CST) do IBS e da CBS
+utilizado nas operações de aquisição/contratação do serviço. Para consultar os
+códigos disponíveis, pressione a tecla de atalho F1 e selecione a opção desejada
+na tabela de CST do IBS/CBS.
+
+CST.S - Informe o Código de Situação Tributária (CST) do IBS e da CBS
+utilizado nas operações de prestação do serviço. Para consultar os códigos
+disponíveis, pressione a tecla de atalho F1 e selecione a opção desejada na
+tabela de CST do IBS/CBS.
+
+Classif. Tributária - Informe o Código de Classificação Tributária
+(cClassTrib) correspondente ao serviço. Esse código identifica a forma de
+
+
+
+
+                                                                             16
+tributação aplicada ao item. Para consultar a tabela de códigos disponíveis,
+pressione a tecla de atalho F1.
+
+Aliq. IBS UF. % - Informe a alíquota do IBS de competência dos Estados e do
+Distrito Federal (UF). Para os fatos geradores ocorridos entre 1º de janeiro e 31
+de dezembro de 2026, deverá ser utilizada a alíquota de 0,1%, conforme
+previsto no art. 343.
+
+Aliq. CBS % - Informe a alíquota da CBS. Para os fatos geradores ocorridos
+entre 1º de janeiro e 31 de dezembro de 2026, deverá ser utilizada a alíquota de
+0,9%, conforme previsto no art. 346.
+
+
+
+
+                                                                              17
+                                          2. XML e DANFE
+
+
+       Nesta seção iremos exemplificar o grupo de IBS e CBS no XML da NFe e
+NFCe. Até a publicação desse guia, ainda não houve publicação sobre o novo
+layout do DANFE contemplando novos campos para destaque dos impostos IBS,
+CBS e IS.
+
+Exemplo para item com CST 000 de IBS e CBS (tributação integral) e
+tributado integralmente por ICMS.
+
+
+
+                                                              Grupo IBS CBS
+
+                                                              CST = 000 (Inf. do cadastro)
+
+                                                              cClassTrib = 000001(Inf. do cadastro)
+
+                                                              vBC = 65.41* (valor da base de cálculo)
+
+
+
+
+                                                              Grupo IBS UF
+
+                                                              pIBSUF = 0.10 (alíquota IBS UF, conforme cadastro)
+
+                                                              vIBSUF = 0.06 (valor IBS UF)
+
+                                                              Grupo IBS Municipal
+
+                                                              pIBSMun = 0.00 (alíquota UBS Mun. conforme
+                                                              cadastro)
+
+                                                              vIBSMun = 0.00 (Valor IBS Mun.)
+
+
+
+
+                                                              vIBS = 0.06 (Total IBS)
+
+
+
+
+                                                              Grupo CBS
+
+                                                              pCBS = 0.90 (alíquota CBS, conforme cadastro)
+
+                                                              vCBS = 0.58 (valor do CBS)
+
+
+
+
+* Valor da Base de cálculo do IBS e CBS (gIBSCBS/vBC) deve ser igual ao somatório de: (+) vProd (+) vServ (+)
+vFrete (+) vSeg (+) vOutro (+) vII (-) vDesc (-) vPIS (-) vCOFINS (-) vICMS (-) vICMSUFDest (-) vFCP (-) vFCPUFDest
+(-) vICMSMono (-) vISSQN (+) vIS
+
+
+
+
+                                                                                                               18
+Exemplo para item com CST 000 de IBS e CBS (tributação integral) e com
+cobrança de ICMS por ST.
+
+
+
+                                     Grupo IBS CBS
+
+                                     CST = 000 (Inf. do cadastro)
+
+                                     cClassTrib = 000001(Inf. do cadastro)
+
+                                     vBC = 75,24 (valor da base de cálculo)
+
+
+
+
+                                     Grupo IBS UF
+
+                                     pIBSUF = 0.10 (alíquota IBS UF, conforme cadastro)
+
+                                     vIBSUF = 0.07 (valor IBS UF)
+
+                                     Grupo IBS Municipal
+
+                                     pIBSMun = 0.00 (alíquota UBS Mun. conforme
+                                     cadastro)
+
+                                     vIBSMun = 0.00 (Valor IBS Mun.)
+
+
+
+
+                                     vIBS = 0.07 (Total IBS)
+
+
+
+
+                                     Grupo CBS
+
+                                     pCBS = 0.90 (alíquota CBS, conforme cadastro)
+
+                                     vCBS = 0.67 (valor do CBS)
+
+
+
+
+                                                                                     19
+Exemplo para item com CST 200 de IBS e CBS (redução de alíquota), código
+de classificação tributária 200030 (Alíquota reduzida em 60%) e com
+cobrança de ICMS por ST.
+
+
+
+                                      Grupo IBS CBS
+
+                                      CST = 200 (Inf. do cadastro)
+
+                                      cClassTrib = 200030(Inf. do cadastro)
+
+                                      vBC = 6.36 (valor da base de cálculo)
+
+
+
+
+                                      Grupo IBS UF
+
+                                      pIBSUF = 0.10 (alíquota IBS UF, conforme cadastro)
+
+                                      Grupo Redução de alíquota
+
+                                      pRedAliq = 60% (percentual de redução)
+
+                                      pAliqEfet = 0.04 (alíquota após redução)
+
+                                      vIBSUF = 0.00 (valor IBS UF)
+
+                                      Grupo IBS Municipal
+
+                                      pIBSMun = 0.00 (alíquota UBS Mun. conforme
+                                      cadastro)
+
+                                      Grupo Redução de alíquota
+
+                                      pRedAliq = 60% (percentual de redução)
+
+                                      pAliqEfet = 0.04 (alíquota após redução)
+
+                                      vIBSMun = 0.00 (Valor IBS Mun.)
+
+
+
+
+                                      vIBS = 0.00 (Total IBS)
+
+
+
+
+                                      Grupo CBS
+
+                                      pCBS = 0.90 (alíquota CBS, conforme cadastro)
+
+                                      Grupo Redução de alíquota
+
+                                      pRedAliq = 60% (percentual de redução)
+
+                                      pAliqEfet = 0.36 (alíquota após redução)
+
+                                      vCBS = 0.02 (valor do CBS)
+
+
+
+
+                                                                                      20
+                                    3. FAQ
+
+P: Quando começa a Reforma tributária?
+R: A reforma tributária do consumo terá início em 01 de janeiro de 2026, com
+alíquotas de 0,10 para IBS e 0,90 para CBS.
+
+P: O que é a Reforma Tributária?
+R: A Reforma Tributária tem como objetivo simplificar o sistema atual de tributos
+sobre o consumo, substituindo cinco impostos (PIS, Cofins, IPI, ICMS e ISS) por
+dois novos tributos de modelo IVA Dual:
+
+CBS (Contribuição sobre Bens e Serviços) – federal
+IBS (Imposto sobre Bens e Serviços) – estadual e municipal
+
+Além deles, será criado o IS (Imposto Seletivo), aplicado a produtos e serviços
+com potencial prejudicial à saúde ou ao meio ambiente.
+
+P: Como será a transição para o novo modelo de tributação?
+R: Em 2026, começa o período de testes, com alíquotas, cujos valores poderão
+ser compensados com tributos atuais. A partir de 2027, a CBS entra em vigor
+plena, extinguindo PIS e Cofins, o IPI é zerado (exceto na Zona Franca de
+Manaus) e é criado o Imposto Seletivo. De 2029 a 2032, ocorre a migração
+gradual do ICMS e ISS para o IBS, até que, em 2033, o novo sistema tributário
+esteja totalmente implantado.
+
+P: Qual será a alíquota do IBS e da CBS?
+R: As alíquotas finais ainda serão definidas pelas leis complementares. Durante
+a fase de testes (2026), serão simbólicas:
+
+IBS: 0,1%
+CBS: 0,9%
+
+P: O que muda na emissão de NF-e e NFC-e?
+
+R: As notas fiscais passarão a exigir:
+
+   •   Novos grupos e campos no XML para IBS, CBS
+   •   Informação obrigatória dos novos tributos, mesmo quando não houver
+       validação por regra técnica.
+   •   Adequação aos novos CSTs e códigos de classificação tributária.
+
+
+
+
+                                                                              21
+P: Como será feita a emissão de documentos fiscais (NF-e e NFC-e) os
+códigos fiscais devem ser preenchidos tanto para o regime tributário atual
+quanto para o novo?
+R: As Notas Técnicas da NF-e/NFC-e (como a NT 2025.002) já incluem os novos
+grupos de campos para informar IBS, CBS e IS. Durante a transição, os
+documentos fiscais trarão os tributos antigos e os novos simultaneamente,
+conforme a fase do contribuinte.
+
+P: O preenchimento do IBS e CBS será obrigatório em 2026?
+R: Sim. A partir de 03 de agosto de 2026 o preenchimento passa ser obrigatório
+e será validado na emissão dos documentos fiscais.
+
+P: O que acontece se o IBS e CBS não forem informados em 2026?
+R: De acordo com o ATO Conjunto RFB/CGIBS n° 1 de 22 de dezembro de 2025
+que trata sobre as obrigações acessórias exigidas para apuração do IBS e do
+CBS no ano de 2026, o contribuinte que não enviar os dados da reforma até o
+1º dia do quarto mês subsequente ao da publicação dos regulamentos do IBS e
+da CBS, não será penalizado, porém não atenderá com o requisito que dispensa
+o recolhimento dos novos impostos.
+
+Art. 3º Até o primeiro dia do quarto mês subsequente ao da publicação da parte
+comum dos regulamentos do IBS e da CBS:
+I - não haverá aplicação de penalidades pela falta de registro dos campos do IBS
+e da CBS nos documentos fiscais a que se refere o art. 1º, §§ 1º e 2º; e
+II - será considerado atendido o requisito para a dispensa do recolhimento do
+IBS e da CBS, previsto no art. 348, § 1º, da Lei Complementar nº 214, de 16 de
+janeiro de 2025.
+
+P: Qual é o efeito tributário da apuração do IBS e da CBS durante o período
+de transição previsto para o ano de 2026?
+R: A apuração do IBS e da CBS no ano de 2026 será realizada em caráter
+meramente informativo, sem efeitos tributários, desde que cumpridas as
+obrigações acessórias previstas na legislação.
+
+P: O IBS e CBS serão apurados no SPED Fiscal?
+R: A EFD ICMS / IPI não se presta a apuração dos novos tributos, CBS, IBS
+e IS. Entretanto, devem ser considerados na escrituração do valor total do
+documento fiscal. A Receita Federal e o Comitê Gestor do IBS estão
+desenvolvendo um novo módulo do SPED, que deverá substituir as atuais
+escriturações.
+
+
+
+
+                                                                             22
+P: Os contribuintes do Simples Nacional também serão afetados pela
+Reforma tributária?
+R: Sim, mas somente a partir de 2027, quando a tributação do IBS/CBS/IS para
+esse grupo será regulamentada em nota técnica específica.
+
+
+
+P: É possível compensar os créditos de PIS e COFINS para o pagamento
+da CBS?
+
+R: Sim, os créditos de PIS e Cofins que forem devidamente registrados na EFD-
+Contribuições poderão ser utilizados para compensação com o valor devido da
+CBS, conforme consta no art. 378 da LC 214/2025.
+
+Art. 378. Os créditos da Contribuição para o PIS/Pasep e da COFINS, inclusive
+presumidos, não apropriados ou não utilizados até a data de extinção dessas
+contribuições:
+
+I - Permanecerão válidos e utilizáveis na forma deste Capítulo, mantida a fluência
+do prazo para sua utilização;
+
+II - Deverão estar devidamente registrados no ambiente de escrituração dos
+tributos mencionados no caput, nos termos da legislação aplicável;
+
+III - poderão ser utilizados para compensação com o valor devido da CBS; e
+
+IV - Poderão ser ressarcidos em dinheiro ou compensados com outros tributos
+federais, desde que cumpram os requisitos para utilização nessas modalidades
+estabelecidos pela legislação das contribuições de que trata o caput na data de
+sua extinção, observados, na data do pedido ou da declaração, as condições e
+limites vigentes para ressarcimento ou compensação de créditos relativos a
+tributos administrados pela RFB.
+
+
+
+
+                                                                               23
+           4. Outras configurações e regimes especiais
+
+
+      Nesta sessão iremos destacar configurações e particularidades existentes
+na LC 214/2025 de acordo com diferentes setores e operações.
+
+
+
+                        4.1 Bares e restaurantes
+
+
+      Bares, restaurantes e lanchonetes possuem um regime específico de IBS
+e CBS, com redução de 40% nas alíquotas para o fornecimento de
+alimentação.
+
+       Entretanto, não se aplica esse regime quando o fornecimento é feito
+para pessoa jurídica sob contrato, enquadrado nos códigos NBS 1.0301.31.00
+(Fornecimento de alimentação para eventos, sob contrato), 1.0301.32.00
+(Fornecimento de alimentação (refeições) para operadores de transportes —
+comissaria ou “catering”) e 1.0301.39.00 (Outros fornecimentos de alimentação,
+incluindo refeições, sob), ou quando realizado por empresas classificadas no
+CNAE 5620-1/01 (Fornecimento de alimentos preparados preponderantemente
+para empresas).
+
+       Foi criada no cadastro de clientes a configuração “Utiliza fornecimento
+de alimentação por contrato”, que, quando ativada, altera automaticamente
+o CST e a classificação tributária: códigos 200 e 200047 (com redução de
+alíquota) passam para 000 e 000001 (tributação integral).
+
+
+
+
+                                                                           24
+                                5. Links e anexos
+
+           Tabela de Códigos de Situação tributária (CST)
+
+    CST-IBS/CBS     Descrição CST-IBS/CBS
+         000        Tributação integral
+         010        Tributação com alíquotas uniformes
+         011        Tributação com alíquotas uniformes reduzidas
+         200        Alíquota reduzida
+         220        Alíquota fixa
+         222        Redução de base de cálculo
+         221        Alíquota fixa proporcional
+         400        Isenção
+         410        Imunidade e não incidência
+         510        Diferimento
+         515        Diferimento com redução de alíquota
+         550        Suspensão
+         620        Tributação monofásica
+         800        Transferência de crédito
+         810        Ajuste de IBS na ZFM
+         811        Ajustes
+         820        Tributação em declaração de regime específico
+         830        Exclusão de base de cálculo
+
+
+Links:
+
+Tabela de CST do IBS e CBS e Classificação tributária:
+
+https://dfe-portal.svrs.rs.gov.br/DFE/ClassificacaoTributaria
+
+LCP 214 2025 com informações sobre as alíquotas durante o período de
+transição:
+
+https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+
+Calculadora de imposto:
+
+https://piloto-cbs.tributos.gov.br/servico/calculadora-consumo/calculadora
+
+
+
+
+                                                                             25
+

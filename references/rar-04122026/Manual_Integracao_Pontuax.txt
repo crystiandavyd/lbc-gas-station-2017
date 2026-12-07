@@ -1,0 +1,112 @@
+INTEGRAÇÃO
+  PONTUAX
+
+
+
+
+   VERSÃO 1.0.0
+  Outubro de 2022
+SUMÁRIO
+ 1. Introdução
+
+ 2. Objetivo
+
+ 3. Pré-requisito
+
+ 4. Configuração LBCGAS
+
+ 5. Como realizar uma venda gerando a pontuação no LBCPDV
+Controle de versão
+Versão         Responsável   Data atualização   Alterações
+1.0.0          Yam           24/10/2022         Criação do documento
+1.Introdução
+
+O PontuaX é um programa de fidelidade para sua rede de postos. Oferecendo
+APP personalizado e Controle total sobre os descontos e brindes ofertados no
+sistema.
+
+2. Objetivo
+
+O objetivo desta integração é fornecer aos clientes LBC, a possibilidade de
+realizar as transações de pontuação deste programa de fidelidade junto ao
+nosso sistema.
+
+3. Pré-requisitos
+Para realizar a pontuação com esta modalidade é preciso que o
+estabelecimento contenha e atenda os seguintes requisitos.
+
+    •   Versão do LBCGAS atualizada superior à v.9.75j DEVELOP;
+
+    •   Versão do LBCPDV atualizada superior à v.41.68 DEVELOP;
+
+    •   Licença de uso do Módulo Fidelidade;
+
+    •   Criar o arquivo “API_LBC_FID_PONTUAX.ON” na raiz do LBCGAS e
+        LBCPDV;
+
+    •   Os usuários que farão registro e resgate de pontuação, deverá conter
+        os seus CPFs devidamente cadastrados no sistema LBC;
+4. Configuração LBCGas
+É muito importante que as devidas configurações do módulo estejam ativas e
+parametrizadas em Utilitários > Configurações > Integrações > Programas de
+Fidelidade.
+
+
+
+
+    •   Marque a opção de ativação do módulo.
+    •   Selecione o Tipo de ambiente: Oficial - Produção.
+           o o Após a seleção do Tipo de ambiente, o sistema irá gerar um
+             token de comunicação com a API da LBC.
+
+           o Não é necessario que preencha as credenciais deste programa
+              de fidelidade.
+
+           o Caso o Estabelecimento opte por inativar o programa, basta
+              alterar o status do programa e clicar no botão para “Registrar as
+              alterações”.
+
+    •   Renovar Token: A renovação de token deverá ser realizada, apenas
+        quando o usuário entender que o token utilizado não é mais seguro.
+   •   Salve as configurações e exporte os dados para o LBCPDV.
+
+
+Atenção: A PontuaX disponibiliza uma plataforma aonde o usuário
+pode controlar o cadastro de cada produto que irá gerar a
+pontuação e respectivamente a quantidade de pontos. Nessa
+integração apenas encaminhamos as informações das vendas, todo
+o controle de pontos/resgate é feito diretamente pela plataforma da
+PontuaX.
+5. Como realizar uma venda gerando a pontuação no LBCPDV
+Ao iniciar o processo de venda no LBCPDV o sistema irá apresentar a tela
+abaixo, preencha os campos devidamente:
+
+    •   Vendedor(a): Nesse campo o sistema irá apresentar o código, nome e
+        CPF do vendedor responsável pelo registro da pontuação.
+
+o Por padrão o sistema irá informar o vendedor responsável pelo caixa, porém
+este campo poderá ser alterado facilmente clicando sobre o campo e
+selecionando o vendedor desejado.
+
+o Como mencionado anteriormente o cadastro do usuário/vendedor deverá
+conter os dados do CPF cadastrado no LBCGas obrigatoriamente.
+
+    •   CPF do(a) cliente: Neste campo o usuário deverá informar o número
+        do CPF da pessoa que irá PONTUAR com a compra a ser efetuada;
+
+    •   F4 – Registrar: Após inserir os dados clique sobre este botão para
+        registrar as informações.
+
+    •   ECS – Sair descartando pontos: Ao clicar neste botão o sistema irá
+        realizar o descarte de envio da pontuação da venda.
+
+           o Para acionar o processo novamente será necessário cancelar o
+             cupom e iniciar a emissão novamente.
+Ao finalizar o cupom (F11) e clique na opção “ENTER – Registrar
+pagamento e finalizar”, após a confirmação emissão do cupom o sistema irá
+comunicar com o servidor da PontuaX para envio dos dados e registrar a
+pontuação da venda.
+
+   •   Durante a comunicação se não tivermos resposta do servidor da
+       Pontuax, retornaremos mensagem com o erro na tela.
+

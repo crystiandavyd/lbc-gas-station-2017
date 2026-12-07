@@ -1,0 +1,225 @@
+                                   Lista de atalhos LBCGAS Cloud
+
+
+                                              Seleção de cadastros de bicos
+
+Selecionar tudo      Ctrl    +     Alt    +      T                         Ir para o topo da lista    Shift   +   Home
+
+
+Desmarcar tudo       Ctrl    +     Alt    +      D                         Ir para o final da lista   Shift   +    End
+
+
+Abrir opções de filtro      Ctrl    +    Shift       +   L   ou   Espaço
+
+
+
+
+                                         Seleção de cadastros de produtos
+
+Selecionar tudo      Ctrl    +     Alt    +      T                         Ir para o topo da lista    Shift   +   Home
+
+
+Desmarcar tudo       Ctrl    +     Alt    +      D                         Ir para o final da lista   Shift   +    End
+
+
+
+Abrir opções de filtro      Ctrl    +    Shift       +   L   ou   Espaço
+
+
+
+
+                                         Seleção de cadastros de serviços
+
+Selecionar tudo      Ctrl    +     Alt    +      T                         Ir para o topo da lista    Shift   +   Home
+
+
+Desmarcar tudo       Ctrl    +     Alt    +      D                         Ir para o final da lista   Shift   +    End
+
+
+
+Abrir opções de filtro      Ctrl    +    Shift       +   L   ou   Espaço
+
+
+
+
+                              Seleção de cadastro de formas de pagamento
+
+Abrir opções de filtro      Ctrl    +    Shift       +   L   ou   Espaço
+                                     Lista de atalhos LBCGAS Cloud
+
+
+                                                 Seleção de cadastros de turnos
+
+Selecionar tudo       Ctrl     +     Alt        +         T                                       Ir para o topo da lista        Shift   +      Home
+
+
+Desmarcar tudo        Ctrl     +     Alt        +      D                                          Ir para o final da lista       Shift   +       End
+
+
+Abrir opções de filtro       Ctrl     +        Shift          +   L    ou      Espaço
+
+
+
+
+                                               Seleção de cadastros de clientes
+
+Selecionar tudo       Ctrl     +     Alt        +         T                                       Ir para o topo da lista        Shift   +      Home
+
+
+Desmarcar tudo        Ctrl     +     Alt        +      D                                          Ir para o final da lista       Shift   +       End
+
+
+Abrir opções de filtro       Ctrl     +        Shift          +   L    ou      Espaço
+
+
+
+
+                                      Seleção de cadastros de combustíveis
+
+Ir para o topo da lista      Shift    +         Home                  Abrir opções de filtro   Ctrl    +     Shift     +     L      ou       Espaço
+
+
+Ir para o final da lista     Shift         +        End
+
+
+
+                                Seleção de cadastros de despesas e receitas
+
+Selecionar tudo       Ctrl     +     Alt        +         T                                       Ir para o topo da lista        Shift   +      Home
+
+
+Desmarcar tudo        Ctrl     +     Alt        +      D                                          Ir para o final da lista       Shift   +       End
+
+
+Abrir opções de filtro       Ctrl     +        Shift          +   L    ou      Espaço
+                                     Lista de atalhos LBCGAS Cloud
+
+
+                                                        Repositório de arquivos
+
+ Selecionar tudo      Ctrl       +    Alt       +   T             Abrir opções de filtro    Ctrl       +    Shift       +       L       ou        Espaço
+
+
+ Desmarcar tudo       Ctrl       +    Alt       +   D
+
+
+
+                                                                Relação de lotes
+
+ Selecionar tudo      Ctrl       +    Alt       +   T             Abrir opções de filtro    Ctrl       +    Shift       +       L       ou        Espaço
+
+
+ Desmarcar tudo       Ctrl       +    Alt       +   D
+
+
+
+                                                                Cheques-troco
+
+ Abrir opções de filtro      Ctrl      +    Shift       +   L     ou      Espaço
+
+
+
+
+                                                                Seleção de Kits
+
+ Selecionar tudo      Ctrl       +    Alt       +   T                                         Ir para o topo da lista           Shift        +      Home
+
+
+ Desmarcar tudo       Ctrl       +    Alt       +   D                                         Ir para o final da lista          Shift        +       End
+
+
+ Abrir opções de filtro      Ctrl      +    Shift       +   L     ou      Espaço
+
+
+
+
+                                            Seleção de tipos de faturamento
+
+Selecionar tudo     Ctrl     +       Alt    +       T            Abrir opções de filtro    Ctrl    +       Shift    +       L       ou           Espaço
+
+
+Desmarcar tudo      Ctrl     +       Alt    +       D
+                                    Lista de atalhos LBCGAS Cloud
+
+
+                                           Relação de cheques disponíveis
+
+Ir para o topo da lista     Shift    +     Home                                  Ir para o final da lista     Shift         +       End
+
+
+
+                            Relacionamento de depósitos recebidos no caixa
+
+Selecionar tudo      Ctrl     +     Alt    +      T                           Desmarcar tudo           Ctrl   +       Alt       +     D
+
+
+
+
+                                                               Mix de produtos
+
+Selecionar tudo      Ctrl     +     Alt    +      T                              Ir para o topo da lista      Shift         +       Home
+
+
+Desmarcar tudo       Ctrl     +     Alt    +      D                              Ir para o final da lista     Shift         +        End
+
+
+Abrir opções de filtro      Ctrl     +    Shift       +    L    ou   Espaço
+
+
+
+
+                                                          Componentes de Mix
+
+Selecionar tudo      Ctrl     +     Alt    +      T                              Ir para o topo da lista      Shift         +       Home
+
+
+Desmarcar tudo       Ctrl     +     Alt    +      D                              Ir para o final da lista     Shift         +        End
+
+
+Abrir opções de filtro      Ctrl     +    Shift       +    L    ou   Espaço
+                                       Lista de atalhos LBCGAS Cloud
+
+
+                                                                       Fechamento de caixa
+
+Imprimir      Ctrl        +    Shift             +       i                                     Associar registro ao movimento                     Ctrl          +       Alt       +   N
+
+
+Importar dados WinCash                Ctrl           +       Alt           +         F6        Ir para o topo da lista       Shift            +          Home
+
+
+
+Atualizar lista de caixas fechados                   Ctrl          +           Alt    +   F5   Ir para o final da lista          Shift            +        End
+
+
+
+Importar novo caixa           Shift          +       F6                                        Abrir opções de filtro        Espaço
+
+
+
+Bloquear/Desbloquear caixa                   Shift           +         F10                     Transferir cheque          Ctrl           +        Alt           +   T
+
+
+
+
+                                             Seleção de tabelas de preços especiais
+
+Selecionar tudo      Ctrl        +       Alt             +       T                             Ir para o final da lista          Shift            +        End
+
+
+Desmarcar tudo       Ctrl        +       Alt             +       D                             Abrir opções de filtro            Ctrl         +         Shift       +         L
+
+
+Ir para o topo da lista       Shift          +           Home                                                                ou              Espaço
+
+
+
+
+                                        Definições de tabelas de preços especiais
+
+
+ Abrir opções de filtro         Ctrl             +       Shift         +         L
+
+
+                                ou           Espaço
+

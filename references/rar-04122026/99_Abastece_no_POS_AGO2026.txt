@@ -1,0 +1,45 @@
+ 99 ABASTECE: APLICAÇÃO DE DESCONTOS PELO LBCPOS
+                   GETNET E POS+
+      A partir das versões 10.17f Develop do LBCGAS e 49.25 do LBCPDV, é
+possível habilitar o POS para aplicação de descontos da 99 Abastece.
+
+OBS! Para o POS+ verifque as versões minimas necessárias: PDV v51.46 /
+LBCPOS v3.2.2 para GPOS700 / LBCPOS v3.1.2 para GPOS720 / LBCPOS
+v1.2.3 para GPOS760.
+
+No LBCGAS, em Utilitários > Configurações > Integrações > 99 Abastece,
+marque para “Solicitar código de desconto da 99 Abastece no LBCPOS”.
+
+
+
+
+A partir das versões 10.47t do LBCGAS e 51.77 do LBCPDV é possível definir
+as modalidades de pagamentos para as quais não deve ser permitida a
+utilização de descontos da 99 no POS. A restrição será aplicadas as
+modalidades selecionadas.
+
+Salve as configurações, exporte os dados, sincronize no PDV e reinicie o
+módulo POS Servidor - LBCPDV.
+       No POS, após selecionar o(s) abastecimento(s), na tela de selecionar a
+modalidade de pagamento, utilize a opção “Verificar desconto 99 Abastece”,
+informe o código e utilize o botão “Verificar”. Em seguida, o aplicativo
+recalculará o valor da venda conforme o valor do desconto.
+
+
+
+
+Caso tenha sido configurada alguma modalidade para não utilizar os descontos
+da 99, a mesma não será exibida para realização do pagamento.
+
+Selecione o tipo do pagamento e conclua o recebimento do abastecimento.
+
+OBS! No PDV o abastecimento ficará destacado em azul e será emitido assim
+como ocorre com os demais abastecimentos de POS. O desconto será
+destacado no cupom, independente de configuração.1
+
+
+
+
+1
+    Versão do documento: AGO/2026
+
