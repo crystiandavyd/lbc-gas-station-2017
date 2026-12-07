@@ -1,0 +1,17 @@
+ LBCGAS – INCLUSÃO DA MODALIDADE DE PAGAMENTO
+  NO RELATÓRIO DE CLIENTES POR TABELA DE PREÇO
+                    ESPECIAL
+
+        A partir da versão 9.95p do LBCGAS, incluímos a coluna Modalidade, no
+relatório Lista de Clientes por tabela de preço especial. A modalidade, é um
+requisito opcional que pode ser utilizado para a aplicação do preço especial para
+o cliente no LBCPDV.
+
+
+
+
+      Com a nova informação no relatório, é possível verificar quais
+modalidades estão vinculadas a tabela de preço especial no cadastro do cliente.
+Para acessar o relatório, clique no ícone da impressora, localizado no canto
+superior direito da listagem de cadastro de clientes.
+

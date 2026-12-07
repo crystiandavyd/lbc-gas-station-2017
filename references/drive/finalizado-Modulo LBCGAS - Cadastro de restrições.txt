@@ -1,0 +1,39 @@
+Modulo LBCGAS: Cadastros de restrições
+
+
+Este cadastro foi criado para permitir que seja incluído uma listagem de
+CPF/CNPJ que estará bloqueado para ser cadastrado no sistema LBCGAS e
+também no PDV restringindo por exemplo o recebimento de cheques
+provenientes de CPF/CNPJ.
+
+
+
+Pré-requisitos
+Para realizar esse processo é necessário que o cadastro de usuário tenha
+acesso Total a tela de cadastros de restrições.
+Disponível em Cadastros > Usuários > Perfil de acesso.
+
+
+
+
+Acesso ao menu de cadastros
+A tela de cadastros de restrições está disponível em Menu Cadastros >
+Cadastro de restrições.
+Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo,
+referente à lista de CPF/CNPJ com restrições.
+Nesta tela é possível visualizar os nomes contendo o detalhamento das
+informações CPF / CNPJ, nome, Status, EMP, Usuário responsável pela
+criação, Usuário última alteração.
+Caso usuário deseje realizar a visualização das informações por filtros é
+possível visualizar os dados da tela por CPF/CNPJ.
+Como criar um cadastro de restrições
+Para iniciar, na tela de cadastro aperte o botão INSERT do teclado. Será
+exibida a tela abaixo para que sejam informados os dados cadastrais.
+
+   •   CPF/CNPJ: informar número do cpf ou cnpj;
+   •   Nome: informar nome da pessoa física ou jurídica para identificação;
+   •   Status: Selecionar se o cadastro está em situação ativa ou inativa;
+   •   Observação: descrever alguma informação ao cadastrado que está
+       sendo criado;
+Após o preenchimento dos dados, o usuário deverá clicar no botão Salvar.
+

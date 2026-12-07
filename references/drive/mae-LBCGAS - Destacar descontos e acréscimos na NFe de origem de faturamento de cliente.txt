@@ -1,0 +1,22 @@
+       LBCGAS – DESTACAR NA NFE DE ORIGEM DE
+       FATURAMENTO DE CLIENTES DESCONTOS E
+      ACRÉSCIMOS PRATICADOS NA VENDA (PREÇOS
+                     ESPECIAIS)
+
+      A partir da versão 9.97c do LBCGAS, implementamos o destaque de
+descontos e acréscimos praticados na venda, nas notas fiscais emitidas com
+origem de um documento fatura.
+
+        Para habilitar a função, acesse Utilitários > Configurações >
+Movimentações > Emissão de notas fiscais e marque a opção conforme mostra
+a imagem abaixo. Anteriormente a configuração era aplicada apenas a notas
+fiscais de origem de saídas de mercadoria.
+
+
+
+
+      Habilitando a função de destaque de valores de descontos e ou
+acréscimos, também é possível utilizar uma segunda opção, que destaca o preço
+de venda praticado no cupom fiscal, ao invés de destacar o preço de tabela do
+combustível ou produto.
+

@@ -1,0 +1,19 @@
+    LBCPDV – CONSULTA DE CNPJ NA RECEITA FEDERAL,
+                 REALIZADA PELO F10
+       A partir da versão 47.45 do LBC PDV, é possível realizar consulta de
+CNPJ na receita federal. Para isso, acesse: LBC PDV > Tela do caixa > F10
+para identificar um cliente.
+
+
+
+
+Ao digitar o CNPJ e clicar no botão da Receita, o sistema buscará primeiro na
+base de dados de clientes cadastrados. Caso não encontre o CNPJ, realizará
+automaticamente a consulta na Receita Federal e preencherá os dados de
+forma automática.
+Ao informar um CPF e clicar no botão da Receita, o sistema consultará a base
+de clientes. Se o registro for encontrado, os dados serão preenchidos
+automaticamente. Caso contrário, será exibida uma mensagem orientando o
+preenchimento manual, uma vez que a consulta na Receita Federal está
+disponível apenas para CNPJ.
+

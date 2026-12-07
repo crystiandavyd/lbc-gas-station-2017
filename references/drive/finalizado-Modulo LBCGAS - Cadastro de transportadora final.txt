@@ -1,0 +1,73 @@
+Modulo LBCGAS: Cadastros de transportadora
+
+
+Este cadastro foi criado para cumprir uma exigência do SPED Fiscal para geração dos
+registros que tratam a movimentação de transportadora.
+
+
+Pré-requisitos
+Para realizar o cadastro das bombas é necessário que o cadastro de usuário tenha
+acesso Total a tela de cadastros de transportadora.
+
+
+Disponível em Cadastros > Usuários > Perfil de acesso.
+Acesso ao menu de cadastros:
+A tela de cadastros de transportadora está disponível em Menu Cadastros >
+transportadoras.
+
+
+
+
+Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo, referente à lista de
+transportadoras cadastradas.
+Nesta tela é possível visualizar as transportadoras já cadastradas contendo o detalhamento
+das informações Transportadora, Telefone.
+    Como criar um cadastro de transportadora
+
+    Para iniciar, na tela de cadastro aperte o botão INSERT do teclado. Será exibida a tela
+    abaixo para que sejam informados os dados cadastrais.
+
+•   Nome: razão social da transportadora;
+•   Código: código interno no sistema;
+•   CPF/CNJP: digitar número CNPJ/CPF que deseja cadastrar;
+•   Inscrição Estadual: número da inscrição estadual;
+•   Contato(s): nome do contato na empresa;
+•   Telefone: campo para informar número de contato;
+•   Endereço: campo para informar endereço da transportadora.
+   Após o preenchimento de todos os campos, basta clicar no botão Salvar para finalizar o
+   processo.
+
+o Também é possível realizar um cadastro de maneira automática. Para isso no campo
+  CNPJ/CPF caso for cadastro PJ digite o número do CNPJ e clique no ícone da receita ao
+  lado.
+o Digite o Código Captcha que será pedido e clique em ‘consultar’.
+
+
+
+
+o   Após efetuar consulta será carregado as informações principais para finalizar o cadastro.
+
+
+
+
+o Após o sistema consultar e trazer as informações de acordo com a Receita Federal, basta
+  clicar em “OK” na mensagem das informações retornadas e depois clicar em Salvar.
+    Importar cadastro de Transportadora em Excel no formato CSV
+    Além das informações exibidas na tela listagem de cadastros temos a opção de importação
+    de cadastro de transportadora em Excel no formato CSV, que deverá ser utilizada caso o
+    usuário opte por aplicar o cadastro das informações via planilha de dados.
+
+
+
+
+    Para realizar este processo o usuário deverá clicar sobre o botão “Importação” e será
+    exibida a tela abaixo:
+
+•   Arquivo de transportador a ser importado (CSV): Selecione o arquivo desejado no
+    formato CSV.
+•   Tipo de importação: Informe o tipo “Incluir novos” ou “Atualizar Existentes”.
+•   Processar: Após a parametrização dos campos clique na opção para processar a
+    importação.
+•   Gerar Template: Ao clicar nessa opção sistema irá gerar um Excel com a disposição dos
+    campos para importação conforme modelo abaixo.
+

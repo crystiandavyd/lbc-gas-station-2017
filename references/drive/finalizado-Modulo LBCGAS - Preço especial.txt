@@ -1,0 +1,116 @@
+Modulo LBCGAS: Preços Especiais
+
+
+Este cadastro a tem a função de possibilitar ao usuário criar uma tabela definindo um preço
+diferenciado a um determinado produto ou combustível e vincular essa tabela a um cliente
+correntista, afim de que essa alteração de preço seja aplicada ao mesmo quando o cliente
+for identificado na pista.
+
+
+Pré-requisitos
+Para realizar o cadastro de preço especial é necessário que o cadastro de usuário tenha
+acesso Total a tela de cadastros de Preços especiais.
+
+
+Disponível em Cadastros > Usuários > Perfil de acesso > Preços especiais.
+Acesso ao menu de cadastros:
+A tela de cadastros de preço especial está disponível em Menu Cadastros > Preços
+especiais.
+
+
+
+
+Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo, referente à lista de
+preços especiais cadastrados. Nesta tela é possível visualizar os preços especiais já
+cadastradas contendo a informação de identificação.
+Como Criar um novo Preço Especial:
+1- Para iniciar, na tela de cadastro aperte o botão INSERT do teclado ou utilizar o botão
+   “Novo (INS)”, localizado na parte inferior da tela. Será exibida a tela abaixo para que
+   sejam informados os dados cadastrais.
+
+
+   •   Identificação: campo onde deve ser informando o nome para identificação da
+       tabela de preço especial. Pode ser utilizado o nome do cliente ou uma descrição
+       do padrão do preço especial que será aplicado de modo a facilitar sua
+       identificação;
+
+
+   •   Cod. Rede: esse campo deve ser utilizado quando a tabela de preço especial for
+       utilizada dentro de outras empresas com cadastro unificado;
+
+
+   •   Senha para autorização do preço especial na pista (opcional):caso queria
+       controlar o lançamento no PDV digitar uma senha;
+
+
+   •   Permitir venda apenas dos produtos nesta tabela: marcar opção caso queira
+       controlar um preço especifico para um grupo de produtos.
+
+
+   •   Permitir que esta tabela de preços seja aplicada diretamente na bomba, a
+       partir da leitura de cartões com tecnologia RFID. (Disponível apenas para
+       concentradoras da Companytech, EZtech e VL Tech): marcar opção caso queira
+       que tabela seja enviada para automação para utilização do cartão RFID – Para
+       mais informações sobre o processo, acessar o manual de Alteração de preço por
+       RFID.
+   Clicar em Salvar;
+
+
+2- Clicar em Definição, onde abrirá uma nova tela que exibirá as definições que serão
+   aplicadas.
+3- Para iniciar a tela de definição aperte o botão INSERT do teclado. Será exibida a tela
+   abaixo para que sejam informados os dados da definição da sua tabela de preço
+   especial.
+   •   Tipo: campo onde você selecionará qual o tipo você deseja utilizar, pode ser:
+       COMBUSTIVEL, PRODUTO, GRUPO DE PRODUTO, SERVIÇO, GRUPO DE
+       SERVIÇO;
+   •   Descrição: carregar informações de cadastro de acordo com o que foi
+       selecionado no campo tipo;
+   •   Operação: campo aonde seleciona qual a operação que será realizada na sua
+       tabela de preço especial. Temos as opções: ACRÉSCIMO PERCENTUAL,
+       ACRÉSCIMO VALOR, VALOR FIXO, DESCONTO PERCENTUAL, DESCONTO
+       VALOR, PREÇO DE CUSTO, NENHUMA-PREÇO DE TABELA, ACRESCIMO
+       VALOR SOBRE PREÇO DE CUSTO, ACRESCIMO PERCENTUAL SOBRE
+       PREÇO DE CUSTO;
+   •   Valor da operação: Digitar o valor da operação de acordo com a opção
+       selecionada.
+
+
+
+
+   Clicar em Salvar para finalizar a sua definição de tabela de preço especial.
+Relatório
+
+
+Na tela de cadastro de preços especiais, também temos a opção de gerar um relatório para
+verificar a definição da tabela de preço especial, além de ser exibido a quais clientes essa
+tabela está vinculada.
+Para gerar esse relatório basta clicar no ícone de impressora localizada no canto superior
+direto da tela, ou utiliza o atalho ALT+ I.
+Após abrir a tela do relatório, você consegue selecionar qual tabela específica será gerada
+a informação ou pode gerar de todas as tabelas. Depois de processar o sistema irá gerar
+um Pdf com as informações desejadas.
+Opção de Alteração cadastral em lote
+Para iniciar, na tela de atualização em lote clique na opção ‘Atualização cadastral em lote’.
+Será exibida a tela abaixo para que sejam informados os dados cadastrais
+    •   Operação: campo aonde seleciona qual a operação que será realizada na sua
+        alteração cadastral em lote. Temos as opções: TODOS, ACRÉSCIMO
+        PERCENTUAL, ACRÉSCIMO VALOR, VALOR FIXO, DESCONTO PERCENTUAL,
+        DESCONTO VALOR;
+    •   Tipo: campo onde você selecionará qual o tipo você deseja utilizar, pode ser:
+        TODOS, COMBUSTIVEL, PRODUTO, GRUPO DE PRODUTO, SERVIÇO,
+        GRUPO DE SERVIÇO;
+    •   Descrição: carregar informações de cadastro de acordo com o que foi selecionado
+        no campo tipo exceto se for selecionado TODOS;
+    •   Alteração: selecione a operação entre ACRESCENTAR OU DECREMENTAR;
+    •   Valor: informe o valor a ser acrescido/decrescido ou fixado;
+Selecionar uma tabela ou mais cadastradas e preencher informações e clicar em
+Prosseguir ou apertar a tecla (F4) do teclado ou utilize o botão Prosseguir(F4) para
+seguir com a alteração.
+Para confirmar alteração clique em Registrar ou aperte (F4)
+
+
+
+
+ Será exibido a mensagem de confirmação da alteração.
+

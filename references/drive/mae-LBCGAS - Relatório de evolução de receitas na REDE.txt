@@ -1,0 +1,18 @@
+LBCGAS – RELATÓRIO DE EVOLUÇÃO DE RECEITAS NA REDE
+      A partir da versão 10.05v do LBCGAS, foi implementado no relatório de
+Receitas da rede, o tipo Evolução de receitas.
+
+
+
+
+        Com base nas empresas e receitas selecionadas na parametrização do
+relatório, será apresentada a evolução nos últimos 12 meses em relação a data
+base.
+
+Exemplo:
+
+
+
+
+                                      .
+

@@ -1,0 +1,15 @@
+   LBCGAS – DESCONTOS E ACRÉSCIMOS NO RELATÓRIO
+                  RESUMO DO DIA
+        A partir da versão 10.05n do LBCGAS está disponível um novo tópico no
+relatório Resumo do dia com informações dos Descontos e Acréscimos
+concedidos nos caixas. Para emitir o relatório, acesse a opção Relatórios >
+Resumo do dia, e marque a opção conforme mostra a imagem abaixo.
+
+
+
+
+       As informações do novo tópico são consolidadas por produto/combustível,
+tipo de desconto ou acréscimo, detalhando a quantidade total do combustível
+vendido, valor unitário e total pelo preço de tabela, valor unitário e total pelo preço
+de vendido, total em desconto ou acréscimo.
+

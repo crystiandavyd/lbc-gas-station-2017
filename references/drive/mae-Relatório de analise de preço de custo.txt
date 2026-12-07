@@ -1,0 +1,182 @@
+LBCGAS – Relatório Análise de preço de custo em rede
+      A partir da versão 9.93q Develop do LBCGAS está disponível a
+possibilidade de gerar o relatório de Análise de preço de custo em rede.
+
+       O objetivo principal deste relatório é fornecer uma compreensão clara e
+abrangente dos custos operacionais associados aos diferentes postos de uma
+rede. Ele visa avaliar o impacto financeiro e operacional de cenários hipotéticos
+nos quais um posto operaria com os custos de outro. Isso permite uma análise
+comparativa valiosa, possibilitando identificar áreas de eficiência, oportunidades
+de melhoria e potenciais riscos financeiros.
+
+      Disponível em Relatórios da rede > Análise de preço de custo. Na tela de
+geração temos as opções:
+
+      1. Empresas: Nessa tabela iremos selecionar as empresas que
+         desejamos analisar e indicaremos se possuem bonificação; Para
+         informar a bonificação basta dar 2 cliques sobre a linha que será aberto
+         um campo para digitação do valor.
+      2. Combustiveis: Nessa tabela iremos selecionar os combustiveis a
+         serem analisados;
+      3. Nessa tabela iremos selecionar o Tipo do relatório além de informar o
+         periodo a ser analisado;
+
+
+
+
+IMPORTANTE: Para o relatório funcionar corretamente, é essencial que o cadastro de
+combustível tenha a mesma "Descrição fiscal" em todas as empresas da rede.
+       Esse relatório tem como base as mesmas informações do relatório de
+“CUSTO, LUCRO e VENDA”. As tabelas para análise do tipo de relatório
+Analítico serão organizadas em planilhas distintas, abaixo segue a descrição de
+cada tabela e qual informação será fornecida.
+
+•   Tabela 1 - Custo/volume diário
+       o A tabela "Custo/volume diário" irá nos mostrar o custo e o volume de
+          venda de maneira diária dos combustíveis selecionados de cada
+          empresa.
+
+
+
+
+Observação: Algumas linhas do exemplo acima foram ocultadas apenas para
+facilitar a visualização; no arquivo gerado pelo sistema, todos os dias do período
+informado serão exibidos.
+•   Tabela 2 – Custo/Volume mensal
+       o A tabela " Custo/Volume mensal " mostra a média dos custos e os
+          volumes de venda dos combustíveis selecionados, essa exibição e
+          separada pelos meses de referência.
+
+
+
+
+•   Tabela 3 – Comparação de custo
+       o A tabela "Comparação de custo" analisa os custos totais mensais de
+          todos os combustíveis nos postos selecionados, com o objetivo de
+          determinar se sua empresa teria lucro ou prejuízo ao operar com o
+          mesmo preço de custo de outra empresa
+
+
+
+
+A seguir, apresentamos um exemplo que demonstra como é realizado o cálculo
+da diferença. Neste caso, iremos comparar as informações sobre o DIESEL
+COMUM do mês de janeiro de 2024, com foco na empresa 001.
+
+    1. Para obter o custo total da empresa 001, utilizaremos as informações de
+       CUSTO e VOLUME da nossa tabela 2 (Custo – Volume mensal). Assim,
+       multiplicamos o custo (5,1334) pelo volume (284835,87) e obtemos o
+       resultado na tabela 3 (1462176,455)
+2. Para calcular o preço de custo, simulando que a empresa 001 tenha
+   operado com o custo da empresa 002, seguiremos o mesmo princípio.
+   Utilizaremos as informações de CUSTO e VOLUME da nossa tabela 2
+   (Custo – Volume mensal), onde o volume (284835,87) corresponderá à
+   empresa 001 e o custo (5,1193) será o da empresa 002. O resultado será
+   apresentado na tabela 3 (1458160,269).
+
+
+
+
+3. Na coluna "Diferença", realizamos a subtração do resultado da empresa
+   001 (1462176,455) pelo resultado da empresa 002 (1458160,269). Se o
+   resultado for positivo, indica uma economia; se for negativo, indica um
+   prejuízo.
+
+
+
+
+   Observação: No exemplo anterior, fizemos a comparação apenas entre
+   duas empresas e um tipo de combustível. Caso seja selecionado um
+   maior número de empresas e tipos de combustíveis, será gerada uma
+   visão analítica comparando todas as empresas entre si, considerando as
+   informações de todos os combustíveis selecionados.
+•   Tabela 4 – Comparação Totalizada
+       o A tabela "Comparação Totalizada" fornece um resumo dos totais de
+          custo e volume de vendas de todos os combustíveis, apresentando
+          também uma coluna que desconsidera o volume de combustível
+          aditivado. A informação de custo e volume são obtidos somando todos
+          as informações listadas daquela empresa na tabela 2 (Custo/Volume
+          mensal).
+
+
+
+
+•   Tabela 5 - Comparação
+       o A tabela "Comparação" fornece um resumo final comparativo dos
+          preços de custo entre dois postos, revelando a diferença de custo em
+          reais para cada tipo de combustível.
+          Esse comparativo projeta um cenário no qual o Posto 1 pertenceria à
+          mesma bandeira que o Posto 2, e esses cenários são elaborados para
+          todos os postos.
+
+
+
+
+          Nessa tabela, são listados todos os combustíveis, e o valor mostrado
+          para cada combustível é extraído da coluna "DIFERENÇA" da tabela
+          3 (Comparação de custo). A informação de "TOTAL" é calculada
+          somando as diferenças de custo de todos os combustíveis.
+
+
+
+
+          Para obter o valor "EM CENTAVOS/LITROS" (-0,0003), calculamos
+          essa quantidade dividindo o TOTAL (-246,9289) pelo volume total
+          vendido daquela empresa (797617,856), sendo essa informação de
+          volume encontrada na tabela 4 (Comparação Totalizada).
+          Os campos “TOTAL SEM ADITIVADA” e “EM CENTADOS/LITRO
+          SEM ADITIVADA” segue o mesmo princípio, porém, é desconsiderado
+          os combustíveis aditivados.
+
+•   Tabela 6 – Comparação com bonificação
+
+       A tabela "Comparação com bonificação" tem como objetivo apresentar
+uma análise mensal comparativa entre os postos, demonstrando como teria sido
+se o Posto 1 operasse com os custos das demais empresas, seguindo um
+processo semelhante ao utilizado na nossa tabela 3. No entanto, neste cálculo,
+é considerada a bonificação informada na tela de geração do relatório.
+Para calcular esse valor, o sistema utiliza a seguinte fórmula: o custo mensal do
+combustível (informação obtida na tabela 3) é subtraído pela bonificação
+informada para aquela empresa multiplicada pelo volume (informação obtida na
+tabela 2).
+•   Tabela 8 – Comparação final
+       o A tabela " Comparação final " mostra o comparativo de custos de entre
+          todas as empresas previamente selecionadas, mostrando os cenários
+          onde o que aconteceria em cada empresa se tivesse operado com o
+          custo de outra.
+
+          Sendo assim, nessa comparação final exibimos:
+
+             ▪   A bandeira utilizada por aquele posto
+             ▪   Nome do posto.
+             ▪   Custo total: Valor da soma do custo total de todos os
+                 combustíveis selecionados e vendidos daquele posto no
+                 período informado.
+             ▪   Diferença de custo: Exibi a diferença entre o custo do posto com
+                 o do posto em foco.(A primeira linha está em branco, pois ela é
+                 a empresa em foco, a partir da segunda linha calculamos a
+                 diferença entre o custo da empresa em foco com o custo da
+                 segunda empresa.)
+             ▪   Bonificação total: Exibe o resultado da multiplicação entre a
+                 bonificação do posto com a soma de todos os volumes dos
+                 combustíveis selecionados daquele posto.
+             ▪   TOTAL(BONIF + DIF CUSTO): Exibe a soma das colunas
+                 DIFERENÇA DE CUSTO e BONIFICAÇÃO TOTAL.
+             ▪    EM CENTAVOS: Exibe o resultado da divisão entre a coluna
+                 TOTAL(BONIF + DIF CUSTO) com a soma de todos os
+                 volumes dos combustíveis selecionados daquele posto.
+             ▪   RESULTADO: Exibe um ranking se aquele posto foi melhor ou
+                 pior.
+
+
+
+
+     Para o relatório do tipo Sintético será gerado apenas a “Tabela 8 –
+Comparação final”.
+
+       IMPORTANTE: Para que o relatório ANALITICO seja gerado trazendo
+todas as telas de comparação é necessário que seja selecionado pelo
+menos 2 empresas. Caso seja selecionado apenas uma empresa o relatório
+trará apenas as informações referente a tabela 1 Custo/volume diário e a
+tabela 2 Custo/Volume mensal.
+

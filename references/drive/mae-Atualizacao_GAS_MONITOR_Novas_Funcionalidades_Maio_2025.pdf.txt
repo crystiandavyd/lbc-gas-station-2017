@@ -1,0 +1,72 @@
+      A partir do dia 28 de maio de 2025, uma nova atualização estará
+disponível para o aplicativo GAS MONITOR, tanto para dispositivos iOS quanto
+Android. Essa atualização traz melhorias importantes e novas funcionalidades,
+como:
+
+   •   Notificações push para alertas de aferições nos postos dos clientes;
+
+   •   Nova página de notificações,         com   painel   de   mensagens     e
+       configurações personalizadas;
+
+   •   Página interna dos postos com visualização detalhada das aferições por
+       unidade e turno;
+
+   •   Métricas de vendas por data, com acesso aos últimos 30 dias;
+
+   •   Aprimoramento no design e na usabilidade da aplicação.
+1. Notificações Push
+       Agora o aplicativo suporta notificações push relacionadas às aferições
+realizadas nos pontos de venda (PDV).
+
+Atenção: Para que as notificações funcionem corretamente, o LBCPDV deve
+estar atualizado para uma versão 47.35 ou superior.
+2. Página de Notificações
+      Foi adicionada uma nova página para visualização das notificações
+recebidas:
+
+  •   Um ícone de sino foi adicionado no topo da tela inicial. Ele muda de
+      aparência quando há novas mensagens.
+
+  •   Ao tocar no sino, você será direcionado para uma nova tela com todas as
+      suas notificações. É possível filtrar por: Novas, Últimos 7 dias ou Mais
+      antigas.
+
+  •   Nessa tela, também tem um ícone de engrenagem. Ali você pode
+      configurar quais tipos de notificações quer receber no seu celular.
+3. Página de Aferições por Posto
+        Nas páginas internas dos postos, agora há uma nova opção no menu
+inferior representada por um ícone de barril de combustível. Nessa seção, o
+usuário poderá visualizar todas as aferições realizadas em uma data específica,
+separadas por turno.
+4. Métricas de Vendas por Data
+
+       O aplicativo passa a exibir métricas de vendas dos últimos 30 dias:
+
+   •   Um ícone de calendário foi adicionado ao lado da barra de pesquisa na
+       página inicial.
+
+   •   Ao selecionar uma data no calendário, o usuário poderá consultar as
+       métricas daquele dia específico.
+Visualização no gráfico:
+
+   •   A data atual será representada com uma linha tracejada, indicando que
+       o dado ainda é uma projeção.
+
+   •   Datas anteriores serão exibidas com linha contínua, representando
+       dados consolidados.
+Importante: A data selecionada no calendário será usada como referência em
+todas as páginas da aplicação.
+
+Para retornar rapidamente à data atual, basta clicar no botão de "Atualizar"
+(ícone de seta circular) na página inicial.
+5. Melhorias no Design e Usabilidade
+
+   •   O menu principal agora fica fixo no rodapé (embaixo), do lado direito,
+       com ícone de três linhas.
+
+   •   Quando você clicar nele, o menu lateral abre com opções como Sair do
+       app e Tutorial.
+•   Em todas as telas internas, foi adicionado um botão com o ícone de uma
+    casa.
+    Clicando nele, você volta direto para a tela inicial.
+

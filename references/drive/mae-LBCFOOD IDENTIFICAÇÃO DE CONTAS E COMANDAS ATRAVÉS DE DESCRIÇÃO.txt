@@ -1,0 +1,30 @@
+  LBCFOOD – IDENTIFICAÇÃO DE CONTAS E COMANDAS
+              ATRAVÉS DE DESCRIÇÃO
+
+       A partir da versão 45.52 do LBCPDV em modo FOOD, incluímos um novo
+campo na tela de informações sobre a conta (comanda), permitindo ao usuário
+informar uma descrição para a mesma. Esta descrição pode em alguns exemplos
+para incluir o nome do consumidor, facilitando sua localização.
+
+
+
+
+      •   A utilização do campo não é obrigatória.
+      •   O campos de identificação da conta aceitar não apenas letras, mas
+          também números na descrição.
+      •   Não é possível utilizar a mesma descrição em contas diferentes até
+          que uma delas tenha sido fechada.
+      •   Através do botão “Registrar pedido”, na tela de inicio, também é
+          possível pesquisar uma mesa pela descrição além do número. Porem,
+          ao contrário do número da mesa/comanda, não é possível registrar
+          lançamentos em uma nova mesa utilizando uma descrição.
+      Ao acessar a lista de contas/mesas aberta, é possível verificar a descrição
+conforme consta na imagem abaixo.
+
+
+
+
+       Na tela de vendas do PDV, na listagem de comandas abertas a descrição
+também será exibida, permitindo ainda ao operador, localizar uma mesa pela
+descrição, desde que ela seja
+

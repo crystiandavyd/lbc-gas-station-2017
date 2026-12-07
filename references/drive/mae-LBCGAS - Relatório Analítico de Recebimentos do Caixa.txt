@@ -1,0 +1,19 @@
+  LBCGAS – RELATÓRIO ANALÍTICO DE RECEBIMENTOS DO
+                       CAIXA
+        A partir da versão 10.05G do LBCGAS, foi incluído um novo tipo no
+relatório de Fechamento de caixa, Recebimentos do caixa – Analítico (Excel).
+
+
+
+
+       O relatório acrescenta as informações data, turno, responável e data de
+liberação, que não são detalhadas no relatório sintético.
+
+
+
+
+        Além do relatório local, o novo tipo também pode ser acessado nos
+relatórios da rede, na opção Fechamento de Caixa > Recebimento de Caixa –
+Analítico, onde é incluído o número das empresas relacionadas.
+                                                                             .
+

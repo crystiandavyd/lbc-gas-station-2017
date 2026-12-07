@@ -1,0 +1,59 @@
+       LBCGAS – TABELA DE PREÇO ESPECIAL EM REDE
+
+       A partir da versão 9.95 do LBCGAS, há a possibilidade de salvar uma
+tabela de preço especial em rede. O objetivo é garantir a uniformidade de preços
+especiais em todas as empresas da rede, facilitando a gestão centralizada e
+evitando discrepâncias entre os preços dos produtos e combustíveis, além de
+melhorar a eficiência operacional e a consistência das informações.
+
+Pré-requisitos
+Para a correta utilização dessa função, é necessário:
+
+   •   Garantir que o cadastro dos produtos possua a mesma descrição e o
+       mesmo código em todas as empresas da rede.
+   •   Garantir que os combustíveis tenham a mesma sigla e o mesmo código
+       em todas as empresas da rede.
+
+Processo de Criação e Replicação
+1. Acesso à Tabela de Preço Especial
+
+   •   Acesse a aba "Cadastros" e selecione "Preços Especiais".
+   •   Com a tela de "Preços Especiais" aberta, utilize o botão "Novo" ou a tecla
+       INSERT para criar uma nova tabela.
+2. Preenchimento e Configuração
+
+   •   Preencha o campo "Identificação" com o nome da tabela.
+   •   Altere o campo "Registro Disponível" para a opção "Em todas as
+       empresas (REDE)".
+
+
+
+
+3. Salvamento e Replicação
+
+   •   Clique em "Salvar".
+   •   O sistema apresentará uma tela para selecionar em quais empresas essa
+       tabela será replicada com o cadastro ativo.
+
+
+
+
+      Com a tabela de preço especial criada e replicada nas empresas
+desejadas, use o botão “Definições” para ajustar as configurações conforme
+necessário.
+      Caso ainda haja alguma inconsistência de cadastro, seja de produto ou
+combustível, o sistema apresentará uma mensagem informando que não foi
+possível atribuir a definição da tabela de preço especial à empresa com
+divergência de cadastro.
+
+
+
+
+      Obs.: Para garantir a correta utilização da função de tabela de preço
+especial em rede, é imprescindível que todos os produtos e combustíveis
+cadastrados tenham a mesma descrição, sigla e código em todas as empresas
+da rede. Caso contrário, a replicação da tabela de preços poderá resultar em
+inconsistências e falhas. Certifique-se de que todos os cadastros estejam
+devidamente padronizados antes de iniciar o processo de criação e replicação
+da tabela de preço especial.
+

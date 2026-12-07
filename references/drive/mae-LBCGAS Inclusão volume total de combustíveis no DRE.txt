@@ -1,0 +1,13 @@
+LBCGAS – INCLUSÃO DO VOLUME TOTAL DE COMBUSTIVEIS
+     NO RELATÓRIO APURAÇÃO DE RESULTADOS
+       A partir da versão 10.05F do LBCGAS, o relatório de apuração de
+resultados passou a incluir, no bloco de receitas operacionais, o volume total de
+combustíveis vendidos durante o período.
+
+
+
+
+     Essa atualização visa proporcionar uma visão mais detalhada e precisa
+das operações, facilitando a análise de desempenho e contribuindo para a
+tomada de decisões estratégicas.
+

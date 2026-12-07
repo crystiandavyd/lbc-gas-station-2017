@@ -1,0 +1,131 @@
+Modulo LBC GAS: Cadastro de Fornecedores
+Este cadastro foi criado para ser para cumprir uma exigência do SPED Fiscal para geração dos
+registros que tratam as informações de fornecedores vinculados a notas de compra e contas a
+pagar.
+
+
+
+Pré-requisitos
+Para realizar o cadastro de fornecedor é necessário que o usuário tenha acesso Total a tela de
+cadastros de fornecedores.
+
+Disponível em cadastros > Usuários > Perfil de acesso.
+Acesso ao menu de cadastros:
+
+A tela de cadastros de fornecedores está disponível em Menu Cadastros > Fornecedores.
+
+
+
+
+ Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo, referente à lista de
+fornecedores cadastrados.
+Nesta tela é possível visualizar os fornecedores já cadastradas contendo o detalhamento das
+informações Fornecedor (razão social) e Telefone.
+Caso usuário deseje realizar a visualização das informações por filtros é possível visualizar os
+dados da tela entre os cadastros Ativos e Inativos.
+Como criar um cadastro de fornecedor:
+
+Para iniciar, na tela de cadastro aperte o botão INSERT do teclado. Será exibida a tela abaixo
+para que sejam informados os dados cadastrais.
+
+
+
+      Aba 1 - Informações cadastrais
+
+
+          •   Razão Social: campo para informar o nome da empresa fornecedora;
+          •   Código: Código interno do sistema;
+          •   Situação: ativo ou Inativo;
+          •   Registro disponível: o registro desse fornecedor deverá ser utilizado em todas as
+              empresas (REDE) ou apenas nesta empresa (LOCAL);
+          •   Conta contábil: campo para integração contábil;
+          •   Grupo: campo para informar a qual grupo o fornecedor pertence;
+          •   Contato: campo para informar nome dos contatos na empresa;
+          •   CNPJ/CPF: digitar número CNPJ/CPF que deseja cadastrar (obrigatório)
+          •   Inscrição Estadual: campo para informar o número da inscrição estadual
+              (obrigatório);
+          •   Enquadramento da empresa: OUTRO-COMUM/EPP (NÂO GERA CREDITO
+              ICMS) /MICROEMPRESA (NÂO GERA CREDITO ICMS);
+          •   Telefone: campo para informar o número do telefone;
+          •   Fax: campo para informar o número do fax;
+          •   Endereço: campo para informar o endereço;
+          •   Celular: campo para informar o número do telefone celular;
+          •   e-mail: campo para informar o e-mail do fornecedor;
+          •   Pagina web: campo para informar a página web;
+          •   Grupo utilizado na entrada de notas: Descrição de grupo especificamente para
+              tela no menu movimentos > entrada de notas;
+
+
+
+          •   Entradas NÃO geram contas a pagar: caso seja marcado quando for vinculado a
+              uma nota não será possível gerar contas a pagar;
+          •   Permitir lançamento de despesas/receitas para notas com os CFOP's
+              informados: caso a opção (entrada de notas não geram contas a pagar) seja
+              marcada, temos a opção de habilitar essa configuração que habilitará opção do
+              menu lateral ‘CFOP’ para especificar códigos CFOP para lançamentos na tela menu
+              movimentos que vão gerar contas a pagar;
+•   Não permitir realizar lançamentos manuais no contas à para este fornecedor:
+    somente se a configuração “Exigir a identificação do credor na inclusão de contas a
+    pagar” estiver habilitada em UTILITÁRIOS > CONFIGURAÇÕES > FINANCEIRO >
+    CONTAS A PAGAR (DESPESAS), será possível ativar essa opção no cadastro do
+    fornecedor;
+•   Pagamento exclusivo via TED, DOC.: ao marcar para esse fornecedor só será
+    permitido efetuar pagamento via TED, DOC;
+•   Ativar controle de REBATE: essa configuração tem o objetivo de permitir o
+    lançamento do valor de abatimento concedido pelos fornecedores no momento da
+    entrada da nota;
+•   Permitir entrada de notas fiscais SEM relacionar pedido de compra: A opção
+    somente estará visível se ativada a configuração de “Obrigar informar o número de
+    um pedido de compra na entrada da NF”, localizada em Utilitários > Configurações >
+    Movimentações > Entrada de notas;
+•   Entradas serão debitadas automaticamente: ao marcar será possível especificar
+    uma conta para acontecer o debito automático;
+
+
+•   Entradas deste fornecedor serão direcionadas para o local de estoque abaixo:
+    opção caso queira especificar um ponto de estoque para entradas desse fornecedor;
+•   Contribuição previdenciária sobre a receita bruta (SPED-Reinf): Opção para
+    especificar contribuição previdenciária caso gere o arquivo de reinf.
+     Aba 2-Observações
+
+     Essa aba é dedicada para preencher observações sobre o fornecedor caso necessário.
+
+
+
+
+Após o preenchimento de todos os campos, basta clicar no botão Salvar para finalizar o
+processo.
+o Também é possível realizar um cadastro de maneira automática. Para isso no campo
+  CNPJ/CPF caso for cadastro PJ digite o número do CNPJ e clique no ícone da receita ao
+  lado.
+o Digite o Código Captcha que será pedido e clique em ‘consultar’. o Após efetuar consulta
+   será carregado as informações principais para finalizar o cadastro.
+
+
+
+
+o Após efetuar consulta será carregado as informações principais para finalizar o cadastro.
+   o Após o sistema consultar e trazer as informações de acordo com a Receita Federal, basta
+       clicar em “OK” na mensagem das informações retornadas e depois clicar em Salvar.
+
+Importar cadastros via Excel
+Além das informações exibidas na tela listagem de cadastros temos a opção de importação de
+cadastro de Fornecedores em Excel no formato CSV, que deverá ser utilizada caso o usuário
+opte por aplicar o cadastro das informações via planilha de dados.
+
+
+
+
+Para realizar este processo o usuário deverá clicar sobre o botão “Importação” e será exibida a
+tela abaixo:
+
+   •   Arquivo de fornecedores a ser importado (CSV): Selecione o arquivo desejado no
+       formato CSV.
+   •   Registro disponível: o registro desse fornecedor deverá ser utilizado em todas as
+       empresas (REDE) ou apenas nesta empresa (LOCAL);
+   •   Importar somente fornecedores com CPF/CNPJ válido: ao utilizar essa opção o sistema
+       irá validar se o CPF/CNPJ está correto, e somente se essa informação estiver correta o
+       sistema irá realizar a importação dos dados.
+   •   Processar: Após a parametrização dos campos clique na opção para processar a
+       importação
+

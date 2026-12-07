@@ -1,0 +1,242 @@
+EVIDÊNCIAS AMPM
+Sumário
+CT01 – Configuração de Periféricos – PDV ....................................................................... 3
+CT02 – Configuração de Periféricos – Impressora de Etiquetas................................. 4
+CT03 – Configuração de Periféricos – Impressora Cupom Fiscal .............................. 5
+CT04 – Configuração de Periféricos – TEF / Pin Pad ..................................................... 6
+CT05 – Configuração de Periféricos – Leitor de Código de Barras ............................ 7
+CT06 – Configuração de Periféricos – Balança................................................................ 8
+CT07 – Configuração de Periféricos – Gaveta.................................................................. 9
+CT08 – Funcionários – Cadastro de Funcionário .......................................................... 10
+CT09 – Funcionários – Inativação de Funcionário ........................................................ 10
+CT14 – Vendas – Venda com Todos os Periféricos ...................................................... 11
+CT15 – Vendas – Produto Não Fracionado ..................................................................... 11
+CT16 – Vendas – Produto Fracionado .............................................................................. 11
+CT17 – Vendas – Venda Cruzada (Pista + JetOil) .......................................................... 12
+CT20 – Estoque – Atualização de Posição ...................................................................... 14
+CT21 – Compras – Entrada de Nota Fiscal ...................................................................... 15
+CT10 – Cadastro – Cadastro de Novo Produto .............................................................. 16
+CT11 – Cadastro – Vínculo de Produtos .......................................................................... 17
+CT12 – Cadastro – Acompanhamento de Vínculo ......................................................... 19
+CT28 – Transmissão – Envio de Produtos sem Vínculo.............................................. 20
+CT13 – Cadastro – Cadastro de Kit/Promoção IPIRANGA .......................................... 20
+CT18 – Vendas – Kits/Promoções IPIRANGA (Múltiplos EANs) ................................ 22
+CT18 – Vendas – Kits/Promoções IPIRANGA (Único EAN)......................................... 24
+CT01 – Configuração de Periféricos – PDV
+Objetivo: Ter recursos para configurar e habilitar o uso do dispositivo.
+
+   •   Através do caminho LBCGAS(Módulo de gestão) > Utilitários >
+       Configurações > Integrações > Ipiranga, o usuário tem acesso à interface
+       para configurar um novo PDV.
+CT02 – Configuração de Periféricos – Impressora de Etiquetas
+Objetivo: Ter recursos para configurar e habilitar o uso do dispositivo.
+
+   •   Através do caminho LBCGAS(Módulo de gestão) > Cadastros > Produtos
+       > Imprimir (Alt + I), o usuário acessa o Gerador de Etiquetas para
+       Gondolas, onde é possível configurar as dimensões da etiqueta e
+       escolher o modelo desejado. A tela permite ajustes de layout conforme a
+       necessidade da operação
+CT03 – Configuração de Periféricos – Impressora Cupom Fiscal
+Objetivo: Ter recursos para configurar e habilitar o uso do dispositivo.
+
+   •   O sistema possui compatibilidade com diversas marcas e modelos de
+       impressoras de cupom fiscal, como Jetway, Epson, Bematech, Daruma,
+       Elgin, Tanca, Sweda, Urano e Control ID, cada uma com parâmetros
+       específicos de configuração.
+       A configuração da impressora é feita diretamente por meio da definição
+       de parâmetros na aplicação LBCPDV, variando conforme modelo e tipo
+       de comunicação (USB, TCP/IP, ou emulação de porta COM). Exemplos
+       de parâmetros utilizados incluem:
+          o /SPOOLER para modelos como Jetway JP-800 e Epson TM T20x
+          o /HPRT58MM:USB para modelos genéricos térmicos de 58mm
+          o /MP4200HS:COM? para impressoras Bematech que emulam porta
+              COM
+CT04 – Configuração de Periféricos – TEF / Pin Pad
+Objetivo: Ter recursos para configurar e habilitar o uso do dispositivo.
+
+   •   A configuração do TEF é realizada através do módulo do PDV >
+       Configurações > TEF, onde é possível definir os parâmetros necessários
+       para o funcionamento do meio de pagamento eletrônico, conforme o
+       provedor utilizado(FISERV).
+       Quanto ao Pin Pad, o sistema realiza automaticamente a detecção dos
+       dispositivos conectados à máquina no momento da transação. Não é
+       necessário realizar configuração manual ou apontamento específico, já
+       que o dispositivo é acionado automaticamente durante o processo de
+       pagamento.
+CT05 – Configuração de Periféricos – Leitor de Código de Barras
+Objetivo: Ter recursos para configurar e habilitar o uso do dispositivo.
+
+   •   O sistema não requer configuração específica para o uso do leitor de
+       código de barras. Uma vez que o equipamento esteja homologado junto
+       a LBC e conectado ao computador, o funcionamento é imediato.
+       Na tela de vendas do LBCPDV, ao realizar a leitura do código com o leitor,
+       o sistema automaticamente preenche o campo de código do produto e
+       carrega os dados correspondentes, permitindo a inclusão no cupom sem
+       intervenção manual.
+CT06 – Configuração de Periféricos – Balança
+Objetivo: Ter recursos para configurar e habilitar o uso do dispositivo.
+
+   •   Através do caminho LBCGAS(Módulo de gestão) > Utilitários >
+       Configurações > Módulo do PDV > Balança, o usuário acessa a tela de
+       configuração do dispositivo. Nesta interface, é possível definir os
+       parâmetros necessários para a comunicação com a balança.
+       O sistema atualmente possui compatibilidade com os seguintes modelos:
+          o Filizola: Platina 15, BP6, CS15
+          o Toledo: Prix4, Prix3-FIT
+          o Bematech: SA110
+CT07 – Configuração de Periféricos – Gaveta
+Objetivo: Ter recursos para configurar e habilitar o uso do dispositivo.
+
+   •   Para que a gaveta seja utilizada no sistema da LBC, é necessário que ela
+       esteja    interligada  à      impressora    fiscal   ou   não     fiscal.
+       Além disso, na configuração do LBCPDV, o parâmetro de uso da gaveta
+       deve estar definido como “S” (Sim). Com essa configuração, o sistema
+       realiza a abertura automática da gaveta a cada transação finalizada,
+       conforme o comportamento esperado.
+CT08 – Funcionários – Cadastro de Funcionário
+Objetivo: Funcionalidade para cadastrar novas colaboradoras no PDV.
+
+CT09 – Funcionários – Inativação de Funcionário
+Objetivo: Funcionalidade para excluir/inativar colaboradoras no PDV.
+
+   •   A gestão de usuários é realizada através do caminho LBCGAS(Módulo de
+       gestão) > Cadastros > Usuários. Nesta tela, o usuário administrador pode
+       realizar a criação, edição e inativação de cadastros de colaboradores.
+CT14 – Vendas – Venda com Todos os Periféricos
+Objetivo: Realizar venda com todos os dispositivos disponíveis configurados.
+
+   •   Pendente
+
+CT15 – Vendas – Produto Não Fracionado
+Objetivo: Realizar venda do item descrito.
+
+   •   A venda de produtos não fracionados no LBCPDV é realizada de forma
+       simples, por meio da leitura do código de barras ou pela digitação do
+       código do produto. Como esses itens não exigem controle de peso, a
+       quantidade é registrada como unidade inteira, e o sistema calcula o valor
+       com base no preço unitário cadastrado.
+CT16 – Vendas – Produto Fracionado
+Objetivo: Realizar venda do item pesado na balança.
+
+   •   Para realizar a venda de um produto fracionado, é necessário,
+       inicialmente, marcar no cadastro do produto que ele deve ser pesado no
+       LBCPDV. Após essa configuração, ao realizar a pesagem na balança, o
+       equipamento gera um código de barras com as informações do peso e do
+       produto. O sistema interpreta esse código no momento da leitura e efetua
+       automaticamente a venda fracionada, de acordo com o peso informado.
+CT17 – Vendas – Venda Cruzada (Pista + JetOil)
+Objetivo: Realizar venda do item descrito.
+
+   •   Para realizar uma venda de um produto Pista + Jetoil, basta o usuário
+       selecionar por exemplo o abastecimento ou qualquer outro produto que
+       seja do grupo PISTA e mais um produto do JetOil. Exemplo: Gasolina +
+       Filtro de Oleo.
+CT20 – Estoque – Atualização de Posição
+Objetivo: De acordo com notas de entrada e vendas.
+
+   •   Através do caminho LBCGAS > Cadastros > Produtos > Ficha de
+       Estoque, o usuário tem acesso ao histórico completo de movimentações
+       do produto, contemplando tanto as entradas, originadas por notas fiscais
+       de compra, quanto as saídas, decorrentes das vendas realizadas no PDV.
+       A ficha apresenta os lançamentos de forma detalhada e cronológica,
+       permitindo a rastreabilidade e o acompanhamento preciso da posição de
+       estoque.
+CT21 – Compras – Entrada de Nota Fiscal
+Objetivo: (sem descrição).
+
+  •   A entrada de notas fiscais é realizada através do caminho LBCGAS >
+      Movimentações > Entrada de Notas. Nesta tela, o sistema disponibiliza
+      duas formas de lançamento:
+
+  1. Entrada manual – o usuário preenche os dados da nota diretamente no
+     sistema, como produtos, quantidades, valores e dados do fornecedor;
+  2. Importação via XML – o usuário importa o arquivo da NF-e, e o sistema
+     realiza automaticamente a leitura e preenchimento das informações com
+     base no conteúdo do XML.
+
+      Ambas as opções estão funcionais e cumprem o objetivo de registrar
+      corretamente as entradas de mercadorias, atualizando o estoque e
+      integrando com os demais processos operacionais e fiscais.
+CT10 – Cadastro – Cadastro de Novo Produto
+Objetivo: Funcionalidade para cadastrar novos produtos, incluindo EAN,
+descrição, preço e demais informações prioritárias para gestão.
+
+  •   Através do LBCGAS > Cadastros > Produtos, o usuário consegue incluir
+      novos produtos, preenchendo dados como EAN, descrição, preços,
+      informações fiscais e tributárias.
+CT11 – Cadastro – Vínculo de Produtos
+Objetivo: Recurso para que, na tela de cadastro do item, o VIP identifique se o
+produto já está vinculado e também faça o vínculo se necessário.
+
+   •   No caminho LBCGAS > Cadastros > Produtos, ao abrir um item já
+       vinculado à base da Ipiranga, é exibido um ícone da Ipiranga, indicando
+       que o produto está sincronizado.
+Ao cadastrar um novo produto com EAN já existente na base da Ipiranga,
+o sistema exibe uma mensagem solicitando a sincronização, permitindo
+ao usuário realizar o vínculo diretamente.
+CT12 – Cadastro – Acompanhamento de Vínculo
+Objetivo: Recurso para o VIP identificar em massa toda a base de produtos sem
+vínculo Ipiranga.
+
+   •   Através do caminho LBCGAS > Cadastros > Cadastro Ipiranga, o
+       usuário pode acompanhar e gerenciar todos os produtos vinculados ou
+       pendentes de vínculo com a base da Ipiranga.
+
+       A tela permite:
+
+          •   Visualizar produtos sincronizados e pendentes;
+
+          •   Realizar vínculo automático de produtos via código EAN;
+
+          •   Gerar relatórios em PDF ou Excel com:
+
+                 o   Lista de cadastros Ipiranga
+
+                 o   Produtos conciliados com o LBCGAS
+
+                 o   Cadastros bloqueados para venda
+CT28 – Transmissão – Envio de Produtos sem Vínculo
+Objetivo: Enviar no arquivo de vendas (AU) os produtos sem vínculos, com
+campo "CÓD PRODUTO" preenchido com 9999999999999 e demais
+informações referentes ao cupom fiscal.
+
+   •   Pendente
+CT13 – Cadastro – Cadastro de Kit/Promoção IPIRANGA
+Objetivo: Recurso para criar um kit promocional com vínculo aos kits
+promocionais Ipiranga.
+
+  •   No caminho LBCGAS > Cadastros > Produtos > Mix de Produtos, o
+      usuário tem à disposição a funcionalidade para criação de kits
+      promocionais vinculados aos kits da Ipiranga, com possibilidade de aplicar
+      para toda a rede. Nessa tela, é possível definir se o cadastro será de um
+      MIX de produtos ou de uma embalagem, conforme a necessidade da
+      operação.
+CT18 – Vendas – Kits/Promoções IPIRANGA (Múltiplos EANs)
+Objetivo: Realização do checkout no PDV e transmissão no arquivo de vendas
+(AU) com preenchimento do campo “cód produto” com o número do kit
+promocional. Ex.: Pão de queijo + café.
+
+   •   Após a criação do kit por meio do caminho LBCGAS > Cadastros >
+       Produtos > Mix de Produtos, o usuário deverá, na tela de vendas do PDV,
+       digitar "MIX" no campo de código do produto. Em seguida, será exibida
+       uma tela para seleção do MIX previamente cadastrado e a inclusão
+       individual de cada item que compõe o kit (por exemplo: pão de queijo +
+       café). Após a seleção do usuario o PDV segue para finalização da venda
+       e emissão do cupom.
+*Tela do LBCPDV de seleção do kit de produtos
+
+
+
+
+*Tela do LBCPDV de seleção dos itens que compõem o KIT
+CT18 – Vendas – Kits/Promoções IPIRANGA (Único EAN)
+Objetivo: Realização do checkout no PDV e transmissão no arquivo de vendas
+(AU) com preenchimento do campo “cód produto” com o número do kit
+promocional. Kit composto por produtos com EANs diferentes (ex.: 3 kit kats).
+
+   •   Após a criação do kit por meio do caminho LBCGAS > Cadastros >
+       Produtos > Mix de Produtos, o usuário poderá realizar a venda do kit no
+       PDV utilizando um único código EAN previamente vinculado ao MIX.
+       Nesse cenário, o kit é composto por itens com EANs distintos
+*Tela no LBCPDV de seleção dos itens que compõem o KIT
+

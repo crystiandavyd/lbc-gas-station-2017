@@ -1,0 +1,14 @@
+                LBCGAS – AJUSTES SPED FISCAL
+
+      A partir da versão 9.93z do LBCGAS, foram realizados os seguintes ajuste
+no arquivo EFD ICMS/IPI:
+
+   •   Tamanho do campo série do documento fiscal – Campo 07 (SER), do
+       registro C100, foi ajustado para fixar 3 dígitos o número de série do
+       documento fiscal, incluindo zeros a esquerda.
+•   Suprimir o valor das alíquotas de ICMS para NFe emitidas com CFOP
+    5929/6929 – Nas notas ficais emitidas em regime especial (COD_SIT
+    igual a 08), o valor da alíquota de ICMS também será zerado quando a
+    opção de suprimir valores nos registros C100 e C190 estiver marcada nas
+    configurações especiais do SPED Fiscal.
+

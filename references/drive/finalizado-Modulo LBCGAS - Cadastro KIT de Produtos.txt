@@ -1,0 +1,69 @@
+Modulo LBC GAS: Cadastro de Kit de Produtos
+
+
+O cadastro de Kit de produtos permite ao usuário selecionar dois ou mais produtos do
+cadastro afim de montar um kit, onde pode ser concedido um desconto pela compra ou
+inclusão de um produto a mais na compra do kit.
+
+
+Pré-requisitos
+Para realizar o cadastro de kit de produtos é necessário que o cadastro de usuário tenha
+acesso Total a tela de cadastros de kit de produtos.
+
+Disponível em Cadastros > Usuários > Perfil de acesso.
+
+
+
+
+Acesso ao menu de cadastros:
+A tela de cadastros de kit de produtos está disponível em Menu Cadastros > Kit de
+produtos.
+Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo, referente à lista de
+Kit de produtos cadastradas.
+Nesta tela é possível visualizar os kits de produtos já cadastradas contendo o detalhamento
+das informações Descrição do Kit, código e Venda R$.
+Caso usuário deseje realizar a visualização das informações por filtros é possível visualizar
+os dados da tela entre os cadastros Ativos e Inativos.
+Como Criar um cadastro de Kit de produtos:
+Para iniciar, na tela de cadastro aperte o botão INSERT do teclado. Será exibida a tela
+abaixo para que sejam informados os dados cadastrais.
+
+Aba 1. Cadastro
+• Descrição: descrição para fácil identificação do kit de produto na hora da venda no pdv;
+• Código de venda: código interno no sistema;
+• Exp.Pista: Selecionar se o cadastro do usuário será exportado para o PDV sim ou
+não;
+• Situação: Selecionar se o cadastro do kit de produtos está em situação ativa ou inativa.
+Para inserir um produto ao Kit clique no retângulo abaixo da descrição do produto e aperte
+INSERT do teclado. Será exibida a tela abaixo para que sejam informados os dados
+cadastrais do produto, lembrando que cada item do Kit deve estar cadastrado no “Cadastro
+de produtos”. Para mais informações acessar o manual de Cadastro de produtos.
+
+• Tipo: Selecionar o grupo de produtos que serão carregados do tipo PRODUTO ou KIT
+(já cadastrado anteriormente);
+• Descrição: carregar informações de cadastro de acordo com o que foi selecionado no
+campo tipo;
+• Preço de venda: preço que o produto será vendido no PDV;
+• Quantidade: quantidade de itens desse produto que serão vendidos no kit.
+Aba 2. Log
+Nessa aba será possível visualizar todas as alterações referentes ao cadastro de kit de
+produtos. Será exibido a data e hora que a alteração ocorreu, qual foi o usuário realizou
+além de mostrar todos os campos que a tela possui. Caso um campo sofra a alteração ele
+é exibido na coloração vermelha.
+
+
+
+
+Relatório
+Na tela de cadastro de kit de produtos, também temos a possibilidade de gerar 3 tipos de
+relatórios para auxiliar no dia a dia, são eles: Tabela de preços, Composição dos Kits e
+Composição dos kits com o preço de venda de seus componentes. Todos os tipos de
+relatórios são gerados em PDF tendo a possibilidade de selecionar para gerar também
+em Excel.
+Opções de configuração:
+
+Em UTILITÁRIOS > CONFIGURAÇÕES > MÓDULO PDV - KIT DE PRODUTOS no
+módulo gerencial (LBCGAS) poderá ser escolhida a opção para quando houver conflito
+entre o código do KIT e o código do produto, será exibida uma tela mostrando os
+envolvidos. Selecione a ação padrão para auxiliar o operador.
+

@@ -1,0 +1,179 @@
+          MANUAL
+
+
+INTEGRAÇÃO GESTÃO TRIBUTÁRIA
+          IMENDES
+
+
+
+
+           VERSÃO: 1.0.0
+
+           Agosto de 2024
+                        SUMÁRIO
+
+
+
+1. INTRODUÇÃO
+2. PRÉ-REQUISITOS
+3. CONFIGURAÇÃO
+4. PROCESSO DE UTILIZAÇÃO
+
+5. OBSERVAÇÕES
+         Controle de versão
+Versão    Responsável    Data atualização   Alterações
+
+1.0.0     Yam Santana    22/08/2024         Criação do documento
+                                 1. Introdução
+       Esta documentação detalha os passos necessários para ativar e
+configurar essa integração, além de orientar sobre o gerenciamento de acessos
+e a utilização do menu específico para consultas e sincronizações com a
+iMendes.
+
+       O objetivo é proporcionar uma ferramenta eficiente e segura para a gestão
+tributária, minimizando erros e otimizando o tempo gasto em processos fiscais.
+
+                               2. Pré-requisitos
+      Para realizar esse processo é preciso que o estabelecimento contenha os
+seguintes requisitos.
+
+          ● Licença de uso 5945 – IMENDES;
+          ● Versão do LBCGAS superior a v.9.97z Develop;
+                               3. Configuração
+       No LBCGAS, ativamos a integração com o iMendes através do menu
+Utilitários > Configurações > Integrações > iMendes.
+
+
+
+
+       Após confirmar que a integração está ativa, é necessário definir um CFOP
+de Entrada e Saída. O CFOP configurado servirá como base para as consultas
+realizadas junto ao iMendes. A partir da classificação tributária do produto, o
+CFOP retornado pelo iMendes será correspondente ao tipo de operação.
+
+        Além disso, é possível definir a quantidade de produtos a serem
+consultados por requisição. Caso nenhum valor seja especificado, o sistema
+utilizará o padrão de 300 produtos por requisição. (Essa configuração só pode
+ser acessada com a senha de manutenção do suporte técnico. Se houver a
+necessidade de alteração, por favor, entre em contato com o suporte.)
+       Para o correto funcionamento da integração, é necessário configurar o
+regime tributário. Essa configuração está disponível em Utilitários >
+Configurações > Sistemas > Regime Tributário, onde você deve selecionar
+entre Lucro Real ou Lucro Presumido.
+       Também é preciso definir o regime tributário na configuração da Nota
+Fiscal Eletrônica. Esta opção está disponível em Utilitários > Configurações >
+Nota Fiscal Eletrônica > NFe - Configuração, onde deve-se selecionar entre
+as opções: Simples Nacional, Simples Nacional (Excesso de Sublimite de
+Receita Bruta) ou Regime Normal.
+      Por fim, é possível gerenciar o acesso dos usuários ao Gestor Tributário
+iMendes em Cadastros > Usuários > Perfil de Acesso > Fiscal > Gestor Tributário
+iMendes. Nesta tela, você pode restringir o acesso dos usuários, bloqueando a
+possibilidade de consultar produtos, consultar itens não finalizados e sincronizar
+com o cadastro de produtos.
+                              4. Processo de utilização
+       Após ativar o módulo, o usuário tem duas opções para realizar a consulta:
+ a primeira é durante o processo de cadastro de um novo produto, e a segunda é
+ por meio da tela de Gestor Tributário.
+
+I.      Consultando os dados tributários de um novo cadastro de
+        produto
+
+      Na aba Cadastros > Produtos, agora na lateral esquerda da tela temos
+ um novo botão com a função “Consulta iMendes”.
+
+           Para que seja feita a busca dos dados tributários é necessário que o
+     usuário informe a descrição e o código de vendas (EAN).
+       Após o envio da consulta, se o produto for encontrado no cadastro da
+iMendes, serão retornados todos os dados tributários, incluindo: CST.E, CST.S,
+CFOP.E, CFOP.S, NCM, ANP, CEST, Alíquota ICMS, Base de Cálculo ICMS,
+Alíquota ICMS ST, Base de Cálculo ICMS ST, Alíquota IPI, CST.E PIS, CST.S
+PIS, Alíquota PIS, CST.E COFINS, CST.S COFINS, Alíquota COFINS, Alíquota
+ICMS Efetivo, Base de Cálculo ICMS Efetivo, Código de Benefício Fiscal, Isento.
+        Após o envio da consulta, se os dados não forem retornados pela
+iMendes, a consulta receberá o status de NÃO FINALIZADA e deverá ser
+acompanhada na opção "Gestor Tributário - iMendes", disponível no menu
+Fiscal.
+
+
+
+
+Obs.: Para os produtos que não foram localizados na base da iMendes, o usuário
+precisa acompanhar o processo na tela do Gestor Tributário. Esse
+acompanhamento é necessário, pois os dados tributários são enviados conforme
+o time de análise de tributos da iMendes verifica o cadastro.
+II.   Gestor tributário – iMendes
+      Na aba Fiscal > Gestor Tributário - iMendes, é possível visualizar todos
+      os produtos cadastrados.
+
+      Nesta tela, podemos ver:
+      • Coluna Seleção: Permite selecionar itens da listagem para serem
+        consultados.
+      • Descrição: Descrição do produto conforme consta no cadastro.
+      • Código de Venda: Código de venda do produto conforme registrado
+        no cadastro.
+      • Última Consulta: Data e hora do retorno da consulta realizada junto
+        à iMendes.
+      • Última Sincronização: Data e hora da última sincronização dos dados
+        retornados com o cadastro do produto no LBCGAS.
+      • Status: Situação do produto após a consulta:
+            o Finalizado: Quando os dados foram retornados pela iMendes.
+            o Sincronizado: Produto finalizado após sincronizar os dados
+                com o cadastro no LBCGAS.
+            o Pendente: Produto ainda não consultado na base de dados da
+                iMendes.
+            o Não Finalizado: Produto ainda não retornado pela iMendes.
+            o Devolvido: Produto não finalizado devido a descrição
+                incompleta.
+Na parte inferior da tela, temos os seguintes botões:
+
+•   Consultar Produtos Selecionados: Realiza a consulta com base nos
+    dados do produto e no perfil de consulta da empresa. Para selecionar
+    os produtos desejados, basta clicar com a barra de espaço ou usar os
+    comandos "CTRL + T" para marcar todos ou "CTRL + D" para
+    desmarcar todos.
+      •   Consultar Produtos Não Finalizados: Refaz a consulta dos produtos
+          que estão com o status de "Não Finalizados".
+
+
+
+
+      Obs.: Com a opção "Consultar Produtos Não Finalizados", não é
+necessário selecionar os produtos, pois o sistema realizará uma nova consulta
+automaticamente para todos os itens que estiverem com esse status.
+      •   Sincronizar Dados com Cadastro de Produtos: Este botão acessa
+          a tela de conciliação dos dados retornados pela iMendes com o
+          cadastro de produtos, onde serão exibidos todos os produtos com o
+          status de "Finalizado".
+
+
+
+
+     Na tela de conciliação, será exibida a lista de produtos retornados pela
+iMendes, juntamente com os respectivos campos fiscais do cadastro de produtos
+no LBCGAS. Os dados exibidos nessa tela estão de acordo com o retorno da
+iMendes.
+
+      Os campos exibidos em verde indicam que o dado enviado pela iMendes
+corresponde ao dado informado no cadastro do produto. Já os campos exibidos
+em vermelho indicam uma divergência entre o dado enviado pela iMendes e o
+dado registrado no cadastro do produto.
+
+     Ao posicionar o mouse sobre o campo, é possível visualizar uma
+comparação mostrando a informação presente no cadastro do produto.
+       Após a conferência dos dados encaminhados pela iMendes, ao clicar no
+botão "Sincronizar Produtos Selecionados", o usuário verá uma lista com os
+campos fiscais, permitindo que ele selecione quais deseja atualizar. Após clicar
+em Processar o sistema atualização dos dados tributários dos produtos
+selecionados.
+                           5. Observações
+•   Todos os dados tributários exibidos na sincronização foram fornecidos
+    pela iMendes. Se o usuário tiver alguma dúvida sobre as informações
+    apresentadas, deve entrar em contato diretamente com a iMendes.
+
+•   Aplicamos a mesma regra de atualização dos campos quando o registro
+    do produto está em REDE, incluindo o controle de replicação das
+    informações tributárias entre estados, se essa opção estiver ativada.
+
+•   No cadastro do produto, é possível visualizar o log das modificações
+    realizadas durante a sincronização.
+

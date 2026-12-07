@@ -1,0 +1,131 @@
+                              Reunião Fiscal 04/04/2025
+
+                                  Informativo DHS
+
+Data da reunião: 30/05/2025
+
+E-mails Fiscais - Maio de 2025
+
+
+
+1. E-mail 02/05/2025 – SEFAZ/SC
+
+Assunto: ATO DIAT nº 23/2025
+Resumo: A partir de 01/08/2025, varejistas em SC devem substituir a Nota Fiscal
+modelo 2 pela NFC-e (modelo 65). O uso do ECF deve ser cessado em até 360
+dias.
+   Link
+
+
+
+2. E-mail 06/05/2025 – SEFAZ/PR
+
+Assunto: Correio Circular SEF/DIAT nº 06/2025
+Resumo: Publicadas datas de ativação de campos na NF-e e NFC-e para
+informar benefícios fiscais usados pelo contribuinte.
+    Link
+
+
+
+3. E-mail 06/05/2025 (2º envio) – NF-e
+
+Assunto: Tabela cClassTrib
+Resumo: Divulgação da tabela de códigos de classificação tributária do IBS e
+CBS.
+   Link
+
+
+
+4. E-mail 07/05/2025 – ENCAT
+
+Assunto: Nota Técnica 2025.001 v1.0 – CNPJ Alfanumérico
+Resumo: Estabelece a criação de CNPJs alfanuméricos para documentos
+fiscais. Início previsto para julho de 2026.
+    Link
+5. E-mail 12/05/2025 – CT-e
+
+Assunto: Nota Técnica 2025.001 v1.02
+Resumo: Alterações no CTe, CTeOS e GTVe para adequação à Reforma
+Tributária do Consumo.
+    Link
+
+
+
+6. E-mail 16/05/2025 – SEFAZ/CE
+
+Assunto: NFC-e autorizada via SVRS
+Resumo: A partir de junho, a NFC-e no Ceará será autorizada pela SVRS.
+Ambiente de homologação já disponível. URLs fornecidas para ajuste dos
+sistemas.
+    Link
+
+
+
+7. E-mail 19/05/2025 (1º envio) – NF-e
+
+Assunto: Informe Técnico 2025.002
+Resumo: Nova versão da tabela cClassTrib referente à classificação do IBS e
+CBS.
+   Link
+
+
+
+8. E-mail 19/05/2025 (2º envio) – CT-e
+
+Assunto: Nota Técnica 2025.001 v1.03
+Resumo: Novas adequações no CTe, CTeOS e GTVe relacionadas à Reforma
+Tributária do Consumo.
+    Link
+
+
+
+9. E-mail 19/05/2025 (3º envio) – MDF-e
+
+Assunto: Nota Técnica 2025.001 v1.01
+Resumo: Ajustes de layout e regras de validação no MDF-e.
+   Link
+
+
+
+10. E-mail 22/05/2025 – SEFAZ/CE
+
+Assunto: URLs de produção da NFC-e via SVRS
+Resumo: Divulgação oficial dos endereços (produção e homologação) da NFC-e
+na SVRS. Alerta sobre a impossibilidade de retorno ao ambiente local.
+   Link
+
+
+
+11. E-mail 23/05/2025 – SEFAZ/CE
+
+Assunto: Decreto nº 36633/2025
+Resumo: Obriga a integração entre meios eletrônicos de pagamento e a emissão
+da NF-e/NFC-e, com interligação ao sistema emissor.
+   Link
+
+
+
+12. E-mail 27/05/2025 – IBPT
+
+Assunto: Nova Tabela IBPT v25.1.F
+Resumo: Tabela com vigência até 30/06/2025 já disponível para download.
+   Link
+
+
+
+13. E-mail 28/05/2025 (1º envio) – CT-e
+
+Assunto: Nota Técnica 2025.001 v1.04
+Resumo: Atualizações no CTe, CTeOS e GTVe referentes à Reforma Tributária do
+Consumo.
+   Link
+
+
+
+14. E-mail 28/05/2025 (2º envio) – NF-e
+
+Assunto: Nota Técnica 2024.003 v1.04
+Resumo: Inclusão de novos campos para controle do trânsito de produtos
+animais, vegetais e florestais. Correções em regras de validação.
+   Link
+

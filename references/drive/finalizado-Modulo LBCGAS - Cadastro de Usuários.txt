@@ -1,0 +1,76 @@
+Modulo LBC GAS: Cadastro de Usuário
+
+
+Este cadastro foi criado para o posto gerenciar os acessos e determinar quais opções seus
+funcionários terão acesso.
+
+
+
+Pré-requisitos
+Para realizar o cadastro das usuário é necessário que o cadastro de usuário tenha acesso Total a
+tela de cadastros de usuário na tela de cadastros de usuários
+Disponível em Cadastros > Usuários > Perfil de acesso.
+Acesso ao menu de cadastros:
+
+
+A tela de cadastros de usuário está disponível em Menu Cadastros > Usuários.
+Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo, referente à lista de
+usuários cadastradas.
+Nesta tela é possível visualizar os usuários já cadastradas contendo o detalhamento das
+informações Nome Completo, Login, COD, Perfil de acesso, Exp. PDV?.
+Como criar um cadastro de Usuário
+
+
+Para iniciar, na tela de cadastro aperte o botão INSERT do teclado. Será exibida a tela abaixo
+para que sejam informados os dados cadastrais.
+
+
+
+   •   Nome completo: informar o nome do usuário;
+   •   Login: informar o login do usuário que será utilizando no login;
+   •   Senha de acesso: senha do usuário para login;
+   •   Código: código interno no sistema;
+   •   Situação: Selecionar se o cadastro do usuário está em situação ativa ou inativa;
+   •   Perfil de acesso: Selecionar um perfil de acesso a ser atribuído a esse novo usuário;
+   •   Exportar PDV?: Selecionar se o cadastro do usuário será exportado para o PDV sim ou
+       não;
+   •   Departamento: selecionar um departamento existente ou criar um novo digitando no
+       campo EX: ADMINISTRAÇÂO /PISTA;
+   •   Função: selecionar uma função existente ou criar uma nova digitando no campo EX: AUX.
+       ADMINISTRATIVO /FRENTISTA / FRENTISTA CAIXA;
+   •   CPF: número de cadastro de pessoa física, informação precisa estar correta para salvar;
+   •   N° de PIS: informar o número do programa integração social;
+   •   C.T.P.S: informar o número da carteira de trabalho e previdência social;
+   •   Dt. admissão: informar data que usuário foi contratado no estabelecimento;
+   •   Celular: informar número do celular;
+   •   E-mail: informar e-mail;
+   •   Observações: campo disponível caso queira informar alguma observação sobre o usuário
+       que está sendo criado;
+Após preenchermos todos os dados cadastrais, basta clicar no botão de Salvar para finalizar o cadastro
+de usuário. Caso a empresa tenha mais de um posto, é possível utilizar o botão Salvar na REDE para que
+esse cadastro seja replicado nas outras emps.
+Gerenciamento de Perfil de acesso
+Em cadastro de usuário podemos definir e limitar as funções e ferramentas de cada um no
+sistema, utilizando o botão perfil de acesso, será aberto uma nova tela Definição de acesso
+exibindo todas as funções do sistema.
+
+
+
+Pré-requisitos
+Para realizar o gerenciamento de perfil de acesso é necessário que o cadastro não esteja
+bloqueado para realizar esse tipo de alteração nas configurações.
+Disponível em Cadastros > Usuários > Perfil de acesso.
+Para cada menu do sistema exibido na tela, defina o nível de acesso do usuário entre Total,
+Leitura e Negado, sendo total para livre acesso ao menu, leitura para somente visualização dos
+registros e negado para acesso restrito as funções. A esquerda da tela definição de acesso
+algumas opções de acesso do menu são exibidas, selecionando uma delas é possível limitar o
+usuário a realizar algum tipo de alteração mesmo que ela tenha acesso total as funções.
+Geralmente esta ferramenta é utilizada por empresas que já são bem definidas as tarefas de
+usuário, permitindo assim o maior controle do proprietário evitando fraudes.
+
+Clique no botão ‘Perfil de Acesso’ para exibir a tela abaixo.
+A clicar no botão verde, localizado no canto inferior da tela (Gerenciar perfis de acesso) será
+possível criarmos diversos perfis de acordo com a nossa necessidade. Com isso otimizamos o
+controle de informação que cada usuário poderá acessar além de facilitar a atribuição desse perfil
+de acesso aos usuários. Abaixo segue a tela de gerenciar perfis de acesso com alguns exemplos.
+

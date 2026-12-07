@@ -1,5 +1,5 @@
 name: "lbc-gas-station"
 title: "LBC Gas Station - Manual do Modulo Gerencial"
-description: "Use o manual de reciclagem do LBC Gas Station para explicar e executar procedimentos do modulo gerencial, como fechamento de caixa, medicao de tanques, entrada de notas e encerramento de periodo."
+description: "Use os manuais do LBC Gas Station e do LBC POS para explicar e executar procedimentos do modulo gerencial, do PDV, de integracoes e de relatorios de rede, como fechamento de caixa, medicao de tanques, entrada de notas, LBC POS e Gestor Tributario."
 category: "Work and knowledge"
 include_in_prompt: true

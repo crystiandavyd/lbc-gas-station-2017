@@ -1,0 +1,16 @@
+     LBCGAS – INCLUSÃO DA COLUNA RESPONSÁVEL NO
+           RELATÓRIO DE EMISSÃO DE NOTAS
+     A partir da versão 10.05g do LBCGAS, foi incluída a nova coluna
+Responsável pela emissão no relatório de Emissão de notas.
+
+
+
+
+       A implementação foi realizada no relatório local (ícone de impressora na
+tela de emissão de notas) e no relatório Emissão de notas da rede.
+
+
+
+
+                                                     * Disponível apenas no formato Excel.
+

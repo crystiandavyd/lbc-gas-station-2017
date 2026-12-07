@@ -1,0 +1,100 @@
+Modulo LBCGAS: Bonificação de Vendas
+
+
+Este recurso foi criado para atender às necessidades de várias empresas que desejavam criar
+incentivos para aumento do consumo de seus clientes. Através desta função será possível dar
+descontos e premiações a partir de regras facilmente definidas pelo gestor.
+
+
+
+Pré-requisitos
+Para realizar o cadastro de Bonificação de Vendas é necessário que o cadastro de usuário tenha
+acesso Total a tela de cadastros de Bonificação de Vendas.
+Disponível em Cadastros > Usuários > Perfil de acesso.
+Acesso ao menu de cadastros:
+A tela de cadastros de bonificação de vendas está disponível em Menu Cadastros > Bonificação
+de vendas
+
+
+
+
+Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo, referente à lista de
+Bonificação de Vendas cadastradas.
+Nesta tela é possível visualizar os tipos já cadastrados contendo o detalhamento das informações
+Descrição, Status e Disponível.
+Como criar um cadastro de Bonificação de Vendas
+Para iniciar, na tela de cadastro aperte o botão INSERT do teclado. Será exibida a tela abaixo para
+que sejam informados os dados cadastrais.
+
+
+
+   •   Situação: Selecionar se está ativo ou inativo;
+   •   Tipo de Produto: Selecionar o tipo de produto que será foco desta bonificação. As opções
+       são: Combustível, Produto, Serviço, Grupo de produto, Grupo de serviço e todos. No campo
+       seguinte, selecione o produto desejado para o tipo selecionado. Se o tipo selecionado for
+       todos, este campo estará desativado e a regra será aplicada a todos os itens vendidos;
+   •   Formas de pagamento onde a bonificação é autorizada: Você poderá definir as formas
+       de pagamento onde a bonificação é válida. Interessante para promoção de um ou alguns
+       tipos de pagamento (dinheiro, cartão de débito, etc);
+   •   Combustível: Informar o combustível / produto a ser aplicada a bonificação;
+   •   Descrição: Seleciona na lista o combustível / produto a ser aplicada a bonificação;
+   •   Validade: Informar por quanto tempo a regra de validação cadastrada ficará ativa
+   •   Registro Disponível: Definir se essa bonificação será Local ou em Rede;
+   •   Impressão do Vale Brinde é opcional: Marcar esta opção para deixar a definição de
+       imprimir ou não o cupom de bonificação a cargo do operador do PDV. Ele será perguntado
+       sobre isso antes da emissão. Se a opção estiver desmarcada, o vale brinde será impresso
+       automaticamente;
+   •   Aplicar desconto na emissão do Cupom Fiscal: Ao selecionar essa opção o desconto
+       será aplicado diretamente no cupom fiscal e não será impresso o vale brinde.
+Criando a regra da bonificação
+Lista das regras de bonificação existentes. Tecle INSERT para a criação uma nova regra.
+
+   •   Unidade referência: Defina se a bonificação será calculada a partir de um consumo
+       quantitativo (unidades/L/M3) ou por faturamento (R$).
+   •   Consumindo de (>=): Condição mínima de consumo, na unidade definida em “unidade
+       referência”, para aplicação desta regra.
+   •   Consumindo até (<=): Condição máxima de consumo, na unidade definida em “unidade
+       referência”, para aplicação desta regra.
+   •   Situação: Defina se a condição está ativa ou inativa.
+   •   Tipo de bônus: Selecione qual será o tipo do bônus. Escolha entre: Real, Unidade, Ponto,
+       Fixo.
+   •   Bônus de ... para cada: Quanto será dado, na unidade definida em “tipo de bônus”, para
+       cada “unidade de referência” consumida.
+   •   Texto a ser impresso no cupom do brinde ou descrição do brinde (se tipo de bônus =
+       fixo): Informe a descrição do brinde ou texto de instrução para sua retirada.
+
+
+EXEMPLOS DE REGRAS DE BONIFICAÇÃO
+Consumindo de 30 a 100L do combustível “Álcool Comum”, o cliente terá um “vaucher de desconto
+para seu próximo abastecimento” no valor de R$ 0,05 para cada litro consumido.
+Gastando de R$ 100,00 a R$ 500,00 em abastecimento de “Gasolina comum”, o cliente ganhará,
+a cada R$ 100,00 consumido, um vale de “Refrigerante em lata em nossa loja de conveniência”.
+
+
+
+
+Comprando de 4 a 12 litros de qualquer produto do grupo “Lubrificantes”, o cliente ganhará
+o “serviço de troca de óleo”.
+Relatórios cadastro de Bonificação de Vendas
+
+Temos também a opção de gerar três tipos relatórios “Listagem de todas as bonificações”,
+“Listagem de bonificações ativas” e “Listagem de bonificações Inativas”
+
+Para realizar este processo o usuário deverá clicar sobre o botão “Relatórios” e será exibida a tela
+abaixo:
+
+
+
+
+                         Exemplo de Listagem de todas as bonificações:
+
+
+
+
+                           Exemplo de Listagem de bonificações ativas:
+
+
+
+
+                          Exemplo de listagem de bonificações inativas:
+

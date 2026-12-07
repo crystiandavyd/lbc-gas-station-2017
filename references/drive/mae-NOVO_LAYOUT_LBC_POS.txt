@@ -1,0 +1,70 @@
+NOVO LAYOUT – LBC POS
+
+
+
+
+       VERSÃO: 1.0.0
+
+       Junho de 2025
+Sumário
+1. Objetivo.................................................................................................................................... 4
+2. Exemplo de telas do com o novo Layout ........................................................................... 4
+   2.1 Tela Inicial ......................................................................................................................... 4
+   2.2 Tela de Pagamento ......................................................................................................... 5
+3. Principais Melhorias Implementadas .................................................................................. 6
+4. Compatibilidade Temporária com o Layout Antigo ........................................................... 7
+5. Considerações Finais ............................................................................................................ 8
+Controle de versão
+
+Versão   Responsável     Data                 Atualizações
+
+ 1.0.0   Yam Santana   27/06/2025   Criação do documento.
+1. Objetivo
+       A remodelação do LBC POS tem como principal objetivo modernizar a
+interface do sistema, tornando-o mais intuitivo, acessível e visualmente
+agradável, além de proporcionar maior usabilidade e agilidade para os
+operadores. A atualização atende às necessidades identificadas em campo e
+visa facilitar a navegação entre todas as funcionalidades disponíveis no LBC
+POS.
+
+
+2. Exemplo de telas do com o novo Layout
+      2.1 Tela Inicial
+         •   Novo layout com design mais moderno, uso de ícones coloridos e
+             separação por categorias.
+         •   Interface adaptada para toque, com melhor legibilidade.
+         •   Organização das funcionalidades em blocos agrupados por tipo de
+             ação (pagamento, impressão, diferenciação de preço, etc.).
+2.2 Tela de Pagamento
+        •   Apresentação clara do produto abastecido, com destaque para
+            tipo de combustível, bico, valor e litragem.
+        •   Meios de pagamento organizados em botões visuais com ícones
+            representativos, facilitando a identificação.
+3. Principais Melhorias Implementadas
+4. Compatibilidade Temporária com o Layout Antigo
+       Durante o período de transição, os usuários ainda têm a opção de utilizar o layout
+antigo do LBC POS. Essa funcionalidade está disponível na tela de login do aplicativo,
+por meio do ícone com símbolo de paleta no canto superior direito.
+
+
+
+
+       Ao clicar no botão, será exibida uma tela de escolha, permitindo alternar para o
+design anterior temporariamente.
+
+Importante: Esta opção será desabilitada nas próximas versões. Todas as futuras
+atualizações serão disponibilizadas exclusivamente com o novo layout.
+Recomendamos que os usuários comecem a se adaptar ao novo modelo o quanto
+antes, garantindo assim uma melhor experiência e compatibilidade com as melhorias
+planejadas.
+5. Considerações Finais
+       A remodelação do LBC POS é um passo importante na evolução da
+plataforma. O novo layout:
+
+  •   Melhora a performance operacional.
+  •   Reduz erros de operação.
+  •   Aumenta a produtividade e satisfação dos usuários finais.
+
+      Essa nova experiência entrega um POS mais eficiente, amigável e
+preparado para futuras evoluções.
+

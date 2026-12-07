@@ -1,0 +1,100 @@
+Adquirentes e Terminais com Novo Layout do LBC POS
+       Este documento tem como objetivo informar quais adquirentes e terminais
+já estão operando com o novo layout do LBC POS, além daqueles que estão em
+processo de homologação ou com atualização prevista para breve.
+
+
+
+Terminais POS Homologados com novo layout
+
+      Terminal POS           Terminal POS     Adquirente LBCPDV     LBC POS
+
+
+
+
+                               SUNMI P2         Stone      v47.49     v1.3.0
+
+
+
+
+                           GERTEC GPOS720       POS +      v47.49     v3.0.0
+
+
+
+
+                           GERTEC GPOS700       POS +      v47.49     v3.2.0
+
+
+
+
+                           GERTEC GPOS760       POS +      v47.49     v1.1.0
+Terminais em processo de homologação junto a adquirente
+
+    Terminal POS       Terminal POS     Adquirente      LBCPDV LBC POS
+
+
+
+                          LIO V3            Cielo       v47.49   v3.0.0
+
+
+
+
+                          DX 8000       Cielo/ Getnet   v47.49   v3.0.0
+
+
+
+
+                         SUNMI P3          Getnet       v47.49   v3.0.0
+
+
+
+
+                         SUNMI P2          Getnet       v47.49   v3.0.0
+
+
+
+
+                      SMARTPOS N910        Getnet       v47.49   v3.0.0
+
+
+
+
+                     INGÊNICO APOS A8      Getnet       v47.49   v3.0.0
+Próximas terminais e adquirentes a receberem o novo layout
+
+       Terminal POS        Terminal POS       Adquirente    LBCPDV LBC POS
+
+
+
+
+                             SUNMI P2           Sicoob         -       -
+
+
+
+
+                           POSITIVO L400       Rede Card       -       -
+
+
+
+
+                         SAFRAPAY SMART
+                                                 Safra         -       -
+                             (A930)
+
+
+
+
+                           MODERNINHA
+                                               Pagseguro       -       -
+                         SMART (PAX A930)
+
+
+
+
+Observações Gerais
+
+   •    As versões mencionadas referem-se ao aplicativo LBC POS e ao LBC
+        PDV.
+   •    As datas de previsão podem sofrer ajustes conforme validações junto às
+        adquirentes.
+

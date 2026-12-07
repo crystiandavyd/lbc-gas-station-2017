@@ -1,0 +1,49 @@
+                LBCGAS – CADASTRO DE VEÍCULOS
+       A partir da versão 10.07d do LBCGAS, foi implementado o cadastro de
+veículos no sistema. O objetivo dessa atualização é permitir vincular mais
+informações ao cadastro de clientes, com informações adicionais sobre os
+veículos autorizados, além da placa e da descrição do veículo.
+
+       Para acessar este cadastro, vá ao menu Cadastros e selecione a opção
+Veículos. Na tela exibida, serão listados os clientes e veículos cadastrados a
+eles, com informações essenciais como frota, motorista, telefone, placa do
+veículo principal, status do cadastro e data de validade.
+
+
+
+
+       Não há limite para o vínculo de veículos a um cliente, e nesta tela cada
+veículo vinculado será exibido como um registro individual. Para cadastrar um
+novo veículo pressione a tecla INSERT.
+
+        Para iniciar o cadastro, inicialmente é preciso informar o cliente. Por
+padrão todo novo cadastro será realizado com o Status ATIVO, podendo ser
+inativado manualmente, ou bloqueado automaticamente quando o cadastro
+atingir a data de vencimento (ver campo Validade cadastro).
+       No campo Prestador, informe o nome da empresa prestadora do serviço.
+Em seguida informe os dados principais da Frota, Motorista e os dados do
+veículo.
+
+       Em Validade cadastro, você pode definir uma data limite para a
+disponibilidade do veículo no LBCPDV. Para utilizar essa função, após definir a
+validade, marque a opção “Bloquear a placa 1 automaticamente após o
+vencimento do cadastro de veículo”.
+
+      Assim como no cadastro de veículos do cliente, este formulário também
+permite definir a Senha para consumo no PDV.
+
+       Na Cadastro de veículos, é possível gerar um relatório de exportação via
+CSV com todos os dados dos cadastros realizados. Para acessar o relatório,
+clique no ícone de impressora no canto superior direito da tela.
+       No cadastro do cliente, é possível visualizar os veículos vinculados
+acessando a aba Comercial e clicando no botão Placas Cadastradas. No
+entanto, qualquer alteração ou exclusão de placas deve ser feita diretamente na
+tela de veículos.
+
+
+
+
+        Para personalizar o acesso dos usuário à tela de cadastro de veículos,
+utilize o Perfil de acesso dos usuários para permitir acesso total, somente leitura
+ou negado.
+

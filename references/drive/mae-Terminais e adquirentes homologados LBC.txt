@@ -1,0 +1,113 @@
+INFORMATIVO: TERMINAIS E ADQUIRENTES HOMOLOGADOS PARA LBC
+POS
+
+
+
+1. Objetivo
+
+Este documento tem como finalidade listar os terminais
+POS e adquirentes homologados para integração com o LBC POS,
+garantindo compatibilidade e funcionamento adequado para nossos
+parceiros e clientes.
+
+
+
+2. Terminais POS Homologados
+
+    Terminal POS      Terminal POS    Adquirente   Adquirente Adquirente
+
+
+
+
+                        SUNMI P2        Stone        Sicoob    Pagseguro
+
+
+
+
+                     GERTEC GPOS720     POS +          -           -
+
+
+
+
+                     GERTEC GPOS700     POS +      Rede Card       -
+
+
+
+
+                     GERTEC GPOS760     POS +          -           -
+ POSITIVO L400      Rede Card       -   -
+
+
+
+
+SMARTPOS N910         Getnet        -   -
+
+
+
+
+SAFRAPAY SMART
+                       Safra        -   -
+    (A930)
+
+
+
+
+   LIO V3 (Em
+                       Cielo        -   -
+  homologação)
+
+
+
+
+  MODERNINHA
+                    Pagseguro       -   -
+SMART (PAX A930)
+
+
+
+
+INGÊNICO APOS A8      Getnet        -   -
+
+
+
+
+      LIO V2
+                       Cielo        -   -
+ (Descontinuado)
+
+
+
+                     Software
+ VERIFONE C680     Express (Sitef   -   -
+                     Browser)
+3. Adquirentes Homologados
+
+       Adquirente                            Terminal POS
+            Cielo              LIO V2 (Descontinuado), LIO V3 (Em homologação)
+           Getnet              SMARTPOS N910, INGÊNICO APOS A8
+
+            POS +              GERTEC GPOS720, GERTEC GPOS700, GPOS 760
+
+          Pagseguro            SUNMI P2, MODERNINHA SMART (PAX A930)
+          Rede Card            GERTEC GPOS700, POSITIVO L400
+            Safra              SAFRAPAY SMART (A930)
+            Sicoob             SUNMI P2
+Software Express (Sitef Browser) VERIFONE C680
+            Stone              SUNMI P2
+
+
+
+
+4. Observações Importantes
+
+   •   LIO V3: Encontra-se em fase de homologação (previsão de
+       liberação em breve).
+
+   •   LIO V2: Modelo descontinuado – recomenda-se migração para
+       versões atualizadas.
+
+
+
+Nota: Este informativo está sujeito a atualizações conforme novas
+homologações são realizadas. Consulte sempre a versão mais recente.
+

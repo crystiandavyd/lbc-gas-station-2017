@@ -1,0 +1,20 @@
+LBCGAS – CONFIGURAÇÃO PARA PERMITIR LANÇAMENTO
+DE ITENS NA ENTRADA DE NOTA APENAS PELO SEU CÓDIGO.
+       A partir da versão 9.99 build 66 do LBCGAS, está disponível a
+configuração para permitir o lançamento de itens na entrada denotas APENAS
+pelo seu Código.
+
+      Essa configuração que tem como objetivo evitar erros de associação de
+produtos com descrições semelhantes e garantir maior precisão e eficiência no
+processo, forçando a busca pelo código de venda.
+
+      Disponível em Utilitários > Configurações > Movimentações > Entrada
+de notas > opção “Permitir lançamento de itens no corpo da nota APENAS
+pelo seu código”.
+
+
+
+
+Ativando essa opção, o campo 'Descrição' na inclusão e também na edição
+de itens na entrada de notas aceitará somente números.
+

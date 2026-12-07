@@ -1,0 +1,24 @@
+LBCGAS - CONFIGURAÇÃO PARA BAIXA AUTOMÁTICA DE
+  CARTÕES UTILIZANDO DADOS DA CONTA DESTINO
+           CONFORME XML DA BOAVISTA
+
+       A partir da versão 9.97 do LBCGAS, disponibilizamos uma nova
+configuração para a integração Boavista, que permite ao usuário definir que a
+conta destino utilizada para as baixas de cartões de crédito e débito, utilizem a
+informação do XML de pagamentos, independente da conta de destino
+configurada no cadastro da forma de pagamento.
+
+      Para ativar a configuração, acesse Utilitários > Configurações >
+Financeiro > Cartões de crédito/débito e marque a opção conforme destacado
+na imagem abaixo.
+
+
+
+
+A utilização dessa opção tem os seguintes requisitos:
+
+   •   Cadastro com conta bancária com nº do banco, agência e conta
+       preenchidos conforme consta na Boavista (Cadastros > Contas);
+   •   Despesa padrão para taxas administrativas vinculada ao cadastro do
+       cartão (Cadastros > Formas de pagamento).
+

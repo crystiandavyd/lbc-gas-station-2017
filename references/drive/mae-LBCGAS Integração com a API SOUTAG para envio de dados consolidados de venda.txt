@@ -1,0 +1,70 @@
+LBCGAS – INTEGRAÇÃO COM A API SOUTAG PARA ENVIO DE
+           DADOS CONSOLIDADOS DE VENDA
+                               (Documentação interna)
+
+
+       A partir da versão 9.97p do LBCGAS, foi implementada a comunicação
+com a API da SOUTAG para o envio automático dos dados de abastecimentos
+vinculados ao programa de fidelidade. O envio dos dados é realizado de maneira
+consolidada, com o total de abastecimentos do posto e detalhado por
+combustíveis. Além das informações sobre abastecimentos, o server do
+LBCGAS também envia alterações realizadas no cadastro de vendedores bem
+como os cartões RFid vinculados a eles.
+
+       Neste documento iremos detalhar o fluxo de envio de dados, a estrutura
+e origem da informações envidadas no Json de vendas e de vendedores.
+
+Fluxo de envio de dados
+
+      Utilizando o Server BI, são enviadas diariamente as vendas consolidadas
+por combustível e por posto, e o cadastro de vendedores entre as 01:00 e 06:00.
+O envio das informações de vendas tem como requisito a importação dos caixas,
+para garantir que toda a movimentação foi exportada, existem algumas regras e
+parâmetros que são utilizados:
+
+   •   As vendas são enviadas com D-2. Ou seja, no horário programado, serão
+       enviadas as informação de 2 dias anteriores a data atual.
+   •   Alem da última movimentação enviada, também serão enviadas
+       informações de 2 dias anteriores, garantindo assim que qualquer atraso
+       na importação dos caixas seja comtemplado em algum envio.
+   •   O envio é feito para todas as empresas que possuem o módulo SOUTAG
+       ativo.
+   •   A cada envio, é gravado no log “Thr_Soutag_MM-AAAA.LOG”, na pasta
+       COMIS de cada empresa, o retorno do sucesso ou eventuais falhas no
+       disparo da comunicação com a SOUTAG.
+   •   A cada envio, é gravado na pasta “…\COMISS\SouTAG”, o Json enviado
+       com as informações de vendas e vendedores. Nesta pasta sempre serão
+       armazenados os 7 ultimos arquivo enviados.
+   •   As informações sobre o cadastro de vendedores com cartão RFid
+       vinculados, são enviados apenas quando ocorre uma exportação para
+       o PDV, identificando assim que houve uma alteração no cadastro.
+Json de vendas consolidadas
+
+      As informações enviadas no Json, são baseadas no relatório sintético
+de Abastecimentos via SOUTAG. Abaixo um exemplo do Json, e das
+informações exibidas no relatório.
+
+
+
+
+IMPORTANTE: Caso o relatório esteja sem informações, devido à falta de
+importação de caixa é necessário revisar a importação antes do próximo envio.
+Para situações em que houve falha no PDV durante a integração com os
+abastecimento, tais vendas não serão visualizadas no relatório e
+consequentemente não serão enviadas na exportação.
+Json de vendedores
+
+      As informações enviadas no Json, são baseadas no cadastro de
+usuários e cartões RFID. Abaixo um exemplo do Json e as informações dos
+cadastros.
+
+
+
+
+Cadastro do usuário:
+
+
+
+
+Cadastro do cartão RFID:
+

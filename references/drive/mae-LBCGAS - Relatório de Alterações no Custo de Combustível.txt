@@ -1,0 +1,21 @@
+    LBCGAS – RELATÓRIO DE ALTERAÇÕES NO CUSTO DE
+                    COMBUSTÍVEL
+      A partir da versão 10.05j do LBCGAS, foi implementado um novo relatório
+no cadastro de combustíveis. Esse relatório apresenta informações detalhadas
+sobre o preço médio de custo dos combustíveis em um período específico.
+
+       Para acessar o relatório, clique no ícone de impressora na tela de cadastro
+de combustíveis e selecione a opção Acompanhamento de preço médio de
+custo.
+
+
+
+
+     As informações do relatório, são baseadas na aba LOG do cadastro de
+combustíveis.
+
+
+
+
+                                        .
+

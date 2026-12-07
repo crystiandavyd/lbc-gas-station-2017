@@ -1,0 +1,74 @@
+  Proposta para Customização de Software: Relatório de apuração de resultados DRE com
+                                     análise diária
+
+
+
+1. Introdução
+
+A LBC Sistemas tem o prazer de apresentar esta proposta ao Posto Campeão, para a
+customização e implementação do relatório de apuração de resultados DRE, no formato Excel,
+com os valores totalizados e organizados de forma detalhada por dia.
+
+2. Escopo do Projeto
+
+O projeto incluirá o desenvolvimento das seguintes funcionalidades no software:
+
+   •   Implementação do novo layout do relatório.
+   •   Implementação da apuração diária dos valores das receitas operacionais, CMV, lucro
+       operacional, receitas não operacionais, total de receitas, lucro bruto, despesas, lucro
+       liquido e investimentos, bem como seus respectivos subitens.
+
+Para o acompanhamento, desenvolvimento, testes e documentação será criado um time de
+projeto, composto por:
+
+   •   Tempo estimado do projeto: 20 horas
+   •   1 Product Owner
+   •   1 Desenvolvedor Júnior
+   •   1 Desenvolvedor Pleno
+   •   1 Desenvolvedor Sênior
+
+
+3. Distribuição de Horas
+
+As 20 horas do projeto serão distribuídas da seguinte maneira:
+
+Análise e acompanhamento do projeto: 4 horas.
+Desenvolvimento (8h Pleno + 2h Junior + 2h Sênior): 12 horas.
+Testes, homologações e documentação: 4 horas.
+4. Valores desta proposta
+
+O valor total proposto para este projeto é de R$ 2.360,00. Este valor, bem como o prazo de
+implementação, poderá variar em até 20%, dependendo das necessidades específicas que
+surgirem durante a fase de análise, desenvolvimento e homologação.
+
+5. Termos e Condições
+
+   •   Os prazos e custos estão sujeitos a ajustes com base nos requisitos e no escopo final
+       acordado.
+   •   Quaisquer alterações no escopo do projeto podem afetar o custo final.
+   •   O cliente deve designar um profissional de sua equipe que ficará responsável por
+       acompanhar o desenvolvimento, comprometendo-se a validar cada uma das entregas
+       no prazo máximo de 3 dias.
+   •   Os prazos serão confirmados após a aceitação desta proposta.
+   •   Consideraremos entrega final o momento da aprovação do teste supervisionado por
+       este profissional.
+   •   O pagamento será feito da seguinte forma: 30% do valor total quando o orçamento for
+       aprovado, equivalente a R$ 708,00. Posteriormente, 40% serão pagos ao entregar a
+       versão beta para validação e teste no ambiente do cliente, totalizando R$944,00 e 30%
+       serão pagos 15 dias após a entrega da versão oficial, totalizando R$ 708,00.
+
+Por favor, entre em contato conosco para discutir os detalhes deste projeto e confirmar a
+aceitação desta proposta. Estamos ansiosos para trabalhar com você para criar uma
+customização bem-sucedida no software LBCGAS que atenda às suas necessidades.
+
+Atenciosamente,
+
+Vitor Marum Cruz
+Analista de Projetos
+LBC Sistemas LTDA
+Av. Oscar Niemeyer, 288 - 9º Andar - Vale do Sereno
+Nova Lima - MG - 34.006-049
+yam.santana@lbc.com.br / http://www.lbc.com.br
+
+                            Belo Horizonte, 17 de janeiro de 2025
+

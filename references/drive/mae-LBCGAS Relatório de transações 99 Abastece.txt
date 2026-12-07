@@ -1,0 +1,104 @@
+   LBCGAS – RELATÓRIO DE TRANSAÇÕES 99 ABASTECE
+
+
+        A partir da versão 10.01v, está disponível o relatório “99 Abastece”. O
+relatório tem como principal objetivo fornecer uma análise detalhada das
+transações resultantes da integração, apresentando de forma analítica os
+valores brutos e líquidos de cada operação. Além disso, serão destacados os
+descontos aplicados, discriminando tanto o valor concedido pela 99 quanto o
+valor oferecido pela própria empresa, de forma a proporcionar uma visão clara e
+transparente do impacto financeiro de cada transação.
+
+      No menu “Relatórios”, acesse a opção “99 Abastece”. Este relatório tem
+como diferencial utilizar as informações da API de integração como de origem
+dos dados, possibilitando que antes da importação do caixa do PDV os
+descontos já possam ser visualizados pelo usuário.
+
+
+
+
+       Para possibilitar essa requisição, o relatório será solicitado à API de
+maneira assíncrona, onde o usuário irá informar o período desejado e o e-mail
+que receberá o relatório quando ele for retornado. Ao clicar em processar, será
+exibida a mensagem de confirmação abaixo e em instantes o destinatário irá
+receber o e-mail.
+        O e-mail será enviado com o assunto “Histórico das transações realizadas
+pela integração 99 entre (período solicitado) na empresa (nome da empresa)”,
+em seu conteúdo, além dos dados da empresa, serão discriminados os totais do
+relatório solicitado.
+
+
+
+
+      Para realizar o download do relatório, clique no botão indicado ou no link
+logo abaixo. É importante lembrar que o relatório ficará disponível para download
+em um período de 72 horas, após o prazo o mesmo deve ser solicitado
+novamente.
+
+      A seguir iremos detalhar os campos contidos no layout do relatório.
+Exemplo:
+
+
+
+
+Detalhamento das colunas:
+
+Gas Station ID: Código de identificação da empresa junto à 99.
+
+Company Name: Nome da empresa.
+
+Company Legal Name: Razão social.
+
+Cnpj: CNPJ da empresa.
+
+Attendant Name: Nome do vendedor.
+
+99 Bill Id: Código da transação na 99.
+
+Bill Time: Data e hora da emissão do cupom.
+
+Order Status: Status da solicitação.
+
+Invoice number: Número do cupom (Disponível apenas a partir da versão do
+45.80 LBCPDV).
+
+99 Discount Code: Código do desconto 99 utilizado no PDV.
+
+Total Order Amount R$: Valor total do abastecimento.
+
+Total Discounted Order Amount R$: Valor total com o desconto 99.
+
+Total Discount R$: Valor total do desconto concedido no abastecimento
+(empresa + 99).
+
+Total Station Discount R$: Valor do desconto concedido pela empresa
+
+Total 99 Discount R$: Valor do desconto concedido pela 99.
+
+Verify time: Data e hora da consulta do desconto.
+
+Verify Trace Id: Código de consulta do desconto 99.
+
+Confirm time: Data e hora da confirmação do desconto.
+Confirm Trace Id: Código de confirmação da utilização do desconto.
+
+Cancel time: Data e hora do cancelamento (caso o cupom venha a ser
+cancelado).
+* Para cupons com 2 ou mais itens, as informações acima serão apresentadas para a quantidade de itens vinculados ao
+cupom.
+
+
+Item Product Code: Código do combustível
+
+Item Total Amount R$: valor total do combustível
+
+Item Quantity: Volume do combustível
+
+Item Unit Price R$: Preço unitário
+
+Item Discount Amount R$: Total de desconto do item.
+
+Item Station Discount R$: Total de desconto do item concedido pela empresa.
+
+Item 99 Discount R$: Total de desconto do item concedido pela 99.
+

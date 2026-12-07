@@ -1,0 +1,13 @@
+    LBCPDV – COMPATIBILIDADE COM IMPRESSORAS DE
+                  BOBINA DE 58MM
+
+
+      A partir da versão 45.62 do LBCPDV, foi implementada a compatibilidade
+com impressoras não fiscais que utilizam bobina de 58mm (bobina de POS).
+
+
+
+
+     Para identificar o modelo de impressão, deve ser utilizado o parâmetro
+/HPRT58MM:[Porta de comunicação].
+

@@ -1,0 +1,57 @@
+Modulo LBCGAS: Cadastros de turnos
+
+
+O cadastro de Turnos tem como objetivo cadastrar e definir os caixas que poderão ser abertos no
+PDV ou até mesmo um caixa interno para controle da empresa.
+
+
+
+Pré-requisitos
+
+
+Para realizar o cadastro de turnos é necessário que o cadastro de usuário tenha acesso Total a
+tela de cadastros de Turnos.
+Disponível em Cadastros > Usuários > Perfil de acesso.
+Acesso ao menu de cadastros:
+
+
+A tela de cadastros de turnos está disponível em Menu Cadastros > Turnos.
+
+
+
+
+Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo, referente à lista de turnos
+cadastradas.
+Nesta tela é possível visualizar os turnos já cadastradas contendo o detalhamento das
+informações Caixa/ Turno.
+Caso usuário deseje realizar a visualização das informações por filtros é possível visualizar os
+dados da tela entre os cadastros Ativos e Inativos.
+Como criar um cadastro de turno
+Para iniciar, na tela de cadastro aperte o botão INSERT do teclado. Será exibida a tela abaixo
+para que sejam informados os dados cadastrais.
+
+
+
+Aba 1. Cadastro
+
+
+   •   Descrição: informar descrição de identificação do turno;
+   •   Início: informar horário que inicia o turno;
+   •   Fim: informar horário que finaliza o turno;
+   •   Conta Contábil: Conta Contábil utilizada para a integração contábil;
+   •   Situação: Selecionar se o cadastro do turno está em situação ativa ou inativa;
+   •   Exportar caixa para a pista: Selecionar se o cadastro do usuário será exportado para o
+       PDV sim ou não;
+   •   Estoque utilizado: Selecionar o local de estoque que esse turno será vinculado entre
+       DEPOSITO / PISTA / TROCA DE OLEO;
+   •   Venda de combustíveis NÂO permitida (LOJA): ao marcar opção esse cadastro de turno
+       somente poderá vender produtos de loja.
+Aba 2. Bicos permitidos
+Nessa aba será possível selecionar os bicos que serão permitidos para esse turno. Para fazer a
+seleção do bico, basta aperta a tecla de espaço do teclado.
+
+
+
+
+Após o preenchimento dos dados, o usuário deverá clicar no botão Salvar.
+

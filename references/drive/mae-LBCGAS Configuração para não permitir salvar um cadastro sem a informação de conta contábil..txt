@@ -1,0 +1,15 @@
+LBCGAS – Configuração para não permitir salvar um cadastro
+sem a informação de conta contábil.
+       A partir da versão 9.93f build 52 Develop do LBCGAS, está disponível a
+configuração para não permitir salvar um cadastro sem a informação de conta
+contábil.
+
+       O objetivo dessa configuração é garantir que todos os cadastros
+realizados no sistema estejam associados a uma conta contábil específica. Isso
+ajuda a manter a integridade dos dados contábeis, facilitando a contabilidade e
+o controle financeiro da empresa.
+
+       Localizado na aba Utilitários > Configurações > Sistema > Configurações
+gerais > opção “Não permitir salvar um cadastro sem informação de conta
+contábil”.
+

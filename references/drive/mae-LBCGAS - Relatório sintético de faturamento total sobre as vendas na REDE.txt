@@ -1,0 +1,12 @@
+ LBCGAS – RELATÓRIO SINTÉTICO DE FATUAMENTO TOTAL
+              SOBRE VENDAS DA REDE
+      A partir da versão 10.05x do LBCGAS, foi introduzido um novo relatório
+de vendas de produtos e combustíveis na rede.
+
+
+
+
+       Esse relatório, do tipo Custo, Lucro e Venda, apresenta uma visão
+consolidada do faturamento total das empresas (produtos e combustíveis), além
+de fornecer informações sobre o custo total e o lucro obtido no período analisado.
+

@@ -1,0 +1,28 @@
+LBCGAS – Fechamento de caixa: Configuração para bloquear a
+edição de caixas fechados após um determinado período de dias
+úteis.
+       A partir da versão 9.93w Develop do LBCGAS, foi implementada uma
+nova configuração de fechamento de caixa, com o objetivo de controlar e
+restringir as edições de caixas fechados após um determinado período de dias
+úteis.
+
+      A configuração tem como objetivo evitar alterações não autorizadas em
+caixas fechados, aumentando o controle e garantindo que apenas usuários
+específicos possam fazer edições após um determinado período de dias úteis.
+Ela também padroniza o processo em toda a rede, facilitando auditorias, e
+protege a integridade dos dados financeiros ao limitar o prazo para alterações.
+
+        Localizado na aba Utilitários > Configurações > Movimentações >
+Fechamento de caixa > opção “Permitir que APENAS os perfis de acesso
+abaixo selecionados façam alteração nos caixas fechados há mais de x dia(s)
+útil(eis).
+Regras de Configuração:
+  •   Estabeleça um período de 1 a 9 dias úteis em que todos os usuários
+      poderão realizar alterações nos fechamentos de caixas.
+  •   Após esse período, somente os usuários com perfis de acesso
+      específicos e selecionados na configuração poderão fazer alterações
+      nos caixas fechados.
+  •   Essa configuração também se aplica à opção de “CARTÕES” para
+      empresas que utilizam a conciliação de cartões.
+  •   A configuração será replicada para todas as empresas da Rede.
+

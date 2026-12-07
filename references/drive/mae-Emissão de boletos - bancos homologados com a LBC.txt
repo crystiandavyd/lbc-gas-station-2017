@@ -1,0 +1,48 @@
+               Bancos Homologados com LBC - Emissão Boleto
+ Código do Banco                       Nome do Banco                 Homologado
+                  1   Banco do Brasil S.A.                              Sim
+                 33   Banco Santander (Brasil) S.A.                     Sim
+                104   Caixa Econômica Federal                           Sim
+                107   Banco BOCOM BBM S.A.                              Sim
+                237   Banco Bradesco S.A.                               Sim
+                246   Banco ABC Brasil S.A.                             Sim
+                341   Itaú Unibanco S.A.                                Sim
+                422   Banco Safra S.A.                                  Sim
+                637   Banco Sofisa S.A.                                 Sim
+                748   Banco Cooperativo Sicredi S.A.                    Sim
+                756   Banco Cooperativo do Brasil S.A. - Sicoob         Sim
+                  3   Banco da Amazônia S.A.                            Não
+                  4   Banco do Nordeste do Brasil S.A.                  Não
+                 21   Banestes S.A.                                     Não
+                 25   Banco Alfa S.A.                                   Não
+                 41   Banco do Estado do Rio Grande do Sul S.A.         Não
+                 70   BRB - Banco de Brasília S.A.                      Não
+                 77   Banco Inter S.A.                                  Não
+                389   Banco Mercantil do Brasil S.A.                    Não
+                456   Banco MUFG Brasil S.A.                            Não
+                464   Banco Sumitomo Mitsui Brasileiro S.A.             Não
+                473   Banco Caixa Geral - Brasil S.A.                   Não
+                477   Citibank N.A.                                     Não
+                623   Banco PAN S.A.                                    Não
+                633   Banco Rendimento S.A.                             Não
+                652   Itaú Unibanco Holding S.A.                        Não
+                735   Banco Neon S.A.                                   Não
+                739   Banco Cetelem S.A.                                Não
+                741   Banco Ribeirão Preto S.A.                         Não
+                745   Banco Citibank S.A.                               Não
+                746   Banco Modal S.A.                                  Não
+                747   Banco Rabobank International Brasil S.A.          Não
+                751   Scotiabank Brasil S.A. Banco Múltiplo             Não
+                752   Banco BNP Paribas Brasil S.A.                     Não
+
+
+
+*O Banco do Estado de Pernambuco S.A. - BANDEPE (código 24), foi incorporado
+pelo Banco Santander.
+
+*O Banco SOFISA (código 637) trabalha com mais de 1 leiaute de Banco, entre eles
+ITAU, SANTANDER e outros. O padrão que a LBC está usando é o do Banco ITAÚ.
+
+Qualquer cliente que solicitar o SOFISA, deve ser orientado a entrar em contato com o
+banco e solicitar que o padrão seja do ITAU.
+

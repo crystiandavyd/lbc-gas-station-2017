@@ -1,0 +1,27 @@
+LBCGAS – SELEÇÃO SIMULTÂNEA DE PROVISIONAMENTO E
+  REGISTRO AUTOMÁTICO DE DESPESAS E RECEITAS NA
+               ENTRADA DE NOTAS
+       A partir da versão 10.11j do LBCGAS, será possível utilizar
+simultaneamente as configurações de provisionar o lançamento de despesas na
+entrada de notas junto com o registro automático de despesas/receitas
+referentes a descontos e acréscimos informado no pagamento de títulos.
+
+
+
+
+      Abaixo um resumo de cada configuração:
+
+Provisionar o lançamento de data de vencimento de uma despesa gerada
+a partir de uma NOTA DE ENTRADA – Esta opção permite informar data de
+vencimento para despesas relacionadas na NF de entrada, principalmente
+quando a despesa tem data de vencimento diferente da data do título de contas
+a pagar gerado pela nota.
+
+Registrar   automaticamente          despesas/receitas     referentes      a
+acréscimos/descontos informados no pagamento de títulos originados de
+compras – Essa configuração irá criar lançamento de despesas e receitas caso
+durante o pagamento do título da NF, forem lançados valores de juros, multa ou
+desconto. Além de criar os lançamento no conta a pagar e contas a receber, o
+LBCGAS também cria na nota o lançamento da despesa ou receita na terceira
+aba.
+

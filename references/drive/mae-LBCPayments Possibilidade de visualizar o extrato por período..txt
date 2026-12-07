@@ -1,0 +1,11 @@
+LBCPayments – Possibilidade de visualizar o extrato por
+período personalizado.
+       Está disponível uma nova funcionalidade no LBCPayments que permite
+visualizar o extrato por período personalizado (DE/ATÉ).
+
+       Com essa melhoria, você pode filtrar os dados do extrato de forma mais
+precisa, escolhendo o intervalo de datas que deseja consultar.
+
+       Acesse agora mesmo lbcpayments.com.br e aproveite essa novidade!
+Se tiver alguma dúvida, nossa equipe de suporte está pronta para ajudar.
+

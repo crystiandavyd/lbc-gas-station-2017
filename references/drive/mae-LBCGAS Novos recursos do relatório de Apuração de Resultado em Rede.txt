@@ -1,0 +1,38 @@
+       LBCGAS – NOVOS RECURSOS DO RELATÓRIO DE
+           APURAÇÃO DE RESULTADO EM REDE
+
+
+       A partir da versão 9.97r do LBCGAS, foram implementadas novas
+funcionalidades no relatório de apuração de resultados em rede. Agora, é
+possível incluir despesas relacionadas a impostos e investimentos, salvar
+modelos de filtros e acessar uma aba com o resumo da apuração das empresas
+no relatório.
+
+
+
+
+       No campos “Impostos sobre venda” e “Investimentos”, pressione “Insert”
+para vincular despesas que serão consideradas na apuração desses blocos do
+relatório.
+      Em “Modelos de filtros para o relatório”, o usuário poderá selecionar filtros
+dos campos de Despesas (Impostos sobre venda, Investimentos), e itens a
+serem desconsiderados para a apuração de resultados (Combustíveis, Produtos
+Despesas e Receitas).
+
+      Clicando em “Salvar”, será solicitado que seja definido um nome para o
+modelo seleção do filtro atual. Além disso, é possivel torna-lo público para outros
+usuários.
+
+
+
+
+        Para carregar o filtro de um modelo salvo anteriormente, clique no botão
+“Abrir”. Na listagem exibida, selecione o modelo de filtros que deseja utilizar.
+
+
+
+
+       Ao gerar o relatório será apresentada uma nova aba com os
+“Totalizadores” da apuração. Nela serão exibidos de maneira sintética, os
+valores apurados em cada bloco do relatório.
+

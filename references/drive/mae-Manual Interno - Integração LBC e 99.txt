@@ -1,0 +1,166 @@
+   MANUAL INTERNO
+INTEGRAÇÃO 99 ABASTECE
+
+
+
+
+         VERSÃO 1.0.1
+                            CONTROLE DE VERSÃO
+
+Versão    Responsável          Data                     Atualizações
+
+ 1.0.0   Vitor Marum Cruz   11/07/2024 Criação do documento.
+
+ 1.0.1   Vitor Marum Cruz   25/07/2024 Inclusão de novas configurações a partir das
+                                       versões 9.97m do LBCGAS e 45.61 do LBCDV:
+                                       - Restringir resgate de desconto para formas de
+                                       pagamento especificas.
+                                       - Restringir resgaste de desconto para apenas
+                                       um abastecimento por cupom fiscal.
+                            1. INTRODUÇÃO
+
+       O 99 Abastece é um programa de benefícios destinado a motoristas
+parceiros da 99. Através da integração com a LBC Sistemas, os descontos
+oferecidos pelo programa podem ser resgatados no LBPDV para compra de
+combustível em postos de gasolina parceiros.
+
+      Este manual tem o objetivo de auxiliar na ativação e utilização do
+módulo. Para encaminhar ao publico externo, favor utilizar o manual do
+usuário.
+
+
+
+                          2. PRÉ-REQUISITOS
+
+   •   Ativação do Server BI
+   •   Versão 9.93a ou superior do LBCGAS
+   •   Versão 45.27 ou superior do LBCPDV
+   •   Incluir o LBC AutConnector no diretório raiz do LBC Automação
+   •   Ativar a integração no LBCGAS
+   •   Token de ativação da integração 99
+
+
+
+                          3. CONFIGURAÇÕES
+                         3.1 Ativação do Server BI
+
+      Caso o Server BI ainda não esteja habilitado no servidor do LBCGAS, crie
+um atalho do executável do LBCGAS.exe com o parâmetro /BI.
+
+
+
+
+       Por padrão, o SERVER BI opera na porta 8835, podendo ser alterada
+caso necessário, incluído o número da porta precedido de “:” (exemplo:
+/BI:8836).
+                          3.2 Ativação da integração
+
+        Antes de realizar a ativação do módulo, é necessário solicitar o token de
+ativação do cliente junto ao setor de implantação. Em seguida, acesse o menu
+“Utilitários” do LBCGAS e na sessão Integrações, selecione a opção 99
+Abastece.
+
+       Faça a ativação da integração e informe o token do posto.
+
+
+
+
+       Nas “Regras adicionais” é possível utilizar os seguintes parâmetros:
+
+   •   Restringir desconto para as formas de pagamento selecionadas –
+       Utilize essa opção para limitar o desconto à formas de pagamento
+       específicas.
+   •   Limitar quantidade de itens por cupom – Utilize para limitar a
+       quantidade de abastecimentos por cupom para o resgate de desconto
+       junto à 99.
+
+       Após realizar as configurações e exportar para o LBCPDV, deve ser
+realizado ao menos um abastecimento e aguardar o intervalo de 20 min
+para que a carga inicial de dados seja enviada para a 99 antes de realizar o
+resgate de desconto no cupom.
+             3.2 Sincronização do cadastro de combustíveis
+
+       Para garantir o sincronismo do preço dos combustíveis do LBCGAS no
+portal da 99, implementamos uma rotina que envia os dados do cadastro de
+combustíveis, sempre que é realizada uma atualização de preço. Para isso, é
+necessário que todo o fluxo de atualização de preços seja realizado:
+
+
+    ATUALIZAÇÃO DO
+                              EXPORTAÇÃO DE           ALTERAÇÃO DE PREÇO
+     CADASTRO DE
+                            DADOS PARA O LBCPDV           NAS BOMBAS
+     COMBUSTÍVEIS
+                               4. UTILIZAÇÃO
+                    4.1 Registrando venda com desconto
+
+      Para realizar uma baixa de abastecimento utilizando o desconto da 99
+Abastece, o operador de caixa deve iniciar a venda selecionando o(s)
+abastecimento(s) na listagem de abastecimentos pendentes, registrar o
+pagamento (F11) e ao pressionar a tecla “Enter” para finalizar, será exibido a tela
+do programa de fidelidade da 99 solicitando que seja informado o código de
+desconto.
+
+
+
+
+       Após informar o código, pressione a tecla F4 ou clique no botão Registrar
+para que o LBCPDV realize a consulta com a 99 sobre o código informado pelo
+motorista. Caso queira finalizar a venda sem utilizar a integração pressione ESC
+ou clique no botão cancelar.
+        Ao consultar o código de desconto, o sistema irá retornar a mensagem
+confirmando o desconto concedido, recalculando os valores do cupom e
+solicitando que a forma de pagamento seja registrada novamente para finalizar
+a venda.
+
+
+
+
+        O valor do desconto obtido no abastecimento será destacado no cupom
+fiscal caso esteja assim configurado no LBCGAS.
+                        4.2 Cancelamento de venda
+
+      Caso seja realizado o cancelamento do cupom (F2), também é realizado
+o comando de cancelamento junto a 99 de maneira automática e sincronizada.
+Após a impressão do cupom de cancelamento o PDV irá realizar a comunicação
+com o aplicativo da 99 realizando o procedimento. É possível identificar essa
+etapa pela mensagem exibida na parte inferior da tela de vendas do LBCPDV.
+
+
+
+
+        4.3 Cancelamento de código por desistência do motorista
+
+       Em ocasiões em que o motorista desistir da utilização do desconto antes
+de finalizar a venda, ou seja, durante a confirmação da forma de pagamento
+após a consulta do desconto, será exibido ao usuário a mensagem informando
+que todo o lançamento do cupom será cancelado incluindo o desconto nele
+aplicado.
+                      4.4 Código invalido ou expirado
+
+        Existem situações em que o código informado pelo motorista pode estar
+inválido ou o tempo de utilização ter expirado, para ambas as situações, o PDV
+irá retornar as seguintes mensagens após a consulta.
+
+Quando código foi inválido:
+
+
+
+
+Quando código tiver expirado:
+                              5. Relatórios
+      Todos os descontos registrados através da integração serão detalhados
+no fechamento de caixa na aba “Descontos e acréscimos”.
+
+
+
+
+      Para analisar informações detalhadas em um determinado período, utilize
+o relatório analítico de “Descontos/acréscimos nos caixas” com a opção
+“Exportar dados para Excel”.
+
+
+
+
+Exemplo do relatório:
+

@@ -1,0 +1,35 @@
+      LBCGAS – RELATÓRIOS DE BOLETOS BANCÁRIOS
+       A partir da versão 10.01m do LBCGAS, foi adicionada a funcionalidade de
+impressão de relatórios na tela de controle de boletos bancários. Com essa nova
+opção, o usuário pode gerar e imprimir relatórios detalhados sobre os boletos
+emitidos, vencidos, pagos e a receber, filtrando-os por um período específico.
+
+      Para acessar a opção de impressão, clique no ícone da impressora, no
+canto superior direito da tela, ou acesse através do atalho Ctrl+i.
+
+
+
+
+      Os relatórios podem ser gerados em 4 variações:
+
+Boletos emitidos - Boletos com data de emissão dentro do período selecionado.
+
+Boletos pagos - Boletos com data de pagamento dentro do período
+selecionado.
+
+Boletos em atraso - Boletos que estejam com data de vencimento inferior a data
+atual e dentro do período selecionado.
+
+Boletos a receber - Boletos que estejam com data de vencimento superior a
+data atual e dentro do período selecionado.
+      Além dos tipos descritos anteriormente, o usuário deve informar o período
+de referência para o relatório e caso desejar, selecionar o filtro para incluir
+apenas boletos que tenham número de remessa.
+
+Exemplo de relatório no formato PDF.
+
+
+
+
+Exemplo de relatório no formato Excel.
+

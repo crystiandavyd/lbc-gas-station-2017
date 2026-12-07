@@ -1,0 +1,34 @@
+       LBCGAS – RELATÓRIO DE RETENÇÃO DE IRRF
+
+      A partir da versão 9.95 do LBCGAS, apresentamos o novo relatório de
+Retenção de IRRF. Disponível nos modelos local e em rede, o relatório traz a
+informações de NFs emitidas com retenção do imposto, dados dos clientes e
+faturamento que tiveram dedução do valor.
+
+                            Relatório em local
+
+
+
+
+                            Relatório em rede
+    Informações do relatório (disponível apenas no formato excel):
+
+
+
+
+•   EMP – Número da empresa de origem da NFe.
+•   Nº NFe - Número da NFe com valor de retenção destacado.
+•   Cliente - Razão Social do cliente conforme NFe emitida.
+•   CNPJ/CPF - CNPJ ou CPF do cliente conforme NFe emitida.
+•   DT Emissão - Data de emissão da NFe.
+•   Fatura - Número do faturamento vinculado a NFe (Quando houver).
+•   Vencimento - Vencimento da fatura vinculada a NFe (Quando houver
+    fatura vinculada).
+•   Pagamento - Data de pagamento da fatura (Será preenchido mediante
+    pagamento da fatura).
+•   CFOP - CFOP relacionado a NFe.
+•   Total da NFe - Valor total da NFe.
+•   Valor IRRF - Valor do IRRF destacado na NFe.
+•   Total pago - Valor pago da fatura (Será preenchido mediante
+    pagamento da fatura)
+

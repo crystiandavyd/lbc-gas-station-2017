@@ -1,0 +1,52 @@
+Manual de Instruções para Disponibilização de um App na
+SmartStore
+    Para disponibilizar um aplicativo na SmartStore, siga as instruções abaixo:
+
+  1. Solicitação de Assinatura e Publicação
+       •   Realize uma solicitação de assinatura e publicação junto ao
+           pessoal da Gertec.
+
+       •   Acesse o link: Gertec Solicitação.
+
+       •   Utilize o usuário: yam.santana@lbcsistemas.com.br e a senha:
+           Lbc@8776.
+
+  2. Preenchimento do Formulário
+       •   Resumo: Solicitação de assinatura
+
+       •   Homologação: Padrão
+
+       •   Certificado: Padrão
+
+       •   Smartstore: Sim
+
+       •   Aplicativo por Modelos de Dispositivos: Não
+
+       •   Exclusividade de Modelos na SmartStore: Não selecionar
+
+       •   Identificação da Versão: Preencher de acordo com a versão do
+           app
+
+       •   Empresa / Grupo MDM: LBC Sistemas LTDA / LBC MSitef (Os
+           dois campos são de preenchimento obrigatório)
+
+       •   Anexo: Subir o arquivo do app
+
+    Envie o formulário preenchido.
+3. Acompanhamento
+      •   Após o envio, será aberto um ticket.
+
+      •   Se não houver nenhuma inconsistência, o processo é rápido.
+
+      •   Caso haja algum problema, será reportado por e-mail, mas
+          também pode ser acompanhado através do menu "Solicitações".
+
+
+
+
+4. Suporte
+     • Se precisar de mais ajuda, entre em contato pelo número: +55 11
+          2575-1000 (WhatsApp da central de suporte da Gertec).
+      • Ou entre em contato com o técnico Fabrício pelo telefone: +55 11
+          99203-7617.
+

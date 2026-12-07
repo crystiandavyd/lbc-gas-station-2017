@@ -1,0 +1,76 @@
+     DOCUMENTAÇÃO DE
+DIVULGAÇÃO DO NOVO PORTAL
+           DFE
+Objetivo
+Esta documentação visa difundir o conhecimento sobre o Novo Portal DFE, que tem
+como principal objetivo armazenar e disponibilizar os XMLs de saída do posto, incluindo
+NFe, NFCe e SAT. O novo portal será acessado através do link
+https://portaldfe.lbc.app.br, substituindo o antigo portal https://lbc.dfecloud.com.br a
+partir de outubro de 2024.
+
+
+Transição de Portais
+O portal antigo (https://lbc.dfecloud.com.br/) continuará em operação contendo dados
+até setembro de 2024. A partir de outubro de 2024, o novo portal DFE
+(https://portaldfe.lbc.app.br/) será oficialmente utilizado e passará a receber dos
+documentos fiscais emitidos.
+Importante destacar que, se o cliente precisar acessar notas fiscais de setembro ou
+meses anteriores, ele deverá utilizar o portal antigo. O mês de setembro de 2024 é o
+período de transição, podendo haver dados de notas fiscais armazenados tanto no
+portal antigo quanto no novo portal. Essa distribuição dos dados de setembro pode
+variar de cliente para cliente, sendo possível encontrar todas as notas em um único
+portal ou distribuídas entre os dois.
+
+
+Usuário Master e Vinculação de Clientes
+No novo portal, haverá a implementação de Usuário Master. Os usuários com essas
+senhas terão permissões especiais, incluindo:
+
+- Vinculação de novos clientes ao posto quando for um novo usuário.
+- Priorizar a exportação de XMLs, caso seja necessário.
+
+*O processo detalhado de vinculação será divulgado em breve.
+
+
+Acesso ao Novo Portal DFE
+Os usuários poderão acessar o novo portal DFE com o mesmo e-mail e senha que
+utilizam no Portal LBC (https://portal.lbc.app.br). Para clientes que ainda não estão na
+nuvem, é necessário instruí-los a criar um cadastro no Portal LBC, garantindo assim o
+acesso ao novo Portal DFE.
+Perfis de Acesso
+No novo portal, existirão dois perfis principais:
+
+- Administrador: Este perfil permite que o responsável pelo posto libere acessos para
+novos usuários sem a intervenção da LBC.
+- Contador: O perfil de contador concede acesso somente à consulta dos XMLs.
+
+
+Funcionalidades do Novo Portal
+O novo portal DFE oferece várias funcionalidades que facilitam o gerenciamento das
+notas fiscais:
+
+- Download de XMLs: O usuário pode fazer o download dos arquivos XML das notas
+fiscais.
+- Visualização de Notas: A interface permite a visualização detalhada das notas fiscais.
+- Envio de XMLs por E-mail: Há a opção de enviar os arquivos XML diretamente por e-
+mail.
+- Relatório em Excel: O sistema permite a geração de um relatório em Excel contendo
+todas as notas fiscais dentro do período selecionado pelo usuário.
+
+Exportação de XMLs e Relatórios
+- Relatório com XMLs: Em breve, será possível gerar um relatório em Excel que incluirá
+os arquivos XML correspondentes. Essa funcionalidade está prevista para ser ativada
+na semana seguinte.
+
+- Exportação de XMLs: A exportação dos XMLs de um período selecionado ocorrerá
+sempre durante a madrugada. Quando o usuário solicitar o download, o sistema
+agendará a exportação, e o cliente receberá o link para download no dia seguinte por e-
+mail.
+- Exportação Automática: Será possível programar a exportação automática de XMLs
+em um dia específico do mês.
+
+Limitação de Downloads
+O download de XMLs é limitado a um período de 90 dias retroativos. Para notas fiscais
+mais antigas, o usuário deverá seguir um processo específico para solicitá-las, em breve
+será divulgado o processo oficial.
+

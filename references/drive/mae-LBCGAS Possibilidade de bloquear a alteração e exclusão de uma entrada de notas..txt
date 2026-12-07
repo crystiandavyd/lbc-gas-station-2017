@@ -1,0 +1,34 @@
+LBCGAS – Possibilidade de bloquear a alteração e exclusão de
+uma entrada de notas.
+      A partir da versão 9.93w Develop do LBCGAS, está disponível a
+configuração que permite ao usuário bloquear a alteração ou exclusão de uma
+nota.
+
+      O objetivo dessa configuração é bloquear a alteração e a exclusão de uma
+entrada de notas, garantindo a integridade e a segurança dos registros,
+prevenindo modificações ou exclusões não autorizadas que possam
+comprometer a precisão e a confiabilidade dos dados
+
+      Disponível em Cadastros > Usuários > Perfil de acesso > Movimentações
+> Entrada de notas > Bloquear - opção “Bloqueio de entrada de nota” e
+“Desbloqueio de entrada de nota”. / Habilitar – opção “Desbloqueio de entrada
+de notas realizado por QUALQUER usuário(a)”
+       Quando o usuário possuir permissão para bloquear e desbloquear uma
+nota, ao acessar Movimentações > Entrada de notas, o botão "Bloquear nota
+(F11)" será exibido. Ao utilizar esse botão ou pressionar a tecla F11, o sistema
+bloqueará a nota selecionada.
+
+
+
+
+      Após bloquear uma nota, é possível visualizar o usuário responsável pelo
+bloqueio. Para isso, basta pressionar a tecla "R" ou clicar no botão
+"Responsável" para acessar essa informação.
+       As notas bloqueadas serão exibidas com a cor cinza por padrão,
+permitindo que os usuários visualizem seus dados, mas não possam modificá-
+los. Para efetuar alterações, o usuário que bloqueou a nota deve primeiro
+desbloqueá-la. No entanto, se o usuário possuir a atribuição de "Desbloqueio de
+entrada de notas realizado por QUALQUER usuário(a)", poderá desbloquear a
+nota por conta própria, sem precisar solicitar a intervenção da pessoa que a
+bloqueou.
+

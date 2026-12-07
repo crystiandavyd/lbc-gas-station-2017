@@ -1,0 +1,47 @@
+  LBCGAS – VINCULAR TABELA DE PREÇOS ESPECIAIS NO
+              FATURAMENTO DE CLIENTES
+
+
+      A partir da versão 10.01x do LBCGAS, uma nova configuração foi
+implementada no cadastro de clientes, permitindo a vinculação de uma tabela de
+preços especial para o faturamento de cupons. Com essa definição ativada, o
+preço especial é aplicado automaticamente no faturamento, assegurando que o
+desconto ou acréscimo seja concedido somente quando a fatura é paga na data
+de vencimento.
+
+      Antes de realizar a configuração, é necessário revisar o cadastro das
+tabelas de preços especiais que serão vinculadas ao faturamento. É necessário
+entender que as tabelas utilizadas no faturamento não estarão disponíveis para
+serem utilizadas no PDV.
+
+      No cadastro da tabela de preço especial, marque a configuração “Permitir
+que essa tabela de preços seja utilizada apenas no faturamento de clientes”.
+Com isso a tabela ficará disponível para ser vinculada ao cliente na aba
+Faturamento.
+       Para tornar a configuração ainda mais customizável, é possível configurar
+valores de multa e juros específicos por itens da tabela, clicando no botão
+definições. Caso contrário prevaleceram os valores do cadastro do cliente.
+
+
+
+
+       O próximo passo é vincular a tabela ao cadastro do cliente. Na aba
+Faturamento, habilite a configuração (conforme mostra a imagem abaixo) e
+selecione uma tabela de preço especial previamente cadastrada.
+
+
+
+
+            (Podendo também ser utilizado para múltiplas tabelas)
+      Ao realizar o faturamento do cliente, conforme as definições de preços
+especiais vinculados ao seu cadastro, será concedido o valor de desconto ou
+acréscimo na fatura.
+
+
+
+
+      Se o pagamento da fatura for realizado fora da data de vencimento, o valor
+do desconto será desconsiderado e a multa calculada a partir do bruto da fatura.
+       No boleto emitido serão impressas as instruções para cobrança de multa
+e juros em caso de atraso.
+

@@ -1,0 +1,34 @@
+   LBCGAS – RELATÓRIO DE ANALISE DE COMPRAS DE
+                  COMBUSTÍVEIS
+
+       A partir da versão 9.97k do LBCGAS, disponibilizamos o novo relatório da
+rede, Análise de compras de combustíveis. O objetivo do relatório, é detalhar o
+volume e estoque dos combustíveis de acordo com a data base, além de exibir
+volumes previstos para entrega na mesma data e pedidos em aberto para
+entregas futuras.
+
+        Após selecionar as empresas e os combustíveis que deseja visualizar no
+relatório, informe a data base desejada.
+
+
+
+
+      O relatório será gerado exclusivamente no forma Excel seguindo o
+seguinte layout de informações:
+      Na primeira coluna, será destacada a data base de geração do relatório e
+os postos selecionados para a análise. Nas colunas de seguintes serão
+destacados os combustíveis com os seguintes detalhes:
+
+   •   Tanque: Volume total de cada tanque do combustível no posto.
+   •   Venda: Volume vendido na data de referência.
+   •   Estoque: Estoque do combustível na data de referência:
+
+
+   •   Entrega: Volume previsto para entrega com data de previsão igual ou
+       inferior à data de referência do relatório (Nesta coluna serão considerados
+       apenas pedidos em aberto, que não tenham nota de entrava vinculada a
+       ele).
+   •   Pedido: Volume previsto para entrega com data de previsão superior à
+       data de referência do relatório (Nesta coluna serão considerados apenas
+       pedidos em aberto, que não tenham nota de entrava vinculada a ele).
+

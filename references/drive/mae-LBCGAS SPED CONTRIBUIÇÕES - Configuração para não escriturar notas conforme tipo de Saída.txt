@@ -1,0 +1,25 @@
+LBCGAS – SPED CONTRIBUIÇÕES - Configuração para não
+escriturar notas conforme tipo de Saída.
+      A partir da versão 9.97m build 64 Develop do LBCGAS, está disponível a
+a opção para não escriturar notas fiscais eletrônicas conforme o tipo da saída.
+
+       O objetivo dessa configuração é permitir que o usuário gerencie a
+escrituração fiscal de notas que não devem ser incluídas no SPED
+Contribuições.
+
+      Localizado na aba Módulos > Sped PIS/COFINS EFD-Contribuições >
+Configurações > Opções para escrituração de NF’s por tipos de saída, utilize o
+botão "espaço" para selecionar os tipos de saída que não serão escriturados.
+
+
+
+
+      Caso alguma nota fiscal não seja escriturada devido a essa
+configuração, ao final da geração do SPED será exibido um alerta contendo
+o número, a data de emissão e o tipo de saída da nota, para verificação do
+usuário.
+
+      IMPORTANTE: É responsabilidade do contribuinte validar com sua
+contabilidade quais notas fiscais devem ou não ser escrituradas,
+garantindo a conformidade com a legislação fiscal vigente.
+

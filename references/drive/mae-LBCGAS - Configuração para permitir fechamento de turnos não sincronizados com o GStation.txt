@@ -1,0 +1,19 @@
+      GSTATION - CONFIGURAÇÃO PARA PERMITIR
+     FECHAMENTO DE TURNOS NÃO SINCRONIZADOS
+
+       A partir das versões 9.95o do LBCGAS e 45.49 do LBCPDV, foi
+implementada uma nova configuração no GStation permitindo ao usuário
+configurar exceções permitindo o fechamento de turnos que não tenham sido
+sincronizados com o modulo.
+
+       Para utilizar a configuração, acesse Utilitários > Configurações >
+Integrações > Gilbarco Prime Pay.
+
+
+
+
+      Após ativar o bloqueio de fechamento de caixas no LBCPDV para turnos
+não sincronizados, marque a opção “Selecione abaixo os turnos “Loja” que não
+serão bloqueados. A característica de turno loja, é definida através da opção
+“Venda de combustíveis NÃO permitir (LOJA)” no cadastro de turnos.
+

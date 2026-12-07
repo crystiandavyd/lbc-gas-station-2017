@@ -1,0 +1,49 @@
+Lbcgas - Exportação de Dados para Integração com WK Radar
+
+
+   1. Objetivo
+      Este documento tem como objetivo descrever o processo de exportação
+de dados para integração com o sistema WK Radar, por meio da geração de um
+arquivo em formato `.txt`, seguindo o layout padrão exigido pela plataforma.
+
+
+   2. Acesso à Funcionalidade
+     A funcionalidade está disponível no sistema através do seguinte caminho
+de menu: UTILITÁRIOS > EXPORTAÇÃO DE ARQUIVOS RADAR.
+
+Obs.: Necessário a licença 5721 - Integração contábil RADAR para ter acesso ao menu
+de exportação de dados.
+3. Parâmetros de Geração
+     Ao acessar a exportação, o usuário deverá preencher os seguintes
+parâmetros para realizar a exportação:
+
+- Selecionar as empresas desejadas;
+- Contas Bancárias: seleção das contas a serem consideradas na exportação.
+- Período: intervalo de datas dos lançamentos (inicial e final).
+- Critério de Exportação: opção de filtragem dos dados (ex.: Exportar receitas de
+combustíveis, produtos e serviços, exportar provisões de receitas e despesas,
+entre outros).
+
+Após a definição dos parâmetros, o sistema irá gerar um arquivo ‘.txt ’.
+4. Layout do Arquivo Exportado
+       O arquivo é gerado no formato `.txt`, com os campos separados por ponto
+e vírgula (;), obedecendo ao seguinte layout:
+
+
+
+
+5. Exemplo de Arquivo Gerado
+       Abaixo, segue um exemplo prático do conteúdo do arquivo `.txt` gerado
+pelo sistema:
+
+
+
+
+6. Considerações Técnicas
+- O separador de campos é ponto e vírgula (;). É fundamental não alterar essa
+estrutura para garantir a correta leitura pelo WK Radar.
+
+- Os dados contábeis (contas de débito/crédito e históricos) devem estar
+previamente cadastrados no Lbcgas e compatíveis com a estrutura esperada no
+ambiente WK Radar.
+

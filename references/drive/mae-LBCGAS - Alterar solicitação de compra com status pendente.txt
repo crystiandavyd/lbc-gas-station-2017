@@ -1,0 +1,13 @@
+   LBCGAS – ALTERAR SOLICITAÇÃO DE COMPRA COM
+                STATUS PENDENTE
+
+        Com o objetivo de otimizar a operação do modulo Gestão de Compras, a
+partir da versão 9.97e será possível editar solicitações de compra que estejam
+com o status PENDENTE.
+
+
+
+
+      Após a alteração, os dados da solicitação serão reenviados ao portal para
+poderem ser aprovadas e incluídas a uma cotação de preços.
+

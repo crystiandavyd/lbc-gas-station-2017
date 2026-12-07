@@ -1,0 +1,220 @@
+Módulo LBCGAS: Movimentação Bancária
+Esta opção do menu financeiro tem por função mostrar todo o registro das contas bancarias
+exibindo o resultado final de toda a movimentação financeira, portanto todo
+pagamento/recebimento devem ser registrados criteriosamente.
+
+
+
+Pré-requisitos
+Para utilizar a movimentação bancária é necessário que se tenha uma conta cadastrada no
+sistema. Para mais informações, acesso o Manual de cadastro de Contas:
+ https://lbc.movidesk.com/kb/article/248678/modulo-lbc-gas-cadastro-de-contas.
+
+Além de possuir uma conta cadastrada no sistema, também é necessário que o cadastro de
+usuário tenha acesso Total a tela de movimentação bancária.
+
+Disponível em Cadastros > Usuários > Perfil de acesso.
+Além do acesso a tela de movimentação bancária, é preciso ter atenção com algumas
+configurações onde podemos habilitar ou bloquear algumas funcionalidades na movimentação
+bancária. Caso o nosso usuário não esteja conseguindo realizar algum processo, possivelmente
+essa funcionalidade deva estar bloqueada no seu perfil de acesso.
+
+Disponível em Cadastros > Usuários > Perfil de acesso > Financeiro > Movimentação bancária.
+Acesso ao menu de Financeiro:
+A tela de Movimentação bancária está disponível em Menu Financeiro > Movimentação bancária.
+
+
+
+
+Ao clicar no menu Financeiro o sistema irá apresentar a tela abaixo, referente aos lançamentos
+em conta.
+Nesta tela é possível visualizar todas as movimentações contendo o detalhamento das
+informações de Data, Documento, Origem, Descrição do lançamento, Crédito R$, Débito R$, ST,
+Saldo R$.
+Observe que todos os lançamentos são originados de movimentações financeiras diferentes, ou
+seja, os valores apresentados nessa tela podem vir do Contas a Pagar, Contas a Receber, Cartão
+de crédito, Transferência, entre outros, e para a alteração ou exclusão, deve ser feito na tela de
+origem do lançamento.
+
+Funções
+Na tela de Movimentação bancária temos algumas funções para auxiliar no controle financeiro, na
+parte inferior da tela temos os botões de Transferência, Novo, Alterar, Detalhes, Reconciliação,
+Descrição detalhada, Localizar e Recalcular saldo.
+
+
+
+Abaixo segue a descrição de cada função.
+
+
+
+      Transferência
+      Essa função tem como objetivo efetuar uma transferência de saldo entre as contas e
+      empresas. Ao clicar no botão de Transferência ou utilizando o atalho F2 será exibido a
+      tela abaixo para informamos os campos:
+
+          •   Empresa Destino: campo para informar a qual empresa será creditada a
+              transferência;
+          •   Conta destino para crédito: campo para informar a conta que receberá o crédito;
+          •   Data: campo para informar a data da transferência;
+          •   Documento: campo para informar caso tenha um número de documento;
+          •   Descrição do lançamento: campo para informar a descrição do lançamento;
+          •   Valor R$: campo para informar o valor que será transferido;
+Novo
+Essa função tem como objetivo efetuar um lançamento diretamente na tela da
+movimentação bancária. Ao clicar no botão de Novo ou utilizando o atalho Insert será
+exibido a tela abaixo para informamos os campos:
+
+   •   Tipo: campo para informar qual o tipo de lançamento, se é uma DESPESA ou uma
+       RECEITA.
+   •   Data: campo para informar a data do lançamento;
+   •   Identificação: campo para selecionar a despesa ou receita que já está previamente
+       cadastrada. Para mais informações acesse o manual de cadastro de Despesas e
+       Receitas;
+   •   Número do documento: campo para informar o número do documento;
+   •   Descrição: campo para informar a descrição do lançamento;
+   •   Parcelas adicionais: campo para informar se haverá recorrência desse
+       lançamento;
+   •   Valor R$: campo para informar o valor do lançamento;
+
+
+
+
+Após preencher todos os dados, basta clicar no botão Salvar para finalizar o processo.
+Informação importante: Ao criar um lançamento direto na tela de movimentação bancária, caso
+seja do tipo Débito, será criado um lançamento também no contas a pagar. Caso seja criado um
+lançamento com o tipo Crédito, será criado será criado um lançamento também no contas a
+receber.
+Alterar
+Essa função tem como objetivo realizar a edição nos lançamentos referentes a contas a
+pagar e contas a receber. Para realizar esse processo, nós devemos selecionar o
+lançamento e clicar no botão Alterar, será exibido a tela abaixo para informamos os
+campos:
+
+   •   Tipo: campo para informar qual o tipo de lançamento, se é uma DESPESA ou uma
+       RECEITA.
+   •   Data: campo para informar a data do lançamento;
+   •   Identificação: campo para selecionar a despesa ou receita que já está previamente
+       cadastrada. Para mais informações acesse o manual de cadastro de Despesas e
+       Receitas;
+   •   Número do documento: campo para informar o número do documento;
+   •   Descrição: campo para informar a descrição do lançamento;
+   •   Valor R$: campo para informar o valor do lançamento;
+
+
+
+
+Após preencher todos os dados, basta clicar no botão Salvar para finalizar o processo.
+Informação importante: Não são todos os lançamentos que são possíveis de realizar a alteração,
+caso o lançamento tenha sido criado de maneira automática, como por exemplo, a despesa
+vinculada ao realizar o recebimento de cartão de crédito, é necessário que seja feito o estorno na
+tela de origem e refeito o processo de recebimento para conste o valor correto na tela de
+movimentação bancária. Abaixo segue o alerta que o sistema apresenta nesse tipo de situação.
+Detalhes
+Essa função tem como objetivo exibir uma informação mais detalhada sobre o lançamento
+selecionado, além de ser possível acrescentar mais informações. Ao clicar no botão
+Detalhes ou dando um duplo clique no lançamento, será exibido a tela abaixo com os
+campos:
+
+   •   Descrição detalhada do lançamento: campo com a informação detalhada do
+       lançamento;
+   •   Crédito: o nome desse campo pode ser tanto Crédito como Débito, vai depender do
+       lançamento selecionado, ele serve para informar o valor total;
+   •   Status: campo informar se o lançamento está reconciliado ou não.
+   •   Documento: campo para incluir ou alterar o número do documento;
+   •   Descrição: campo para incluir ou alterar a descrição do lançamento;
+   •   Data: campo que informa a data do lançamento;
+   •   Observações: campo para incluir ou alterar alguma observação referente ao
+       lançamento;
+
+
+
+
+Após preencher todos os dados, basta clicar no botão Salvar para finalizar o processo.
+Um outro processo que temos na tela de Detalhes é a opção de Verificar a origem do
+lançamento, porém essa função só aparece para o usuário de manutenção.
+
+
+
+
+Ao utilizar essa função o sistema irá verificar a integridade do lançamento e se o mesmo
+possui uma origem, pois sabemos que a tela de movimentação bancária é a parte final da
+movimentação financeira. Caso o lançamento verificado não tenha origem, o sistema
+automaticamente irá efetuar a exclusão do mesmo.
+Informação importante: Nunca faça uma exclusão manual na tela de movimentação
+bancária, pois se o mesmo possui uma origem o correto é estornar essa origem para que o
+lançamento suma da tela da movimentação bancária. A exclusão manual de maneira
+indevida irá comprometer a base e a veracidade das informações.
+Reconciliação
+O processo de reconciliação consiste em fazer a conferência do extrato bancário com as
+informações lançadas no sistema. Ou seja, se o valor do seu saldo reconciliado é igual ao
+do seu extrato bancário, significa que os lançamentos efetuados no sistema estão em
+harmonia com as informações do extrato bancário.
+Para iniciar, na tela de Movimentação bancária aperte o botão Reconciliação. Será
+exibida a tela abaixo para que seja informado a Data Base e o Saldo R$ a ser
+reconciliado.
+
+Após o preenchimento dessas informações o sistema apresentará tudo o que se tem de
+movimentações no sistema e assim é possível realizar a conferencia dos valores.
+
+Aonde ao apertar a tecla de Espaço do teclado, nós selecionamos o lançamento que será
+reconciliado.
+
+
+
+
+Na tela de reconciliação é possível criar lançamentos de Débito e Crédito para o acerto da
+conta.
+No final do processo, basta clicar no botão Reconciliar localizado no canto inferior direito
+da tela para finalizar o processo e o sistema aplicar o status de Reconciliado nos
+lançamentos que foram selecionados.
+
+
+
+
+Informação importante: Também é possível atribuir o status de reconciliado a um
+lançamento de maneira manual, na tela da movimentação bancária, basta selecionar o
+lançamento desejado e apertar a tecla “R”, o sistema automaticamente atribuirá o status de
+reconciliado a esse lançamento e somará o seu valor ao Saldo Reconciliado. Caso
+tenhamos realizado a atribuição do status de reconciliado de maneira incorreta, na tela da
+movimentação bancária basta apertar a tecla de Espaço para remover o status do
+lançamento.
+
+
+
+Descrição detalhada
+Essa função tem como objetivo apenas exibir uma informação mais detalhada sobre o
+lançamento selecionado, sem a necessidade de abrir uma nova tela para ver a informação,
+conforme no exemplo abaixo:
+Localizar
+
+Essa função tem como objetivo facilitar a busca dos lançamentos dentro da tela de
+movimentação bancária. Ao clicar no botão Localizar ou utilizando o atalho CRTL + L, será
+exibido a tela abaixo com os campos:
+
+   •   Data: campo para informar a data do lançamento que deseja localizar;
+   •   Valor R$: campo para informar o valor do lançamento que deseja localizar;
+   •   Documento: campo para informar o número do documento que deseja localizar;
+   •   Descrição: campo para informar a descrição do lançamento que deseja localizar;
+
+
+
+
+Informação importante: Essa função utiliza apenas um critério para realizar a buscar.
+
+
+
+
+Recalcular saldo
+Essa função tem como objetivo efetuar uma verificação na movimentação bancaria, onde o
+sistema irá recalcula todos os lançamentos efetuados na conta. Ao clicar no botão
+Recalcular saldo o sistema apresentará a mensagem abaixo e após a confirmação
+realizará o recalculo.
+Relatórios
+Na movimentação bancária temos duas opções de relatórios, a primeira opção Imprimir filtro de
+listagem ativo consiste em imprimir um relatório e acordo com as informações que estão
+aparecendo na tela da conta.
+
+Já a segunda opção é o relatório de Movimentação Financeira que nos permite selecionar mais
+de uma conta para gerar informação, além de podermos informar o período desejado e alguns
+outros filtros.
+

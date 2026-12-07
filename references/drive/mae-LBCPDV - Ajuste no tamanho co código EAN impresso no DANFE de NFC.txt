@@ -1,0 +1,17 @@
+     LBCPDV – AJUSTE DE IMPRESÃO NO CÓDIGO EAN
+             IMPRESSO NO DANFE DE NFCE
+      A partir da versão 45.41 do LBCPDV, realizamos um ajuste no layout de
+impressão do DANFE da NFCe, garantindo que o código EAN fosse exibido por
+completo, com 13 caracteres. O novo layout foi implementado no formato de
+impressão COMPLETO do cupom.
+
+                   Exemplo de DANFE com o novo layout:
+
+
+
+
+      Caso o estabelecimento venha optar por utilizar o layout antigo, deve ser
+criado o arquivo “CUPOM_COMPLETO_MOD2.OFF” na raiz do LBCPDV (é
+necessário reiniciar o LBCPDV quando criado o arquivo para que seja validado
+na sua inicialização).
+

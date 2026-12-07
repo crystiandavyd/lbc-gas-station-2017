@@ -1,0 +1,16 @@
+  LBCGAS – INCLUSÃO DA INFORMAÇÃO DE CREDORES
+    NO RELATÓRIO DE MOVIMENTAÇÃO FINANCEIRA
+
+       Com o objetivo de destacar os credores vinculados aos títulos do contas
+a pagar, incluímos uma coluna específica no relatório de Movimentação
+Financeira, disponível na tela de Movimentação Bancária (ícone de impressora)
+a partir da versão 9.97c do LBCGAS.
+
+      Para visualizar a informação é necessário que o relatório seja gerado no
+formato Excel.
+
+
+
+
+      Exemplo de relatório com a nova coluna:
+

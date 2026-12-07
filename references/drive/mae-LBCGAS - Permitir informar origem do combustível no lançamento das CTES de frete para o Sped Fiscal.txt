@@ -1,0 +1,18 @@
+     LBCGAS – PERMITIR INFORMAR ORIGEM DO
+ COMBUSTÍVEL NO LANÇAMENTO DAS CTE’S DE FRETE
+              PARA O SPED FISCAL
+
+        A partir da versão 9.97e do LBCGAS, foram incluídos novos campos para
+notas do modelo 57 (Conhecimento de transporte eletrônico), onde será possível
+definir o município de origem e destino do serviço de transporte.
+
+      A informação deve ser utilizada para quando o município de origem do
+transporte da mercadoria for diferente do município cadastrado no endereço do
+Fornecedor. Já o município de destino, deve ser utilizado para especificar
+quando o município for diferente do endereço da empresa que está recebendo a
+mercadoria.
+
+       O preenchimento do campo é opcional, e sempre que seu preenchimento
+estiver em branco, serão utilizados respectivamente os dados do fornecedores
+e o registro da empresa no sistema.
+

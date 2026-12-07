@@ -1,0 +1,27 @@
+  LBCGAS - INTEGRAÇÃO DE BOLETO COM BANCO BOCOM
+                       BBM
+
+
+       A partir da versão 9.95w do LBCGAS, está disponível a emissão de boleto
+e arquivo de remessa para o Banco Bocom BBBM. O banco utiliza o mesmo
+layout do banco Bradesco, CNAB400, abaixo orientação sobre o preenchimento
+dos campos do cadastro de contas.
+
+
+
+
+Banco: 107.
+
+Agência: 4 caracteres (sem digito verificador).
+
+Conta corrente: 7 caracteres (completar com zeros a esquerda/pode informar o
+digito verificador).
+
+Formato de arquivos de retorno: CNAB400.
+
+Obs.: Na posição 335 a 394 do registro 1 do arquivo de remessa, destinada
+à Beneficiário Final ou 2ª mensagem, o banco Bocom exige que sejam
+informados, o CNPJ da empresa na posição 335 a 349 e na posição 352 a
+394 a razão social da empresa (Dados preenchidos automaticamente pela
+licença de uso).
+

@@ -1,0 +1,74 @@
+  LBCPDV – INTEGRAÇÃO COM PROGRAMA DE FIDELIDADE
+                  WINCASHBR (API)
+      A partir da versão 9.97p do LBCGAS, foi implementada a comunicação
+com o programa de fidelidade Wincashbr, realizando a consulta de
+abastecimentos pagos no app (incluído descontos concedidos) e envio de
+pontuação de clientes através do CPF na emissão do cupom fiscal.
+
+       Neste documento iremos detalhar as configurações para ativar a
+integração, o fluxo de envio de dados para gerar a pontuação dos clientes e o
+fluxo de consulta dos abastecimentos pagos no app.
+
+Configuração
+
+       Para ativar a integração no LBCGas está disponível em “Configurações >
+Integrações > WINCASHBR”, os campos para que possa ser informado as
+credenciais de comunicação via api.
+   •   Marque a opção para ativar a integração;
+   •   Informe as credências fornecidas pela WINCASHBR, nos respectivos
+       campos disponíveis;
+   •   Nas configurações gerais faça o preenchimento das relações de formas
+       de pagamento entre a WINCASHBR e Lbc.
+
+      Finalize as configurações salvando as mesmas e exporte os dados para
+   o PDV.
+
+Fluxo de pontuação dos abastecimentos
+
+     Ao realizar os abastecimentos na bomba e efetuar executar o processo
+pagamento do abastecimento no PDV.
+
+
+
+
+   •   Baixa do abastecimento: Ao aplicar a baixa do abastecimento no PDV
+       (com o status de pendente para pagamento), o sistema irá apresentar
+       uma nova tela para que o usuário possa informar o CPF do consumidor a
+       ser pontuado.
+          o   Observação: Por definição de segurança e conceito a tela de pontuação será
+              exibida apenas para baixa de abastecimentos realizados em um prazo menor
+              que cinco minutos (data e hora automação).
+
+   •   Dados do consumidor: Informe o CPF do consumidor, clique na opção
+       “F4 – Registrar” e em seguida finalize a emissão do cupom.
+          o Caso o usuário queira descartar o processo de pontuação desse
+              abastecimento basta teclar “ESC – Sair descartando os pontos”.
+   •   Envio dos dados para API - Enviamos para a WINCASHBR os dados
+       para que possa ser aplicado a pontuação junto ao consumidor.
+
+Fluxo de consulta dos abastecimentos pagos (descontos)
+
+      Ao realizar os abastecimentos na bomba realizamos as consultas via api
+para identificar os dados de pagamento do abastecimento realizados no
+programa de fidelidade da WINCASHBR.
+
+
+
+
+   •   As vendas são consultadas na API: Ou seja, identificamos se o
+       abastecimento foi pago e quais forma as formas de pagamentos
+       recebidas para a quitar o abastecimento.
+   •   Pagamento executado no APP: Retornamos na tela do PDV que o
+       abastecimento foi recebido, destacando o mesmo na cor “azul”.
+   •   Baixa do abastecimento: Ao aplicar a baixa do abastecimento no PDV,
+       o sistema fará abaixa do cupom com os dados disponibilizado na consulta.
+           o Caso o pagamento do abastecimento tenha sofrido descontos,
+              destacamos no cupom os dados relacionados ao desconto
+              retornado pela API.
+
+
+
+
+IMPORTANTE: Ao importar o caixa as informações serão destacadas conforme a baixa
+dos abastecimentos efetuados no PDV.
+

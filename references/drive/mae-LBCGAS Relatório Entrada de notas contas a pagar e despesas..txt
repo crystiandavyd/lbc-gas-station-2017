@@ -1,0 +1,20 @@
+LBCGAS – Relatório Entrada de notas, contas a pagar e
+despesas.
+       A partir da versão 9.93w Develop do LBCGAS, está disponível o novo
+relatório de Entrada de notas, contas a pagar e despesas.
+
+      O propósito deste relatório é integrar as informações dos relatórios "Notas
+recebidas no período", "Contas a pagar" e "Despesas", resultando em uma visão
+mais abrangente e em um relatório de controle mais eficaz.
+
+     Disponível em Relatórios da rede > Entrada de notas, contas a pagar e
+despesas.
+
+
+
+
+      Este relatório é exclusivamente gerado em Excel e apresenta as
+informações dispostas da seguinte maneira: inicialmente, são exibidos os dados
+de entrada de notas, seguidos pelas contas a pagar e as despesas associadas
+a essas notas.
+

@@ -1,0 +1,62 @@
+LBCGAS – TABELA DE CORRELAÇÃO DE FORNECEDORES
+       Foi implementada uma melhoria no processo de entrada de notas,
+relacionada à funcionalidade de correlação de produtos por fornecedor.
+
+       O projeto tem como objetivo garantir maior assertividade no processo de
+entrada de notas fiscais ao correlacionar os produtos enviados pelos
+fornecedores com os produtos cadastrados no sistema da LBC. Isso permitirá
+que, a cada nova entrada de notas de um fornecedor, o sistema utilize os dados
+armazenados na tabela de correlação em vez dos dados do cadastro do produto,
+otimizando o processo e minimizando erros.
+
+      Durante o processo de entrada de notas, o sistema reconhecerá o
+fornecedor e realizará uma consulta na tabela de correlação, buscando
+automaticamente as informações apropriadas, como o código do produto, o
+Código de Situação Tributária (CST), o Código Fiscal de Operações e
+Prestações (CFOP), além da quantidade de unidades por caixa.
+
+      Disponível em Cadastros > Tabela de correlação de fornecedores.
+
+
+
+
+       Vale destacar que, ao realizar a primeira entrada de notas de um
+fornecedor, o sistema irá buscar os dados de CST, CFOP e Unidades por Caixa
+com base no cadastro do produto. A partir do momento em que a primeira
+entrada for salva, o sistema passará a consultar as informações diretamente na
+tabela de correlação nas entradas subsequentes.
+       IMPORTANTE: Caso o cliente deseje migrar as informações do DAT para
+o banco de dados, esse procedimento pode ser realizado acessando o menu
+Utilitários > Manutenção do Sistema da LBC, por meio da senha MASTER.
+Em seguida, selecione a opção “107. Executar importação para Firebird de
+códigos 'De/Para' de produtos de fornecedores.”
+
+       Atenção: Nenhum usuário deve estar utilizando o sistema durante a
+execução desse processo.
+       Vale ressaltar que, ao realizar o processo de migração, todo o histórico
+será importado para a tabela de correlação, o que pode resultar em excesso de
+registros e eventual poluição da estrutura da tabela.
+                             VOCÊ SABIA?
+
+      O sistema da LBC oferece duas configurações que podem acelerar ainda
+mais o processo de entrada de notas.
+
+      Na aba Utilitários > Configurações > Movimentações > Entrada de Notas
+> Importação de XML, a opção "Importar automaticamente as seguintes
+informações do XML: Itens relacionados, parcelas de pagamento,
+transportadora" permite editar apenas a data de recebimento na aba "1.
+Dados da Nota".
+
+
+
+
+      Além disso, é possível ativar a opção "Durante importação via XML,
+permitir a edição dos itens lançados AUTOMATICAMENTE na aba '2.
+Valores e Itens Relacionados' e as condições de pagamento na aba '3.
+Observações e Pagamento'", facilitando ajustes quando necessário.
+Disponível na aba Cadastros > Usuários > Perfil de acesso > Movimentação >
+Entrada de notas.
+      Essas configurações otimizam ainda mais o processo, pois o sistema
+lança automaticamente os itens conforme o XML e utiliza os dados de CFOP,
+CST e Unidades por Caixa com base na tabela de correlação.
+

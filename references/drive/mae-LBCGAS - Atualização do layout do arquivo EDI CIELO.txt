@@ -1,0 +1,17 @@
+ LBCGAS – ATUALIZAÇÃO DO LAYOUT DO ARQUIVO EDI
+              DA ADQUIRENTE CIELO
+
+       A partir da versão 9.95g do LBCGAS, foi realizada a atualização do layout
+do extrato eletrônico da adquirente CIELO. A versão v15 entrou em vigor a partir
+de 01/05/2024 enquanto a v14 foi descontinuada em 03/06/2024. A atualização
+não altera o modelo de conciliação de cartões do LBCGAS, apenas a estrutura
+do arquivo EDI. Seguem abaixo a tabela com os tipos de registros de cada
+layout.
+
+                                     V14
+
+
+
+
+                                     V15
+

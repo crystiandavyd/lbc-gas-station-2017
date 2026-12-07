@@ -1,0 +1,153 @@
+MANUAL INTERNO
+ LBC SFTP EDI
+
+
+
+
+     VERSÃO: 1.0
+
+   Setembro de 2023
+                                                SUMÁRIO
+
+
+1. Apresentação.................................................................................................4
+
+2. Pré-requisitos.................................................................................................4
+
+3. Configuração..................................................................................................5
+
+         3.1 Dados de conexão ao SFTP..............................................................5
+
+         3.2 Incluindo dados de conexão ao arquivo JSON................................6
+
+4. Execução do ciclo de download de arquivos EDI......................................8
+                      Controle de versão
+Versão Responsável        Data       Alterações
+1.0    Vitor Marum Cruz   19/09/2023 Criação do documento
+                          1. APRESENTAÇÃO
+      O aplicativo LBC SFTP EDI tem como principal objetivo realizar download
+de arquivos EDI de adquirentes que utilizam o recurso SFTP para conciliação
+das vendas de cartões através do LBCGAS.
+
+       Este manual tem o objetivo de apresentar os pré-requisitos e
+configurações do aplicativo.
+
+
+
+                           2. PRÉ-REQUISITOS
+      • Login e senha de acesso ao canal SFTP da Adquirente.
+      • Utilizar LBCGAS pela Nuvem ou LBCWeb.
+      • Pacote de instalação do LBC_SFTP_EDI.zip (LBC_SFTP_EDI.exe e
+        config.json).
+                           3. CONFIGURAÇÃO
+3.1 Dados de conexão ao SFTP
+
+      Para realizar a configuração do LBC SFTP, além dos dados de acesso ao
+canal SFTP, é necessário verificar o diretório onde são disponibilizados os
+arquivos da empresa. Para fazer essa checagem, é possível utilizar o FileZilla.
+
+
+
+
+     Ao iniciar o FileZilla, informe no topo da tela os dados para conexão com
+o SFTP:
+
+      Host: Endereço do SFTP do cliente fornecido pela adquirente. Para
+      realizar a conexão pelo FileZilla é necessário incluir o protocolo sftp://
+antes do endereço.
+
+      Nome de usuário: Usuário fornecido pelo suporte da adquirente.
+
+      Senha: Senha fornecida pelo suporte da adquirente.
+
+      Porta: Porta de conexão especifica por adquirente.
+
+       Uma vez conectado ao endereço remoto, navegue até a pasta onde estão
+localizados os arquivos. Copie o caminho do campo “endereço remoto” para
+seguirmos para a próxima parte.
+3.2 Incluindo dados de conexão ao arquivo JSON
+
+       Ao executar o LBC SFTP EDI pela primeira vez, o arquivo config.json será
+criado. O arquivo de configuração pode ser utilizado para armazenar dados de
+diferentes adquirentes da mesma empresa, ou até empresas diferentes do
+mesmo servidor.
+
+       Para realizar qualquer inclusão de dados ou alteração no arquivo
+config.json, é recomendado utilizar um editor de código fonte (Visual Studio
+Code) ou acessar o site Json Formatter com a finalidade de validar qualquer
+alteração feita ao arquivo, pois uma vez editado de maneira incorreta seu
+funcionamento pode ser comprometido.
+
+Estrutura do arquivo JSON:
+
+
+
+
+hostname: Endereço do SFTP do cliente fornecido pela adquirente. Neste caso
+não incluir o protocolo SFTP:// antes do endereço.
+
+port: Porta de conexão de conexão do adquirente.
+
+username: Usuário fornecido pelo suporte da adquirente.
+
+password: Senha fornecida pelo suporte da adquirente.
+
+localDirectory: Diretório local onde os arquivos serão gravados. Por padrão
+utilizar o diretório ...\LBC\NOME DA REDE\CONCILIACAO CARTOES
+EDI\EMP000X (utilizar sempre em letra maiúscula). Neste campo o caminho do
+diretório deve ser informado com barras duplas, seguindo o exemplo da imagem
+acima. * O diretório local não é criado automaticamente na execução do
+LBC SFTP EDI.
+remoteDirectory: Diretório remoto onde serão baixados os arquivos EDI
+referente a empresa. Os diretórios podem variar de acordo com a adquirente,
+podendo ela utilizar diretórios diferentes por CNPJ, ou consolidar todos os
+arquivos de uma mesma rede em apenas um diretório. O caminho do diretório
+remoto é preenchido com um array, incluindo o nome de cada diretório separado
+por virgula.
+
+Exemplo:
+
+Diretório remoto - /EMPRESA1/INBOX
+
+remoteDirectory – [“EMPRESA”, “INBOX”]
+
+timeDeltaInDays: Quantidade de dias retroativos de movimentação de arquivos
+EDI que serão baixados em relação a data atual.
+ 4. EXECUÇÃO DO CICLO DE DOWNLOAD DE ARQUIVOS EDI
+        Ao iniciar o executável “LBC_SFTP_EDI.exe”, sera aberta a tela abaixo a
+partir de ser diretório de execução e a mensagem “Service ir running...” indica
+que o processo está em execução.
+
+
+
+
+       Após a inicialização, serão exibidos os dados principais do aplicativo,
+como sua versão, a data e hora de início de atividade (Uptime) e o ciclo de leitura
+atual (cycle).
+
+
+
+
+        Em seguida será realizada a conexão ao SFTP da primeira empresa da
+lista utilizando os dados configurados no arquivos JSON. Nesta etapa é possível
+verificar a data e hora de início do evento (Starting event), e em seguida a
+conexão ao diretório onde os arquivos EDI estão localizados conforme
+configurado no campo “remoteDirectory” e o total de arquivos localizados.
+
+
+
+
+       Este processo é realizado N vezes de acordo com a quantidade de
+empresas configuradas no arquivo JSON. Ao final do processamento ocorre um
+intervalor de 30 minutos, antes de iniciar o próximo ciclo.
+       Após acessar e localizar os arquivos EDI, será executado o processo de
+checagem verificar se o arquivo já existe no diretório local, caso não, ele será
+baixado. Este processo é repetido a cada ciclo, portanto caso um novo arquivo
+seja disponibilizado é necessário aguardar um novo ciclo (a cada 30 minutos)
+para que o mesmo seja disponibilizado para conciliação no LBCGAS.
+
+
+
+
+      Exemplo de novo ciclo:
+

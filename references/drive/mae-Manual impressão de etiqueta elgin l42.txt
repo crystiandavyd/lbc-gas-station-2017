@@ -1,0 +1,60 @@
+PORTAL LBC / LBCGAS – MANUAL DE IMPRESSÃO DE
+ETIQUETAS DE PRODUTOS (ELGIN L42/ZEBRA)
+
+A partir da versão 10.07j Develop do LBCGAS, os clientes que utilizam o
+sistema por meio do portal LBC podem realizar a impressão de etiquetas de
+identificação do produto e preço para gôndola de forma prática e eficiente.
+
+Para realizar a impressão, siga os passos abaixo:
+
+   1. Iniciar o LBC-Drop Device App
+
+         o   Esse aplicativo será responsável por gerar o código de conexão
+             do dispositivo, que será utilizado durante o processo de
+             impressão.
+
+
+
+
+    Atenção: É essencial manter uma pasta exclusiva contendo sempre os
+               arquivos lbcdrop-device.exe e LBCDrop.exe.
+2. Acessar o menu de impressão no LBCGAS
+
+     o Navegue até Cadastro > Produtos > Impressora > Etiquetas de
+       Identificação do Produto e Preço para Gôndola.
+     o Selecione o modelo da impressora (ELGIN L42).
+     o Escolha as dimensões da etiqueta e clique em Avançar.
+3. Configurar o dispositivo de impressão
+
+      o   Após selecionar os produtos desejados, o aplicativo LBC-Drop
+          User App será aberto automaticamente.
+      o   Na primeira utilização, será necessário cadastrar o dispositivo,
+          informando o código de conexão gerado pelo LBC-Drop Device
+          App.
+      o   Após o cadastro, selecione o dispositivo e clique em "Prosseguir
+          com dispositivo selecionado".
+   4. Finalizar a impressão
+         o Após clicar no botão "Prosseguir com dispositivo selecionado",
+             uma mensagem será exibida informando que os dados foram
+             enviados com sucesso.
+
+
+
+
+          o No aplicativo LBC-Drop Device App, selecione a opção "Executar
+            tarefa" para receber os dados de impressão.
+          o Para automatizar o processo, ative a opção "Executar
+            automaticamente tarefas recebidas", permitindo que os dados
+            sejam processados assim que forem enviados, sem a necessidade
+            de acionamento manual.
+
+
+
+
+Obs.: Nas próximas utilizações, basta iniciar o LBC-Drop Device App, realizar o
+processo de impressão de etiquetas dentro do lbcgas, após aparecer o LBC-
+Drop User, selecionar o dispositivo cadastrado na lista e seguir com a impressão,
+sem a necessidade de um novo cadastro.
+O dispositivo receberá automaticamente o pacote de impressão e concluirá o
+processo.
+

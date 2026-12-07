@@ -1,0 +1,15 @@
+     LBCGAS – INCLUSÃO DA PLACA NA IMPRESSÃO DO
+                  DOCUMENTO FATURA
+       A partir da versão 10.01m do LBCGAS, foi incluída na impressão do
+documento fatura, a opção de destacar a placa do veículo vinculado ao cupom
+faturado através de um novo layout do relatório.
+
+      Para incluir a impressão da placa, marque o checkbox na tela de
+impressão do documento.
+
+
+
+
+       Ao imprimir o documento, cada cupom será detalhado em uma linha e a
+última coluna irá destacar o número da placa.
+

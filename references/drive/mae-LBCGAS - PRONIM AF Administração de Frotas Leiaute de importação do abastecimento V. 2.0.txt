@@ -1,0 +1,144 @@
+     LBCGAS – PRONIM AF – ADMINISTRAÇÃO DE FROTAS
+      A partir da versão 10.05p do LBCGAS, está disponível a exportação do
+arquivo CSV do movimento de abastecimento para o programa PRONIM.
+PRONIM AF – Administração de Frotas. Este relatório é um componente
+específico do Programa Nacional de Apoio à Modernização da Gestão e do
+Planejamento dos Sistemas Estaduais de Assistência Farmacêutica, focado na
+gestão de frotas de veículos.
+
+      Entre as principais características, está a implementação de sistemas
+para o controle e a gestão da frota de veículos, otimizando o uso dos recursos e
+reduzindo custos operacionais. Para a correta geração do relatório com as
+informações necessárias, é obrigatória a utilização do módulo Conta on-line.
+
+       O objetivo do arquivo de exportação e fornecer dados referentes aos
+abastecimentos e motoristas de empresas vinculadas ao programa. Para gerar
+o arquivo de exportação, acesse “Relatórios > Exportação PRONIM AF”, informe
+o cliente, o período de movimentação e por fim o local onde o arquivo será salvo.
+
+
+
+
+      O relatório é gerado seguindo a documentação do leiaute 2.0 de
+importação de abastecimentos com as seguintes informações:
+
+Header
+Informação obrigatória contida na primeira linha do arquivo de transferência, que
+tem o objetivo de identificar a entidade a qual corresponde o arquivo.
+                                         Tamanho
+  Campo         Tipo       Obrigatório             Observações
+                                          máximo
+
+                                                   CNPJ da entidade que importará o
+   CNPJ     Alfanumérico      Sim          14
+                                                   arquivo.
+
+                                                   Nome que identifique a entidade
+   Nome     Alfanumérico      Sim          30      responsável pelo abastecimento que
+                                                   importará o arquivo.
+Detalhe
+Se refere as informações de abastecimento dos veículos, as quais deverão
+conter as informações estruturadas nos campos abaixo:
+                                                 Tamanho
+    Campo              Tipo        Obrigatório              Observações
+                                                  máximo
+
+                                                            Número sequencial do registro de
+                                                            abastecimento no referido arquivo,
+                                                            devendo ser um por linha.
+  Sequência       Número Inteiro      Sim           6
+                                                            A sequência dos registros de
+                                                            abastecimento deverá ser ordenada
+                                                            por data e hora, da mais antiga para
+                                                            a mais recente.
+
+                                                            Placa do veículo abastecido com a
+     Placa         Alfanumérico       Sim           8
+                                                            máscara “AAA-NNNN”.
+
+                                                            Matrícula funcional do motorista
+    Registro
+                   Alfanumérico       Não           15      perante a entidade responsável pelo
+   Funcional
+                                                            abastecimento.
+
+                                                            CPF do motorista responsável pelo
+ CPF Motorista     Alfanumérico       Sim           11
+                                                            abastecimento.
+
+   Nome do                                                  Nome do Motorista responsável pelo
+                   Alfanumérico       Não           30
+   motorista                                                abastecimento
+
+   CNPJ do                                                  CNPJ do posto que realizou o
+                   Alfanumérico       Sim           14
+    Posto                                                   abastecimento.
+
+   Nome do                                                  Nome do posto que realizou o
+                  Alfanumérico        Não           30
+    Posto                                                   abastecimento
+
+                                                            Data do abastecimento, sobre a
+     Data             Data            Sim           10
+                                                            máscara “DD/MM/AAAA”.
+
+                                                            Horário do abastecimento, sobre a
+     Hora             Hora            Sim           8
+                                                            máscara “HH:MM:SS”
+
+ Comprovante
+                                                            Identificação do Comprovante de
+      do           Alfanumérico       Não           30
+                                                            Abastecimento
+ Abastecimento
+
+                                                            Quantidade de litros abastecidos
+     Litros          Decimal          Sim         7(3,3)
+                                                            Exemplo: 123,456
+
+                                                            Valor unitário do combustível
+                                                            utilizado no abastecimento.
+ Valor unitário     Monetário         Sim         8 (5,2)
+                                                            Exemplo: 12345,67
+                                                              Identificador do tipo de combustível
+                                                              utilizado no abastecimento conforme
+                                                              a codificação:
+ Combustível      Número Inteiro     Sim           1              1- Gasolina
+                                                                  2- Etanol
+                                                                  3- Gás veicular
+                                                                  4- Diesel
+                                                                  5- Diesel S-10
+                                                              Quilometragem do veículo no
+     Km           Número Inteiro     Sim           6
+                                                              momento do abastecimento.
+
+
+Trailer
+Se refere a última linha do arquivo e apresenta informações de consistência do
+mesmo.
+                                                   Tamanho
+     Campo               Tipo        Obrigatório                Observações
+                                                    máximo
+
+                                                                Versão do leiaute utilizado na
+     Versão          Alfanumérico       Sim            8
+                                                                geração.
+
+                                                                Total de registros de
+ Quantidade de
+                    Número Inteiro      Sim            15       abastecimentos contidos no
+   registros
+                                                                arquivo.
+
+                                                                Total de Litros abastecidos
+   Total Litros        Decimal          Sim        15(12,3)     correspondente a todos os
+                                                                registros do arquivo.
+
+                                                                Total monetário correspondente a
+   Total Valor        Monetário         Sim        15(13,2)
+                                                                todos os registros do arquivo.
+
+      Data               Data           Sim            10       Data de geração do arquivo
+
+      Hora               Hora           Sim            8        Hora de geração do arquivo
+

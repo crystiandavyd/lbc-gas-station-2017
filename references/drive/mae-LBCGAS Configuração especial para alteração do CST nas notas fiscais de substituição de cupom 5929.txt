@@ -1,0 +1,13 @@
+LBCGAS – CONFIGURAÇÃO ESPECIAL PARA ALTERAÇÃO DO
+  CST NAS NOTAS FISCAIS DE SUBSTITUIÇÃO DE CUPOM
+                       (5929)
+       A partir da versão X.XX do LBCGAS, realizamos uma implementação nas
+configurações especiais do SPED Fiscal, que irá alterar o CST de produtos
+tributados (CST 000) para o CST 090 em notas emitidas em regime especial
+(CFOP 5929/6929).
+
+      Esta implementação foi incluída através da configuração existente que
+suprimi valor de tais notas. Caso ainda não tenha ativado, acesse “Módulos >
+SPED Fiscal, > Configurações > Configurações gerais” e marque a opção
+destacada conforme mostra a imagem abaixo.
+

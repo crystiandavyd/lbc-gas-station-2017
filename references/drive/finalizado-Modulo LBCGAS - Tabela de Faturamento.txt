@@ -1,0 +1,75 @@
+Modulo LBC GAS: Cadastros de tabela de faturamento
+
+
+Esta ferramenta tem por objetivo definir o tipo de faturamento do cliente cadastrado com
+padrão correntistas e será utilizado como base para o FATURAMENTO AUTOMÁTICO. O
+sistema permite definir faturamento do tipo mensal, quinzenal, decenal, semanal e diário.
+
+
+
+Pré-requisitos
+Para realizar o cadastro da tabela de faturamento é necessário que o cadastro de usuário
+tenha acesso Total a tela de cadastros de Tabelas de faturamento.
+Disponível em Cadastros > Usuários > Perfil de acesso.
+
+
+
+
+Acesso ao menu de cadastros:
+A tela de cadastros de tabela de faturamento está disponível em Menu Cadastros > Tabela
+de faturamento.
+Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo, referente à lista
+Tabelas de faturamento cadastradas.
+Nesta tela é possível visualizar as tabelas já cadastradas contendo a descrição.
+Como Criar um cadastro de tabela de faturamento:
+Para iniciar, na tela de cadastro aperte o botão INSERT do teclado. Será exibida a tela
+abaixo para que sejam informados os dados cadastrais.
+
+Aba 1 - Geral
+   •   Identificação: campo onde é definido um nome para a tabela de faturamento. Importante
+       informar um nome que descreva a tabela para facilitar a identificação para carregar na tela
+       de cadastro de cliente e realizar o faturamento automático;
+   •   Tipo: campo onde é definido o tipo de faturamento: mensal, quinzenal, decenal,
+       semanal e diário;
+   •   Dias(s): campo onde é definido o dia de início/fechamento do faturamento;
+•   Vencimento: campo onde é definido como será o vencimento.
+•   Prazos individuais de vencimento da fatura: Informar a quantidade de dias de
+    prazo para os tipos de grupos: Combustíveis, Produtos, Serviços;
+•   Emitir um documento fatura para cada cupom faturado: marcar opção para gerar
+    uma fatura por cada vale faturado;
+
+    Parcelamento
+    Outra funcionalidade neste cadastrado é definir o parcelamento de faturas. Será
+    possível parcelar uma fatura emitida em até 99 parcelas, cada uma com seu
+    vencimento e boleto bancário próprio.
+    Para utilizar essa função é necessário realizar a ativação dessa funcionalidade em
+    Utilitários > Configurações > Financeiro > Faturamento. Ative a opção “ativar opção
+    de PARCELAMENTO de faturas”.
+
+
+
+
+    Após a configuração estar ativada será possível realizar a edição dos campos:
+
+•   Parcelamento da fatura: habilita ou desabilita a funcionalidade de parcelamento de
+    faturas.
+•   Número máximo de parcelas: informe o número máximo de parcelas que poderão
+    ser geradas;
+•   prazo máximo entre as parcelas: informar o Prazo máximo em dias entre as
+    parcelas.
+Aba 2 – Cobrança bancária
+Esses é um recurso de desconto especial para pagamento antecipado em boletos
+emitidos pelo sistema para clientes correntistas (faturados).
+
+•   Habilitar desconto para pagamento realizados até ____ dias antes do vencimento
+    (informe “0” para até o vencimento): marcar opção caso queira aplicar desconto para
+    clientes do posto que pagarem antes do vencimento;
+•   Percentual de desconto para pagamentos antecipados_____% (desconto máximo
+    permitido:0.0%): informar valor em porcentagem de desconto;
+o   Informação importante: Este recurso não deve ser utilizado quando a empresa utiliza o serviço
+    de impressão/emissão dos boletos através do banco. Isto porque, como esta informação é uma
+    instrução direcionada para o caixa, não existe no layout de arquivo de remessa espaço para a
+    mesma. Para mais informações sobre a configuração e utilização de boletos bancários, acesse
+    o manual de boletos.
+Após preencher informações conforme a necessidade do posto clique em ‘salvar’.
+

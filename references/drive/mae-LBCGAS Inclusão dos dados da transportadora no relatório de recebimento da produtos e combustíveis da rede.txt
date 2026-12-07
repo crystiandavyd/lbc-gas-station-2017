@@ -1,0 +1,18 @@
+ LBCGAS – DADOS DA TRANSPORTADORA NO RELATÓRIO
+DE RECEBIMENTO DA PRODUTOS E COMBUSTÍVEIS DA REDE
+      A partir da versão 9.97m do LBCGAS, foi incluído o filtro “Exibir dados da
+transportadora” no relatório “Recebimento de produtos e combustíveis” da rede.
+
+
+
+
+       O filtro irá detalhar no relatório o nome da transportadora, nº do CTE e o
+valor do frete.
+
+Versão PDF
+
+
+
+
+Versão EXCEL
+

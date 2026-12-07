@@ -1,0 +1,12 @@
+        LBCGAS – SELECIONAR LOCAL DE ESTOQUE NO
+             RELATÓRIO DE MAPA DE VENDAS
+      A partir da versão 10.03j do LBCGAS, está disponível no relatório “Mapa
+de vendas por turno” o filtro de seleção de estoques.
+
+
+
+
+       Para acessar o relatório, clique no botão de impressora na tela de
+cadastro de produtos e em seguida selecione o tipo de relatório. No canto inferior
+da tela, selecione os locais de estoque que deseja processar no relatório.
+

@@ -1,0 +1,21 @@
+LBCGAS – Bloquear inclusão de múltiplos códigos no cadastro
+de produtos
+      A partir da versão 9.95p Develop do LBCGAS, está disponível uma nova
+configuração de perfil de acesso do cadastro de produtos.
+
+       O objetivo dessa configuração é garantir que apenas um código seja
+incluído no cadastro de produtos, evitando a inclusão de múltiplos códigos. Isso
+pode ser importante para manter a consistência e a integridade dos dados no
+sistema de cadastro de produtos, facilitando a gestão e a busca pelos itens
+cadastrados.
+
+      Disponível em Cadastros > Usuários > Perfil de acesso > Cadastros >
+Produtos > Bloquear – opção “Criação de novos códigos adicionais”.
+
+
+
+
+      É importante ressaltar que, ao ativar esta opção, impedirá que o usuário
+cadastre novos códigos múltiplos. Os produtos que já possuírem múltiplos
+códigos cadastrados permanecerão inalterados.
+

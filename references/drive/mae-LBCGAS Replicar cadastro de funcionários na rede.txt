@@ -1,0 +1,27 @@
+   LBCGAS – REPLICAR CADASTRO DE FUNCIONÁRIOS NA
+                       REDE
+       A partir da versão 10.05x do LBCGAS, está disponível a funcionalidade
+de salvar o cadastro de funcionários em rede. Esta função pode ser utilizada
+tanto para novos cadastros, quanto para funcionários criados a partir do cadastro
+de usuários.
+
+
+
+
+       Para utilizar a função, é necessário que o cadastro de funcionário esteja
+previamente cadastrado em um empresa para que o botão “Salvar na REDE”
+possa ser utilizado, pois é necessário que o registro do funcionário tenha sido
+criado antes da sua replicação.
+       Para prosseguir, selecione na listagem de empresas da rede em qual
+delas o cadastro será replicado.
+
+
+
+
+ATENÇÃO: Para permitir que cadastro de FUNCIONÁRIOS, criados a partir do
+cadastro de USUÁRIOS sejam replicados na rede, o botão Salvar em REDE,
+não valida o preenchimento dos campos obrigatórios do cadastro de funcionários
+(destacados em vermelho no formulário). Para novos cadastros, criados a partir
+do cadastro de funcionários, é necessário que todos os campos obrigatórios
+estejam preenchidos antes de salvar.
+

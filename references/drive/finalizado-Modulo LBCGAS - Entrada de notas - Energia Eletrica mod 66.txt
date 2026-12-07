@@ -1,0 +1,136 @@
+Módulo LBC GAS - Entrada de notas (Notas de consumo – Energia Elétrica)
+
+
+
+Todo o registro de compra do estabelecimento existe uma nota fiscal, portanto é necessário o seu
+lançamento no sistema, pois esta nota está processando o registro de estoque e é informação
+base para geração dos arquivos fiscais, o SPED, SINTEGRA e LMC.
+
+Esse manual tem como objetivo abordar o lançamento das notas de consuma de Energia elétrica.
+
+Pré-requisitos
+Para realizarmos o lançamento de uma nota de Energia, é necessário que tenhamos o fornecedor
+já cadastrado antes de dar início no processo. Para mais informações sobre o cadastro de
+fornecedor acesse o Manual de Cadastro de Fornecedores.
+Também precisamos que tenha uma despesa cadastrada para realizar o vínculo no ato do
+lançamento da nota. Para mais informações sobre o cadastro de Despesas acesso o Manual de
+cadastro de Despesas e receitas:
+
+Além de possuir o fornecedor cadastrado no sistema, também é necessário que o cadastro de
+usuário tenha acesso Total a tela de Entrada de notas.
+
+Disponível em Cadastros > Usuários > Perfil de acesso.
+Além do acesso a tela de Entrada de notas, é preciso ter atenção com algumas configurações
+onde podemos habilitar ou bloquear algumas funcionalidades na Entrada de notas. Caso o nosso
+usuário não esteja conseguindo realizar algum processo, possivelmente essa funcionalidade deva
+estar bloqueada no seu perfil de acesso.
+
+Disponível em Cadastros > Usuários > Perfil de acesso > Movimentações > Entradas de notas.
+Acesso ao menu Movimentações:
+A tela de Entrada de notas está disponível em Menu Movimentações > Entrada de notas.
+
+
+
+
+Ao clicar no menu Movimentações o sistema irá apresentar a tela abaixo, referente a todas as
+notas já lançadas no sistema.
+Nesta tela é possível visualizar todas as notas já lançadas contendo o detalhamento das
+informações de Recebimento, Emissão, Número, Mód., Série, Responsável pela última alteração,
+Fornecedor e Valor.
+Como efetuar o lançamento de uma nota de consumo de Energia
+
+
+Para iniciar, na tela de Entrada de notas aperte o botão INSERT do teclado ou utilize o botão
+Nova localizada no canto inferior da tela. Será exibida a tela abaixo para que sejam informados
+os dados da nota.
+
+
+
+Aba 1. Dados da nota
+      Dados do Fornecedor
+
+         •   CNPJ: campo para realizar a busca pelo cnpj do fornecedor da nota;
+         •   Razão Social: campo para realizar a busca pela razão social do fornecedor da nota;
+         •   UF: campo que informa o estado do fornecedor de maneira automática após a
+             busca;
+         •   Inscrição estadual: campo que informa a inscrição estadual do fornecedor de
+             maneira automática após a busca;
+
+
+      Dados do documento
+
+         •   Tipo de entrada: deverá ser selecionado o tipo NOTA FISCAL DE CONSUMO
+             (ENERGIA, ÁGUA, GAS – MODELOS 6,28,29,66);
+         •   Emissão: campo para informar a data de missão da nota;
+         •   Recebimento: campo para informar o recebimento do produto, no caso da nota de
+             energia pode ser informado o mesmo dia da emissão;
+         •   Mod: campo para informar o modelo da nota, no caso da nota de energia é o
+             modelo 66;
+         •   Série: campo para informar a série da nota;
+         •   Número: campo para informar o número da nota (Se o número da nota tiver mais de
+             8 dígitos, informe apenas os 8 dígitos menos significativos);
+         •   Nº do Selo Fiscal: campo para informar o número do selo fiscal;
+         •   Nº do Passe Fiscal: campo para informar o número do passe fiscal;
+         •   Situação: campo para informar a situação da nota: DOCUMENTO FISCAL
+             NORMAL, DOCUMENTO FUSCAL CANCELADO, LANÇ. EXTEMPORÂNEO DE
+             DOC. FISCAL NORMAL e LANÇ. EXTEMPORÂNEO DE DOC. FISCAL
+             CANCELADO;
+         •   Grupo: campo para informar o grupo que essa nota pertence;
+         •   Chave de acesso NF3e: campo para informar a chave de acesso da nota;
+Aba 2. Detalhes do consumo
+    Identificação da despesa
+
+       •   Despesa vinculada: campo para informar a despesa a ser vinculada na nota;
+       •   Descrição: campo para informar a descrição da nota;
+       •   Vencimento: campo para informar o vencimento da nota;
+
+    Totais e impostos
+
+       •   Valor total R$: campo para informar o valor total da nota;
+       •   CFOP: campo para informar a cfop referente a conta de energia, 1253 ou 2253.
+           (Importante: Recomenda-se o cliente consultar a contabilidade a fim de entender o
+           melhor CFOP para o seu caso.);
+       •   Desconto R$: campo para informar se a nota teve algum desconto;
+       •   Terceiros R$: campo para informar se houve valor de terceiros;
+       •   Desp. Acess R$: campo para informar despesas acessórias;
+       •   Outros R$: campo para informar caso haja algum outro valor;
+       •   Isento R$: campo para informar o valor de isenção;
+       •   Valor fornecido R$: campo para informar o valor fornecido;
+
+    ICMS
+
+       •   CTS: campo para informar o código de situação tributária;
+       •   Base cálculo: campo para informar a base de cálculo;
+       •   Redução: campo para informar se há redução;
+       •   Alíquota: campo para informar a alíquota;
+       •   Valor R$: campo para informar o valor;
+
+    ICMSS ST
+
+       •   Base cálculo: campo para informar a base de cálculo;
+       •   Alíquota: campo para informar a alíquota;
+       •   Valor R$: campo para informar o valor;
+
+    PIS (Informe somente se houver direito ao crédito)
+
+       •   CTS: campo para informar o código de situação tributária;
+       •   Base cálc.R$: campo para informar a base de cálculo;
+       •   Aliq.%: campo para informar a alíquota;
+       •   Valor R$: campo para informar o valor;
+     COFINS (Informe somente se houver direito ao crédito)
+
+        •   CTS: campo para informar o código de situação tributária;
+        •   Base cálc.R$: campo para informar a base de cálculo;
+        •   Aliq.%: campo para informar a alíquota;
+        •   Valor R$: campo para informar o valor;
+
+     Observações férias da nota fiscal
+
+        •   Campo para informar alguma observação referente a nota que está sendo lançada.
+
+
+
+
+Após o preenchimento dos dados, basta clicarmos no botão Salvar para finalizarmos o
+lançamento da nossa nota de consumo de energia.
+

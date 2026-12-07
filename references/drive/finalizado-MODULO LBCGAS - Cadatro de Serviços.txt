@@ -1,0 +1,56 @@
+MÓDULO LBCGAS - Cadastro de serviços
+
+
+Esta tela tem por objetivo cadastrar todos os tipos de serviços que serão utilizados no sistema,
+além de controlar as informações que serão utilizadas para emissão das Notas Fiscais
+Eletrônicas de Serviços(NFS-e).
+
+
+
+Pré-requisitos
+Para realizar esse processo é necessário que o cadastro de usuário tenha acesso Total a tela de
+cadastros Serviços.
+
+Disponível em Cadastros > Usuários > Perfil de acesso.
+Acesso ao menu de cadastros:
+A tela de cadastros de Serviços está disponível em Menu Cadastros > Serviços.
+
+
+
+
+Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo, referente à lista de
+serviços cadastrados.
+Nesta tela é possível visualizar os serviços já cadastrados contendo o detalhamento das
+informações: Descrição, Código, Encerrante Atual e Preço de Venda.
+Como criar um cadastro de serviço
+
+Para iniciar, na tela de cadastro aperte o botão INSERT do teclado. Será exibida a tela abaixo
+para que sejam informados os dados cadastrais.
+
+   •   Descrição: campo para informar o nome do serviço;
+   •   código de venda: número que será utilizado para identificação;
+   •   Situação: ativo ou inativo;
+   •   Descrição fiscal: campo para informar descrição do serviço a ser emitido no cupom fiscal;
+   •   Código SEFAZ/MG: campo para informar o código sefaz mg;
+   •   Exp.Pista: campo para informar se esse cadastro será exportado para o PDV;
+   •   Grupo: campo para informar o grupo;
+   •   Custo R$: campo para informar o preço de custo;
+   •   Preço de venda: campo para informar o preço de venda;
+   •   Comissão (%): campo para informar q comissão, percentual ou valor fixo.
+   •   Conta contábil. E: campo para informar a conta contábil de entrada que será escriturado
+       no sped;
+   •   Conta contábil. S: campo para informar a conta contábil de saída que será escriturado no
+       sped;
+   •   Controlado por Encerrante: campo para informar se esse serviço tem controle de
+       encerrante;
+   •   Encerrante atual: campo para informar o encerrante atual;
+   •   Encerrante máximo: campo para informar o encerrante máximo;
+   •   Tributação: os campos referentes a tributação deveram ser preenchidos de acordo com a
+       orientação da contabilidade;
+   •   Nota Fiscal Eletrônica de Serviços (NFS-e): caso o cliente possua o módulo de NFSe,
+       será habilitado esses campos onde deverá ser preenchido as informações de emissão de
+       acordo com a contabilidade;
+   •   SPED REINF: campo para informar o código do serviço que será escriturado no sped reinf;
+Após o preenchimento de todas as informações necessárias, basta clicar no botão Salvar,
+localizado no lado esquerdo da tela.
+

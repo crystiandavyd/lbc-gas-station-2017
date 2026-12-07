@@ -1,0 +1,258 @@
+ MANUAL EXTERNO
+
+
+INTEGRAÇÃO IPIRANGA
+
+
+
+
+      VERSÃO: 1.0.0
+
+       Abril de 2024
+Sumário
+1.     INTRODUÇÃO .................................................................................................................... 4
+2.     OBJETIVO........................................................................................................................... 4
+3.     PRÉ-REQUISITOS............................................................................................................. 4
+4.     CONFIGURAÇÃO .............................................................................................................. 5
+     4.1.     ATIVAÇÃO E CONFIGURAÇÃO NO LBCGAS ................................................... 5
+     4.2.     CADASTRO DA FORMA DE PAGAMENTO ........................................................ 6
+     4.3.     SINCRONIZAÇÃO DO CADASTROS DE PRODUTOS IPIRANGA ................. 7
+       4.3.1.        SINCRONIZAÇÃO MANUAL ........................................................................... 8
+       4.3.2.        SINCRONIZAÇÃO AUTOMÁTICA ............................................................... 10
+5.     UTILIZAÇÃO..................................................................................................................... 12
+     5.1.     CONCILIAÇÃO DE PAGAMENTOS .................................................................... 12
+     5.2.     ACÚMULO DE PONTOS KMV NO LBCPDV ..................................................... 13
+     5.3.     KMV ABASTECI AI – PEDIDO DIGITADO ......................................................... 15
+     5.4.     MENU DE OPÇÕES IPIRANGA............................................................................ 17
+Controle de versão
+
+Versão   Responsável     Data                 Atualizações
+
+ 1.0.0   Yam Santana   13/11/2023   Criação do documento.
+1. INTRODUÇÃO
+        A integração com a Conecta Ipiranga permite a conexão direta entre o
+sistema da LBC e a plataforma CONECTA da Ipiranga, automatizando o envio e
+recebimento de dados essenciais para operações de postos. Essa conexão
+facilita a centralização das operações, reduz erros e aumenta a eficiência no
+fluxo de informações, proporcionando maior agilidade e segurança no
+gerenciamento do negócio.
+
+2. OBJETIVO
+      Este manual apresenta orientações sobre os passos necessários para a
+configuração e utilização da integração.
+
+3. PRÉ-REQUISITOS
+      Para que a integração possa ser configurada conforme o esperado são
+necessárias algumas informações e ações prévias:
+
+Estabelecimento
+   ● O Cliente precisa fazer parte do PROGRAMA PARCEIRO IPIRANGA
+      (PPI) e dar o “Aceite” na plataforma do Ipiranga informando que que
+      deseja aderir ao conecta. Uma vez que foi dado o “Aceite” a Ipiranga pode
+      levar até 3 dias para fazer a liberação do cliente no Conecta.
+LBC Sistemas
+   ● LBCGAS versão 10.03i Develop, ou superior.
+   ● LBCPDV versão 45.89 Develop, ou superior.
+   ● Licença – Integração BI (5029) - Server BI ativo para sincronização do
+      cadastro de produtos.
+   ● Licença – Integração Sales monitor (5939) – O Sales monitor será
+      responsável por enviar as informações de vendas para a Ipiranga.
+4. CONFIGURAÇÃO
+      Para realizar a ativação da integração é preciso que as configurações a
+seguir sejam realizadas.
+
+      4.1. ATIVAÇÃO E CONFIGURAÇÃO NO LBCGAS
+          No LBCGAS acesse o menu Utilitários > Configurações > Integrações
+      > Ipiranga e ative a integração.
+
+
+
+
+          No campo (1), selecione a opção "Ativar integração com Ipiranga".
+          No campo (2), insira o token de identificação, que é gerado pela LBC.
+          No campo (3), cadastre os PDVs ou Terminais que utilizarão a
+      integração com a Ipiranga. Se houver, por exemplo, 3 PDVs e 2 POS na
+      pista, todos devem ser incluídos nesta lista. Preencha o nome da
+      máquina, o ID de cópia e o tipo de máquina, especificando se é para
+      ABASTECIMENTO (Pista), AMPM (Loja), JETOIL (Troca de óleo) ou POS
+      (Terminal móvel).
+          Após preencher todos os campos, clique em "Registrar alterações"
+      para salvar a configuração.
+          IMPORTANTE: Após salvar a configuração, é necessário reiniciar o
+      Server BI para que a sincronização dos produtos Ipiranga seja realizada
+      corretamente
+
+      4.2. CADASTRO DA FORMA DE PAGAMENTO
+          Para acionar a integração com a Ipiranga no LBCPDV e registrar
+      automaticamente as baixas dos abastecimentos realizados pelo app KMV
+      (Abastece Aí), é necessário criar uma forma de pagamento específica.
+          Essa forma de pagamento deve ser configurada com o TIPO "KMV
+   IPIRANGA".
+
+
+
+
+Outra observação importante é que, para o correto funcionamento do processo de
+conciliação de cartões, é necessário identificar a adquirente "IPIRANGA" nas
+Configurações Especiais de Conciliação de Cartões.
+   4.3. SINCRONIZAÇÃO DO CADASTROS DE PRODUTOS IPIRANGA
+       Para a utilização da integração Ipiranga, é imprescindível que todos
+   os produtos a serem vendidos estejam previamente cadastrados e
+   sincronizados com a Conecta Ipiranga. A sincronização deve ser realizada
+   periodicamente para garantir que todos os dados estejam atualizados. Na
+   primeira execução a sincronização pode levar de 5 a 15 minutos para
+   trazer todos os produtos Ipiranga.
+      Para realizar esse processo, o usuário deve acessar a aba Cadastros
+   > Cadastros Ipiranga.
+
+
+
+
+   Esta tela é dividida em duas tabelas: à esquerda, temos o Cadastro
+Ipiranga, onde são listados todos os produtos disponíveis para os parceiros
+da Ipiranga. À direita, são exibidos os produtos vinculados ao Cadastro do
+LBCGAS.
+      Na tabela Cadastro Ipiranga, é possível filtrar os grupos de produtos que
+   serão exibidos, além de definir a forma de visualização dos registros. Nessa
+   tabela, encontramos as informações da Descrição utilizada pela Ipiranga,
+   o Tipo do Produto (Produto, Combustível ou Produto Composto), o Código
+   do Produto e o Grupo.
+
+
+
+
+      Além disso, temos a opção F2 ou o ícone em vermelho. Esse atalho
+deve ser utilizado para cadastrar o produto na base do LBCGAS.
+
+
+
+
+     A sincronização do cadastro de produtos da Ipiranga com os produtos
+LBC pode ser realizada de duas formas, pela sincronização MANUAL ou
+AUTOMATICA.
+
+      4.3.1. SINCRONIZAÇÃO MANUAL
+           Pra realizar a sincronização manual o usuário deve clicar na linha do
+      produto da Ipiranga na tabela “Cadastro LBCGas”. Em seguida, o usuário
+      pode digitar a descrição do produto para realizar a busca na base da LBC.
+
+
+
+
+           Após digitar a descrição do produto, será exibida uma lista com os
+      produtos do cadastro LBC, permitindo que o usuário selecione qual
+      produto deseja sincronizar.
+             Após selecionar o produto, ele passará a ser exibido na tabela
+       Cadastro LBCGas. Para finalizar a sincronização, basta pressionar F4
+       (Processar) ou clicar no botão localizado na parte inferior da tela.
+
+
+
+
+             Uma vez que o produto foi sincronizado, será exibida uma
+       mensagem informando que o cadastro da conciliação foi realizado com
+       sucesso. A partir desse momento, o produto estará disponível para venda
+       no LBCPDV.
+
+
+
+
+Observação: Sempre realizar exportação dos dados para o PDV ao final do processo.
+4.3.2. SINCRONIZAÇÃO AUTOMÁTICA
+  A sincronização automática é um processo mais simples. O usuário
+pode utilizar o atalho F5 ou clicar no botão "(F5) Sincronizar cadastros"
+localizado na parte inferior da tela. Ao selecionar essa opção, o sistema
+realizará a vinculação dos produtos cadastrados no LBCGas com os
+produtos da Ipiranga, com base no CÓDIGO EAN. Quando o produto
+possuir o mesmo código EAN nas duas bases, ele será sincronizado
+automaticamente.
+
+
+
+
+ Ao final do processo, será exibida uma mensagem informando a
+quantidade de produtos que foram vinculados automaticamente.
+
+
+
+
+       Para finalizar a sincronização, basta pressionar F4 (Processar)
+ou clicar no botão localizado na parte inferior da tela.
+      Observação: Agora, para os produtos que foram sincronizados com a
+Ipiranga, será exibida uma imagem em seu cadastro.
+
+
+
+
+      Além disso ao cadastrar um produto diretamente pela aba de Cadastros
+> Produtos, caso código de vendas desse produto esteja no cadastro Ipiranga
+será exibida uma mensagem perguntando se o usuário já deseja fazer a
+vinculação com a Ipiranga.
+5. UTILIZAÇÃO
+    Neste tópico, abordaremos a conciliação de pagamentos e a utilização da
+integração no LBCPDV. As principais funcionalidades incluem o registro
+automático das formas de pagamento utilizadas no aplicativo para a emissão de
+cupons, além da pontuação para pagamentos realizados diretamente ao frentista
+no PDV.
+
+    5.1. CONCILIAÇÃO DE PAGAMENTOS
+       A conciliação de pagamentos Ipiranga é um processo semelhante à
+    importação de um EDI, onde as transações são registradas automaticamente
+    no sistema, facilitando a associação dos pagamentos efetuados pelo
+    aplicativo.
+       Para realizar esse processo, o usuário precisa habilitar a conciliação de
+    cartões. Isso pode ser feito em Utilitários > Configurações > Financeiro >
+    Cartão de Crédito. Nessa tela, é necessário ativar a conciliação de cartões
+    e registrar a administradora IPIRANGA, juntamente com o código do ponto
+    de venda e o local (pasta) onde o sistema irá buscar o arquivo para a
+    conciliação.
+
+
+
+
+Obs.: Caso o cliente utilize Conciliadora/Boa Vista, não será possível utilizar a conciliação da
+Ipiranga em paralelo.
+   Com a configuração ativada, o usuário pode acessar o portal da Ipiranga
+(https://parceiroskmv.com.br) e realizar o download do arquivo para efetuar a
+conciliação. O processo de conciliação segue o padrão utilizado para cartões.
+Para isso, basta acessar a tela de Fechamento de Caixa, clicar no botão
+"Cartões" e realizar o processo de cruzamento das informações.
+   IMPORTANTE: Os pagamentos realizados com o TIPO DINHEIRO
+aparecerão na tela de conciliação. Ao finalizar o processo, as taxas referentes
+a esses pagamentos serão automaticamente lançadas no contas a pagar.
+
+5.2. ACÚMULO DE PONTOS KMV NO LBCPDV
+   O acúmulo de pontos KMV ocorre sempre que o frentista (VIP) seleciona
+um abastecimento ou produto para pagamento. Nesse momento, será aberta
+uma tela onde o frentista deverá informar o CPF do cliente e, opcionalmente,
+o telefone (Caso o cliente não possua cadastro). Essa etapa é necessária
+para vincular a venda ao cliente e permitir o acúmulo de pontos com base no
+pagamento realizado.
+   Após finalizar a venda, será gerado um slip para o cliente, contendo os
+dados referentes ao KM acumulado, além de exibir o saldo atual de pontos.
+Isso permite que o cliente acompanhe o progresso de seu acúmulo de pontos
+de forma transparente e atualizada.
+5.3. KMV ABASTECI AI – PEDIDO DIGITADO
+   No processo KMV - Pedido Digitado, o frentista (VIP) deve registrar o
+abastecimento ou produto utilizando a forma de pagamento configurada no
+LBCgas (Tópico 4.2). Em seguida, o sistema exibirá a tela de integração com
+a Ipiranga, solicitando o código do pedido.
+
+
+
+
+   O cliente deve fornecer esse código ao frentista, e, caso tudo esteja
+correto, o abastecimento será registrado e o comprovante de pagamento será
+emitido.
+Fluxo de jornada de pagamento do KMV Abastece aí – Pedido digitado
+5.4. MENU DE OPÇÕES IPIRANGA
+   Na tela de vendas do PDV, usando o comando Ctrl + Alt + K, é possível
+acessar o menu de opções do Ipiranga. Nesse menu, o usuário pode realizar
+duas ações:
+
+   1. Reimprimir Último Comprovante: permite que o frentista reimprima
+      o último comprovante emitido. (Importante: somente o último
+      comprovante pode ser reimpresso daquele terminal).
+   2. Cancelar Transação: possibilita ao frentista cancelar uma transação
+      feita através do KMV Abastece Aí.
+

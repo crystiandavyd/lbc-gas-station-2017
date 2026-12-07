@@ -1,0 +1,77 @@
+   LBCPDV – RELATÓRIO SINTÉTICO DE SUGESTÃO DE
+               COMPRA DE PRODUTOS
+        A partir da versão 9.93n (Build 54), foi incluído o nível de detalhamento
+sintético de Sugestão de compra de produtos e também novos filtros para sua
+emissão.
+
+
+
+
+Novos filtros:
+
+   •   Nível de detalhamento – Permite selecionar entre o novo formato
+       sintético, e o formato analítico.
+   •   Tipo de reposição – Permite alterar o tipo de reposição entre unidade e
+       caixa (Utilizando como base o campo un/caixa do cadastro do produto).
+   •   Período de referência – Incluímos o total em dias para o intervalo de dias
+       informado. O total de dias também será exibido no relatório.
+       O novo relatório também esta disponível nos relatórios da rede.
+
+
+
+
+Relatório Sintético:
+
+       Seguindo o layout do relatório analítico, o relatório sintético traz algumas
+diferenças no nível de informações.
+
+
+
+
+   •   Incluímos a coluna de “vendas no período”, que detalha a quantidade do
+       produto vendida no período de referência.
+   •   No formato sintético, apenas a última compra é exibida, ao contrário do
+       analítico que exibi as 3 últimas compras.
+      Além do formato PDF, o relatório sintético de sugestão de compra de
+produtos também foi implementado no formato Excel, com um layout
+reformulado. Abaixo segue o layout do relatório com detalhamento das colunas.
+
+
+
+
+   •   Emp - Irá informar número da EMP de acordo com as empresas
+       selecionadas no filtro do relatório.
+   •   Nome da empresa - Irá informar o nome da empresa correspondente a
+       EMP selecionada no filtro do relatório.
+   •   Produto - Descrição do produto
+   •   Código - Código de venda do produto.
+   •   Grupo - Grupo vinculado ao produto conforme cadastro.
+   •   Fornecedor - Fornecedor vinculado a última compra do produto.
+   •   DT compra - Data da última compra.
+   •   Número Nota - Número da NF da última compra.
+   •   Custo R$ - Custo do produto na última compra.
+   •   Quantidade ult compra - Quantidade da última compra.
+   •   Total ult compra - Valor total do produto na última compra (custo x
+       quantidade).
+   •   Custo atual R$ - Custo atual do produto conforme informação do cadastro.
+   •   Venda atual R$ - Preço de venda conforme informação do cadastro.
+   •   Unidade de medida - Conforme cadastro do produto.
+   •   Un/Caixa - Conforme cadastro do produto.
+   •   Estoque atual - Estoque do produto na data de emissão do relatório.
+   •   Vendas no período - Quantidade vendida do produto conforme período de
+       referência do relatório.
+   •   Necessidade diária - Valor calculado pela média de vendas no período de
+       referência do relatório.
+   •   Dias para zerar estoque - Quantidade de dias para que o estoque atual
+       seja zerado com base na necessidade diária.
+   •   Reposição caixa - Quantidade de caixas para reposição de acordo com a
+       quantidade de un/caixa do cadastro do produto.
+   •   Reposição un - Valor de reposição do produto por unidade.
+   •   Reposição R$ - Custo da reposição conforme custo atual do produto
+       multiplicado pela quantidade de reposição (Custo atual R$ x Reposição
+       Un).
+•   Estoque após o pedido - Valor total do estoque cálculo pela soma da
+    coluna estoque atual + Reposição un.
+•   Dias para zerar estoque após a reposição - Quantidade de dias para que
+    o seja zerado com base na necessidade diária após a reposição.
+

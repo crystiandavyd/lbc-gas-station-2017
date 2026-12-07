@@ -1,0 +1,94 @@
+Módulo LBCGAS: Cadastros de formas de pagamento
+
+
+O cadastro de formas de pagamento tem como objetivo cadastrar todo e
+qualquer tipo de forma de pagamento recebida pela empresa. Procure utilizar
+esta ferramenta com cuidado, tenham em mente que uma alteração incorreta
+pode ocorrer problemas na movimentação financeira e no PDV.
+
+
+
+Pré-requisitos
+Para realizar esse processo é necessário que o cadastro de usuário tenha
+acesso Total a tela de cadastros de formas de pagamento.
+Disponível em Cadastros > Usuários > Perfil de acesso.
+Acesso ao menu de cadastros:
+A tela de cadastros de formas de pagamento está disponível em Menu
+Cadastros > Formas de pagamento.
+
+
+
+
+Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo,
+referente à lista de formas de pagamento cadastradas.
+Nesta tela é possível visualizar as formas de pagamento já cadastradas
+contendo o detalhamento das informações Forma de pagamento e código de
+identificação.
+Caso usuário deseje realizar a visualização das informações por filtros é
+possível visualizar os dados da tela entre os cadastros Ativos e Inativos.
+Como criar um cadastro de formas de pagamento
+Para iniciar, na tela de cadastro aperte o botão INSERT do teclado. Será
+exibida a tela abaixo para que sejam informados os dados cadastrais.
+
+   •   Descrição: informe a descrição da forma de pagamento;
+   •   Código: informe o código interno da forma de pagamento;
+   •   Exp. PDV?: selecionar se o cadastro do usuário será exportado para o
+       PDV sim ou não;
+   •   Situação: selecionar se o cadastro de forma de pagamento está em
+       situação ativa ou inativa;
+   •   Descrição fiscal: descrição da forma de pagamento a ser emitido no
+       cupom fiscal;
+   •   Conta contábil: campo para ser informada caso utilize integração
+       contábil;
+•   Conta bancaria destino: campo para informar em qual conta bancária
+    será creditado o valor dessa forma de pagamento; para mais
+    informações acesse o Manual de cadastro de Contas:
+    https://lbc.movidesk.com/kb/article/248678/modulo-lbc-gas-cadastro-de-
+    contas;
+•   Despesa PADRÃO para taxas administrativas: define uma despesas
+    para ser vinculadas as taxas referentes as formas de pagamento
+    CARTÃO.
+•   Tipo: Selecionar entre os tipos disponíveis, qual forma de pagamento
+    será feito o cadastro: DINHEIRO, CHEQUE Á VISTA, CHEQUE A
+    PRAZO, CARTÃO(REDE), CARTÃO (TECBAN), CARTÃO (OUTROS),
+    OUTROS, VAUCHER, CARTEIRA DIGITAL;
+•   Operação: caso a forma de pagamento seja do tipo CARTÃO é possível
+    definir entre os tipos: TODAS, CREDITO, DEBITO, DIGITAL;
+•   Parcelado? : caso seja uma forma de pagamento com o tipo CARTÃO e
+    a operação CREDITO é possível selecionar entre NÂO ou de 2x até 12x;
+•   Tipo de comunicação: para as formas de pagamento CARTÃO
+    devemos selecionar entre os tipos disponíveis, qual a integração de
+    comunicação: P.O.S / TEF Dedicado / TEF Discado (C:\TEF_DIAL\) /
+    TEF Discado (C:\TEF_DISC\) / TEF IP Auttar (C:\AUTTAR_TEFIP) /
+    ITI(ITAU);
+•   TX/Trans.$: valor de taxa sobre transação cobrada pela administradora;
+•   TX.Adm(%): valor de taxa de administração cobrada pela
+    administradora;
+•   Prazo para recebimento: para as formas de pagamento com o tipo
+    CARTAO        devemos     selecionar   entre  os    tipos   disponíveis
+    fixo,variável,opcional;
+•   dias: campo para informar a quantidade de dias até o valor da forma de
+    pagamento ser liberado;
+•   Empresa administradora da forma de pagamento: Este campo foi
+    criado a partir da versão 4.09 do LBCGAS para atender exigências do
+    SPED Fiscal (EFD) que, em seu registro “1600”, relaciona o total das
+    operações com cartões de crédito ou débito realizadas por
+    administradora. Para mais informações acesso o Manual de cadastro de
+    Fornecedores;
+•   Tabela de preços especiais (opcional): ao vincular uma tabela de
+    preço especial a uma forma de pagamento, conseguimos dar um
+    desconto/acréscimo no PDV realizando o processo de identificação da
+    forma de pagamento antes de selecionar um Produto ou abastecimento,
+    através do atalho ATL+F10. Para mais informações acesse o Manual de
+    cadastros Preços Especiais:
+    https://lbc.movidesk.com/kb/article/247685/modulo-lbc-gas-cadastro-
+    de-precos-especiais;
+   •   Esta forma de pagamento NÂO permite TROCO: ao marcar essa
+       opção toda vez que essa forma de pagamento for utilizada deverá ser
+       aplicado o valor total do pagamento.
+
+
+
+
+Após o preenchimento dos dados, o usuário deverá clicar no botão Salvar.
+

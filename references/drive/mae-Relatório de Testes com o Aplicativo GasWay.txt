@@ -1,0 +1,67 @@
+Relatório de Testes com o Aplicativo GasWay
+
+Data da Visita: 20/08/2024
+
+Local: Posto Rem
+
+
+
+Descrição dos Testes:
+Durante a visita ao posto Rem, realizei testes operacionais com o aplicativo
+GasWay, acompanhando aproximadamente 15 abastecimentos diretamente na
+pista. A seguir, estão os principais pontos observados durante a atividade:
+
+
+
+1. Sincronização dos Abastecimentos:
+- A sincronização entre o abastecimento e o aplicativo foi eficiente, com um
+tempo médio de menos de 30 segundos. Este processo ocorreu de forma
+tranquila e sem complicações para o usuário.
+
+- Todos os pagamentos foram realizados pelo aplicativo na modalidade
+"dinheiro", e o processo foi executado conforme esperado.
+
+
+
+2. Problema com Abastecimento Inexistente:
+- Ao tentar buscar o abastecimento de uma bomba que não estava em uso, o
+aplicativo permaneceu preso na tela com a mensagem "Seu veículo está sendo
+abastecido".
+
+- Caso o usuário informe um código de bomba incorreto, o aplicativo não
+oferece uma opção para corrigir o código. O usuário precisa fechar e reabrir o
+aplicativo para continuar.
+
+- Observação: É necessário verificar se existe um timeout configurado para
+essa tela ou, se não existir, implementar uma funcionalidade que permita ao
+usuário retornar à tela anterior e corrigir o código da bomba.
+3. Dificuldade na Inserção de Quilometragem (iPhone):
+- Na tela de realização de abastecimento, ao iniciar a digitação do km do
+veículo, a caixa de texto não é visível. Isso dificulta a confirmação do valor que
+está sendo inserido.
+
+- Observação: Este problema foi identificado durante testes em um iPhone.
+Pode ser necessário ajustar a interface para garantir a visibilidade da caixa de
+texto durante a digitação.
+
+
+
+Link da gravação das situações 2 e 3:
+https://drive.google.com/file/d/1BG4eYMjBWtrgKbcBTQx3L3sYUmA
+J-WME/view?usp=sharing
+
+
+
+Próximos Passos:
+Para os próximos testes, planejo cadastrar algumas campanhas promocionais
+e definir regras de acúmulo e resgate de pontos. Essas funcionalidades serão
+testadas para avaliar sua eficácia e impacto na experiência do usuário.
+
+
+
+Conclusão:
+Os testes realizados indicaram que o aplicativo GasWay está funcionando bem
+em termos de sincronização de abastecimentos e pagamentos. No entanto,
+foram identificados pontos de melhoria que precisam ser abordados para
+otimizar a experiência do usuário.
+

@@ -1,0 +1,34 @@
+      LBCGAS – NOVA TELA DE GERAÇÃO DO LIVRO DE
+           MOVIMENTAÇÃO DE COMBUSTÍVEL
+
+
+      A Partir da versão 9.95r do LBCGAS, disponibilizamos uma nova tela de
+geração do arquivo LMC . O objetivo principal é permitir ao usuário ter acesso
+aos dados do livro de movimentação, o termo de abertura e encerramento em
+uma mesma tela e emitir as informações em um arquivo PDF único.
+
+      Para ativar a nota tela, acesse o menu Utilitários > Configurações >
+Relatórios > LMC e marque a opção conforme mostra a imagem abaixo:
+
+
+
+
+      Em seguida, acesso o LMC no menu relatórios.
+       A nova tela, dá acesso ao usuário a todas as informações de filtros para
+gerar o LMC de maneira consolidada, através de um arquivo único.
+
+
+
+
+     Para incluir o termo de abertura e fechamento no arquivo, selecione as
+opções no lado direito da tela:
+      A capacidade do combustível impressa no termo de abertura e
+encerramento é exibida conforme o combustível selecionado.
+
+
+
+
+       Por padrão será gerado um arquivo único com todos os combustíveis
+selecionados. De maneira opcional podemos gerar o LMC separado por
+combustíveis selecionado a opção “Separar arquivos por combustível”
+

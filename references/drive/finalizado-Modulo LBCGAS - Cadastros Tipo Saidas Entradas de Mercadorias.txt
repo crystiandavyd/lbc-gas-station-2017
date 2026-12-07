@@ -1,0 +1,82 @@
+Modulo LBCGAS: Tipos de Entrada / Saída De Mercadorias
+
+
+O cadastro de tipos de saída/entrada de mercadoria tem por objetivo cadastrar todos os tipos de
+entrada e saída de mercadorias que serão base de informação para as Notas Fiscais eletrônicas.
+
+
+
+Pré-requisitos
+Para realizar o cadastro de Tipos de Entrada / Saída De Mercadorias é necessário que o cadastro
+de usuário tenha acesso Total a tela de cadastros de Tipos de Entrada / Saída De Mercadorias
+Disponível em Cadastros > Usuários > Perfil de acesso.
+Acesso ao menu de cadastros:
+A tela de cadastros de Tipos de Entrada / Saída De Mercadorias está disponível em Menu
+Cadastros > Tipos de Entrada / Saída De Mercadorias.
+
+
+
+
+Ao clicar no menu de cadastros o sistema irá apresentar a tela abaixo, referente à lista de Tipos
+de Entrada / Saída De Mercadorias cadastradas.
+Nesta tela é possível visualizar os tipos já cadastrados contendo o detalhamento das informações
+Descrição, Tipo, Estoque, Financeiro e Base NF.
+Caso usuário deseje realizar a visualização das informações por filtros é possível visualizar os
+dados da tela entre tipos de saídas e tipos de entradas.
+Como criar um cadastro de Tipos de Entrada / Saída De Mercadorias
+Para iniciar, na tela de cadastro aperte o botão INSERT do teclado. Será exibida a tela abaixo
+para que sejam informados os dados cadastrais.
+
+Aba 1. Cadastro
+         •   Tipo: Selecionar entre Entrada e Saída;
+         •   Descrição: Colocar a descrição para identificação do tipo que será cadastrado;
+         •   Processar estoque dos produtos relacionados: definir se o estoque dos produtos
+             será alterado quando este tipo de movimentação for utilizado;
+         •   Gerar contas a receber/pagar: definir se irá gerar uma despesa ou receita no
+             financeiro (Contas a pagar/Contas a receber);
+         •   Utilizar como base para impressão de nota fiscal: definir se esta saída/entrada
+             de mercadoria poderá ser utilizada para emissão de nota fiscal.
+         •   CFOP: informar o CFOP padrão que será utilizado para impressão da entrada ou
+             saída (pressione F1 para listar toda as CFOP);
+         •   Preço base: definir qual o preço base será utilizada na saída de mercadoria, preço
+             de custo ou o preço de venda.
+         •   Desconto Mínimo: definir desconto mínimo a ser aplicado em uma saída de
+             mercadoria;
+         •   Desconto Máximo: definir desconto máximo a ser aplicado em uma saída de
+             mercadoria;
+         •   Acréscimo Mínimo: definir acréscimo mínimo a ser aplicado em uma saída de
+             mercadoria;
+         •   Acréscimo Máximo: definir acréscimo máximo a ser aplicado em uma saída de
+             mercadoria;
+         •   Parcelas fixas para Pagamento: habilita a função de parcelar o pagamento de uma
+             saída de mercadoria;
+         •   Prazo para a primeira parcela: definir o prazo para ser aplicada a primeira parcela;
+         •   Número de parcelas adicionais: definir a quantidade máxima de parcelas
+             adicionais;
+         •   Prazo entre parcelas adicionais: definir o prazo entre cada parcela adicional;
+Aba 2. Acesso
+Nessa Aba é possível marcar quais funcionários terão acesso as informações cadastradas.
+Aba 3. Definições especiais para emissão de nota fiscal
+  •   Somar o IPI no valor do produto (Nota de devolução / ou produção): Utilizado para
+      informar que o CFOP cadastrado da direito a IPI e que o mesmo compõe o valor total da
+      nota.
+  •   Somar o valor do ICMS de Substituição Tributária no valor total da nota
+      (Normalmente exigido para nota de devolução): Utilizado para informar que o CFOP
+      cadastrado da direito a ICMS ST e que o mesmo compõe o valor total da nota.
+  •   A inclusão dos itens na saída de mercadoria deve ser feita EXCLUSIVAMENTE a
+      partir de cupons fiscais já emitidos (Substituição de cupons): Utilizado para casos de
+      nota fiscal em substituição de cupom, CFOP 5929 ou 6929.
+  •   Código de Ajuste de Documento a ser utilizado para notas de Complemento /
+      Restituição de ICMS: campo para inclusão do “Código de Ajuste de Documento” a ser
+      utilizado na emissão dos referidos documentos. O código de ajuste é informado no registro
+      C197 do SPED Fiscal, onde também é informado o valor do complemento do ICMS-ST,
+      nas notas emitidas com o CFOP 5949. Na apuração do SPED, esse valor é acumulado no
+      campo 10, valor total dos ajustes a débito de ICMS ST, provenientes de ajustes do
+      documento fiscal, do Bloco E, no registro E210. No documentos referente a restituição de
+      ICMS-ST, o código de ajuste também deve ser utilizado na escrituração da nota de entrada
+      que será emitida com o CFOP 1603. Tanto o código quando o valor do ICMS-ST a ser
+      restituído serão informados no registro C197 do SPED, e o total dos documentos emitidos
+      para essa situação serão acumulados no campo 7, valor total dos ajustes a crédito de
+      ICMS ST, provenientes de ajustes do documento fiscal, do Bloco E, no registro E210.
+Após o preenchimento dos dados, o usuário deverá clicar no botão Salvar.
+

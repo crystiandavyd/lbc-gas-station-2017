@@ -1,0 +1,100 @@
+      MANUAL
+
+
+INTEGRAÇÃO SCANNTECH
+
+
+
+
+       VERSÃO: 1.0.0
+
+       Outubro de 2024
+                       SUMÁRIO
+
+
+
+1. INTRODUÇÃO
+2. PRÉ-REQUISITOS
+3. CONFIGURAÇÃO
+4. RELATÓRIO DAS VENDAS COM PROMOÇÕES
+         Controle de versão
+Versão    Responsável    Data atualização   Alterações
+
+1.0.0     Yam Santana    17/10/2024         Criação do documento
+                               1. Introdução
+       Esta documentação detalha os passos necessários para ativar e
+configurar a integração com a Scanntech.
+
+       O objetivo dessa integração é otimizar a gestão de promoções e o fluxo
+de informações no varejo, permitindo que os dados dos sistemas de ponto de
+venda sejam sincronizados com as campanhas de marketing e os relatórios de
+vendas em tempo real.
+
+                             2. Pré-requisitos
+      Para realizar esse processo é preciso que o estabelecimento contenha os
+seguintes requisitos.
+
+         ● Versão do LBCGAS superior a v.9.97z Develop;
+         ● Versão do LBCPDV superior a v.45.80 Develop;
+                               3. Configuração
+      Para realizar o processo de configuração, é essencial que todas as etapas
+sejam acompanhadas por um técnico da LBC.
+
+       No LBCGAS, ativamos a integração com a Scanntech através do menu
+Utilitários > Configurações > Integrações > Scanntech.
+
+
+
+
+     Nessa primeira parte precisamos habilitar a opção “Ativar integração com
+Scanntech” e informar o TOKEN de identificação.
+      Em seguida, é preciso definir as "Configurações do integrador":
+
+            1 – Usuário: Preencher com o Login informado pela Scanntech.
+            2 – Senha: Preencher com a senha informada pela Scannetch.
+            3 – Url 1: Preencher com a URL principal de comunicação com a
+      API daScanntech.
+            4/5 – Url 2 e 3: Preencher com as URLs secundárias de
+      comunicação com a API daScanntech.
+            6 – Empresa: Preencher o valor do ID da empresa informado pela
+      Scanntech.
+            7– Local: Preencher com o valor informado pela Scanntech.
+            8 – Situação: Preencher com Ativado ou Desativado.
+            9 - Intervalo entre sincronização: Preencher com o tempo em
+      minutos o intervalo da sincronização das promoções.
+            10 - Registrar alterações: Salva as alterações preenchidas na
+      tela.
+
+
+
+
+   Após finalizar a configuração é necessario exportar os dados para PDV.
+
+   No LBCPDV, é preciso solicitar a inclusão do arquivo
+LBC_SCANNTECH.EXE no diretório de instalação, pois esse arquivo será
+responsável pela comunicação com o integrador.
+                4. Relatório das vendas com promoções
+      No LBCGAS, está disponível o relatório para que os usuários possam
+consultar as vendas com promoções.
+
+      Localizado em Relatórios > Scanntech.
+
+
+
+
+      Esse relatório será gerado em formato PDF e pode ser configurado com
+os seguintes parâmetros:
+
+   1. Promoção: Selecionar a promoção que o usuário deseja visualizar
+      (DESCONTO VARIÁVEL, PREÇO FIXO, LEVE E PAGUE ou TODAS).
+   2. Período: Informar o período desejado.
+   3. Código de barras: Este filtro é opcional e permite gerar o relatório apenas
+      para o produto com o código de barras especificado.
+Exemplo do relatório com informações:
+
+
+
+
+Observação: Os produtos exibidos em vermelho são de cupons que foram
+cancelados.
+
